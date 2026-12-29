@@ -31,8 +31,8 @@ abstract class Screen(val act: MainActivity) {
     open fun onPause() {}
 }
 
-/** Plays a queue of short clips from assets one after another: "小狗" then "Dog". */
-class Speaker(private val ctx: Context) {
+/** Plays a queue of short clips from assets one after another, at the speech speed from the settings. */
+class Speaker(private val ctx: Context, private val speed: () -> Float) {
     private var player: MediaPlayer? = null
     private val queue = ArrayDeque<String>()
     private var onDone: (() -> Unit)? = null
@@ -78,6 +78,8 @@ class Speaker(private val ctx: Context) {
                 }
             }
             mp.prepare()
+            val rate = speed()
+            if (rate != 1f) mp.playbackParams = mp.playbackParams.setSpeed(rate) // keeps the pitch
             mp.start()
             player = mp
         } catch (e: Exception) {
@@ -102,7 +104,8 @@ class MainActivity : Activity() {
         super.onCreate(savedInstanceState)
         volumeControlStream = AudioManager.STREAM_MUSIC
         prefs = getSharedPreferences("inkkids", MODE_PRIVATE)
-        speaker = Speaker(this)
+        speaker = Speaker(this) { Settings.speed(this) }
+        Settings.applyLight(this)
         Content.load(this)
         Content.userSongDir(this) // creates the folder so it is there to copy songs into
 

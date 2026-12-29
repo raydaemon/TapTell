@@ -217,14 +217,14 @@ class StoryScreen(act: MainActivity, private val story: Story) : Screen(act) {
         handler.removeCallbacks(turn)
         val page = story.pages[index]
         val clips = listOf(if (lang == Lang.EN) page.enClip else page.zhClip)
-        act.speaker.play(clips) { if (auto) handler.postDelayed(turn, 1200) }
+        act.speaker.play(clips) { if (auto) handler.postDelayed(turn, PAUSE_MS) }
     }
 
     private fun toggleAuto() {
         auto = !auto
         act.prefs.edit().putBoolean(PREF_AUTO, auto).apply()
         render()
-        if (auto && !act.speaker.busy) handler.postDelayed(turn, 1200) else if (!auto) handler.removeCallbacks(turn)
+        if (auto && !act.speaker.busy) handler.postDelayed(turn, PAUSE_MS) else if (!auto) handler.removeCallbacks(turn)
     }
 
     private fun cycleLang() {
@@ -250,5 +250,6 @@ class StoryScreen(act: MainActivity, private val story: Story) : Screen(act) {
 
     private companion object {
         const val PREF_AUTO = "story_auto"
+        const val PAUSE_MS = 2500L // time to look at the picture before the page turns
     }
 }

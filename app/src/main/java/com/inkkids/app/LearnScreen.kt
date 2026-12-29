@@ -21,7 +21,8 @@ class LearnScreen(act: MainActivity, private val cat: Category) : Screen(act) {
     private val langBtn: TextView = Ui.button(act, "") { cycleLang() }
     private val modeBtn: TextView = Ui.button(act, "") { toggleQuiz() }
     private val quizBtn: TextView = Ui.button(act, "", 24f) { target?.let { act.speaker.play(findClips(it)) } }
-    private val pager = PagedGrid(act, 3, 4, cat.items.size) { makeCard(cat.items[it]) }
+    private val grid = Settings.grid(act)
+    private val pager = PagedGrid(act, grid.first, grid.second, cat.items.size) { makeCard(cat.items[it]) }
 
     override val view: View = Ui.column(act).apply {
         addView(topBar(this@LearnScreen, cat.zh, langBtn, modeBtn), Ui.lp(MATCH_PARENT, WRAP_CONTENT))
@@ -56,6 +57,12 @@ class LearnScreen(act: MainActivity, private val cat: Category) : Screen(act) {
     private fun makeCard(item: Item) = Card(act).apply {
         pic.emoji = item.emoji
         pic.shape = item.shape
+        pic.count = item.count
+        pic.unit = item.unit
+        // Bigger cards (fewer per page) get bigger captions.
+        val scale = when (grid.first * grid.second) { 2 -> 2.0f; 4 -> 1.6f; 8 -> 1.3f; else -> 1f }
+        py.textSize = 19f * scale
+        title.textSize = 28f * scale
         py.text = item.py
         py.visibility = if (lang == Lang.EN) View.GONE else View.VISIBLE
         title.text = if (lang == Lang.EN) item.en else item.zh
