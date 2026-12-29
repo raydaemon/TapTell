@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- A smiling panda: bold black and white, so it also pops on a grayscale e-ink launcher. -->
+    <!-- ears -->
+    <path android:fillColor="#1A1A1A" android:pathData="M27,38a9.5,9.5 0 1,0 19,0a9.5,9.5 0 1,0 -19,0" />
+    <path android:fillColor="#1A1A1A" android:pathData="M62,38a9.5,9.5 0 1,0 19,0a9.5,9.5 0 1,0 -19,0" />
+    <!-- head -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#1A1A1A"
+        android:strokeWidth="1.6"
+        android:pathData="M30,57a24,22 0 1,0 48,0a24,22 0 1,0 -48,0" />
+    <!-- eye patches -->
+    <group android:pivotX="44.5" android:pivotY="54" android:rotation="20">
+        <path android:fillColor="#1A1A1A" android:pathData="M38.5,54a6,7.6 0 1,0 12,0a6,7.6 0 1,0 -12,0" />
+    </group>
+    <group android:pivotX="63.5" android:pivotY="54" android:rotation="-20">
+        <path android:fillColor="#1A1A1A" android:pathData="M57.5,54a6,7.6 0 1,0 12,0a6,7.6 0 1,0 -12,0" />
+    </group>
+    <!-- sparkling eyes -->
+    <path android:fillColor="#FFFFFF" android:pathData="M42.3,53a3,3 0 1,0 6,0a3,3 0 1,0 -6,0 M59.7,53a3,3 0 1,0 6,0a3,3 0 1,0 -6,0" />
+    <path android:fillColor="#1A1A1A" android:pathData="M43.2,53.3a2.2,2.2 0 1,0 4.4,0a2.2,2.2 0 1,0 -4.4,0 M60.4,53.3a2.2,2.2 0 1,0 4.4,0a2.2,2.2 0 1,0 -4.4,0" />
+    <path android:fillColor="#FFFFFF" android:pathData="M45.5,52.3a0.8,0.8 0 1,0 1.6,0a0.8,0.8 0 1,0 -1.6,0 M62.7,52.3a0.8,0.8 0 1,0 1.6,0a0.8,0.8 0 1,0 -1.6,0" />
+    <!-- rosy cheeks -->
+    <path android:fillColor="#FF8FA3" android:pathData="M33.5,64a3.6,2.8 0 1,0 7.2,0a3.6,2.8 0 1,0 -7.2,0 M67.3,64a3.6,2.8 0 1,0 7.2,0a3.6,2.8 0 1,0 -7.2,0" />
+    <!-- nose and smile -->
+    <path android:fillColor="#1A1A1A" android:pathData="M50.6,62a3.4,2.4 0 1,0 6.8,0a3.4,2.4 0 1,0 -6.8,0" />
+    <path
+        android:strokeColor="#1A1A1A"
+        android:strokeWidth="1.7"
+        android:strokeLineCap="round"
+        android:pathData="M54,64.4 V66.6 M47.5,66.5 Q50.8,71.5 54,66.6 Q57.2,71.5 60.5,66.5" />
+</vector>
