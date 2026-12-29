@@ -14,10 +14,13 @@ black on white, no animations, paged grids instead of scrolling.
   the music.
 - **Fables, fairy tales and myths** — 30 of each, retold in short sentences, with pinyin above every
   character, an English version, narration and automatic page turning.
-- **Settings** — speech speed (slowed for toddlers by default), cards per page (2, 4, 8 or 12) and
-  brightness. A volume bar sits at the bottom of every page.
+- **Doodle board** — draw with a finger or the stylus: three pen widths, eraser, undo, clear.
+- **Settings** — volume, speech speed (0.1× to 4×, slowed for toddlers by default), cards per page
+  (2, 4, 8 or 12) and brightness. The settings button is on every page and opens after five quick
+  taps, so a child does not wander into it.
 
-The interface is in Chinese.
+Button icons are from [Lucide](https://lucide.dev) (ISC licence); `tools/lucide_icons.py` fetches
+them and converts them to Android vector drawables.
 
 ## Build
 
