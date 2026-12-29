@@ -1,16 +1,23 @@
-# 点读乐园 (InkKids)
+# TapTell (点读乐园)
+
+English | [简体中文](README.zh-CN.md)
 
 An offline learning app for small children, built for a 1404×1872 Android 14 e-ink tablet:
 black on white, no animations, paged grids instead of scrolling.
 
-- **识数 / 识图** — numbers, animals, plants, fruits & vegetables, shapes, vehicles. Tap a picture to
-  hear its name; a switch chooses Chinese (with pinyin) or English. "找一找" mode asks for a picture
-  and the child taps it.
-- **儿歌** — 30 public-domain nursery rhymes. Pictures matching the lyrics change every 5, 10 or 20
-  seconds. Three modes: music only, Chinese + music, English + music.
-- **寓言 / 童话 / 神话** — 30 stories each, retold in short sentences, with per-character pinyin, an
-  English version, narration and automatic page turning.
-- A volume bar at the bottom of every page.
+- **Picture cards** — numbers, animals, plants, fruits & vegetables, shapes, vehicles. Tap a picture
+  to hear its name; a switch chooses Chinese (with pinyin) or English, never both at once. Numbers
+  are drawn as something to count: the digit 5 over five apples. A "find it" mode asks for a
+  picture by voice and the child taps it.
+- **Nursery rhymes** — 30 public-domain tunes. Pictures matching the lyrics change every 5, 10 or 20
+  seconds. Three modes: music only, Chinese lyrics read over the music, English lyrics read over
+  the music.
+- **Fables, fairy tales and myths** — 30 of each, retold in short sentences, with pinyin above every
+  character, an English version, narration and automatic page turning.
+- **Settings** — speech speed (slowed for toddlers by default), cards per page (2, 4, 8 or 12) and
+  brightness. A volume bar sits at the bottom of every page.
+
+The interface is in Chinese.
 
 ## Build
 

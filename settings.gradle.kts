@@ -12,5 +12,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "InkKids"
+rootProject.name = "TapTell"
 include(":app")
