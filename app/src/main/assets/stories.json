@@ -1,0 +1,951 @@
+{
+  "stories": [
+    {
+      "id": "tortoise_hare", "type": "fable", "zh": "龟兔赛跑", "en": "The Tortoise and the Hare", "icon": "🐢",
+      "pages": [
+        {"e": "🐰🐢", "zh": "兔子笑乌龟爬得慢。乌龟说：“我们来赛跑吧！”", "en": "The hare laughed at the slow tortoise. \"Let's have a race!\" said the tortoise."},
+        {"e": "🐇💨", "zh": "比赛开始了，兔子跑得飞快，一下子就不见了。", "en": "The race began. The hare ran so fast that he was soon out of sight."},
+        {"e": "😴", "zh": "兔子想：“乌龟还远着呢。”他就在大树下睡着了。", "en": "\"The tortoise is far behind,\" thought the hare, and he fell asleep under a tree."},
+        {"e": "🐢", "zh": "乌龟一步一步往前爬，一直没有停下来。", "en": "The tortoise crawled on, step by step, and never stopped."},
+        {"e": "🏆", "zh": "兔子醒来的时候，乌龟已经到了终点。坚持就是胜利！", "en": "When the hare woke up, the tortoise had already reached the finish line. Slow and steady wins the race!"}
+      ]
+    },
+    {
+      "id": "crow_pitcher", "type": "fable", "zh": "乌鸦喝水", "en": "The Crow and the Pitcher", "icon": "🐦",
+      "pages": [
+        {"e": "🐦☀️", "zh": "天气很热，一只乌鸦口渴了，到处找水喝。", "en": "It was a hot day. A thirsty crow looked everywhere for water."},
+        {"e": "🏺", "zh": "乌鸦看见一个瓶子，瓶子里有水。可是水太少，他喝不着。", "en": "The crow saw a pitcher with water in it. But there was too little water, and he could not reach it."},
+        {"e": "🤔", "zh": "怎么办呢？乌鸦看见旁边有许多小石子，想出了办法。", "en": "What could he do? He saw some pebbles nearby and had an idea."},
+        {"e": "🪨", "zh": "乌鸦把小石子一颗一颗放进瓶子里，水慢慢升高了。", "en": "He dropped the pebbles into the pitcher one by one, and the water slowly rose."},
+        {"e": "💧", "zh": "乌鸦终于喝到水了。遇到困难要多动脑筋。", "en": "At last the crow could drink. When things are hard, use your head."}
+      ]
+    },
+    {
+      "id": "stump", "type": "fable", "zh": "守株待兔", "en": "Waiting for a Rabbit by the Stump", "icon": "🌳",
+      "pages": [
+        {"e": "👨‍🌾", "zh": "从前有个农夫，每天在田里辛苦地干活。", "en": "Long ago, a farmer worked hard in his field every day."},
+        {"e": "🐇🌳", "zh": "有一天，一只兔子跑得太快，撞在树桩上，倒下了。", "en": "One day a rabbit ran too fast, hit a tree stump and fell down."},
+        {"e": "😋", "zh": "农夫白白捡到一只兔子，高兴极了。", "en": "The farmer got a rabbit for nothing and was very happy."},
+        {"e": "🌳👀", "zh": "从此他不再干活，天天坐在树桩旁边等兔子。", "en": "From then on he stopped working and sat by the stump every day, waiting for another rabbit."},
+        {"e": "🌿", "zh": "可是兔子再也没有来，田里长满了野草。不劳动就没有收获。", "en": "But no rabbit ever came again, and his field filled with weeds. No work, no harvest."}
+      ]
+    },
+    {
+      "id": "fox_grapes", "type": "fable", "zh": "狐狸和葡萄", "en": "The Fox and the Grapes", "icon": "🦊",
+      "pages": [
+        {"e": "🦊", "zh": "一只狐狸又饿又渴，走进了一个葡萄园。", "en": "A hungry, thirsty fox walked into a vineyard."},
+        {"e": "🍇", "zh": "架子上挂着一串串又大又紫的葡萄。", "en": "Big purple grapes hung in bunches high on the vines."},
+        {"e": "🦊⬆️", "zh": "狐狸跳了一次又一次，怎么也够不着。", "en": "The fox jumped again and again, but could not reach them."},
+        {"e": "😒", "zh": "他只好走开，嘴里说：“这些葡萄一定是酸的！”", "en": "At last he walked away, saying, \"Those grapes must be sour anyway!\""}
+      ]
+    },
+    {
+      "id": "cry_wolf", "type": "fable", "zh": "狼来了", "en": "The Boy Who Cried Wolf", "icon": "🐺",
+      "pages": [
+        {"e": "🐑⛰️", "zh": "一个小孩在山上放羊，他觉得很无聊。", "en": "A boy looked after sheep on a hill. He felt very bored."},
+        {"e": "📢😆", "zh": "他大喊：“狼来了！”大家跑上山，却没有狼。小孩哈哈笑。", "en": "He shouted, \"Wolf! Wolf!\" Everyone ran up the hill, but there was no wolf. The boy laughed."},
+        {"e": "😠", "zh": "第二天他又喊，大家又被骗了，都很生气。", "en": "The next day he shouted again. Everyone was tricked again, and they were angry."},
+        {"e": "🐺🐑", "zh": "后来狼真的来了。小孩拼命喊，可是没有人来。", "en": "Then a wolf really came. The boy shouted and shouted, but nobody came."},
+        {"e": "😢", "zh": "狼把羊都赶跑了。说谎的人，没有人会相信。", "en": "The wolf chased all the sheep away. Nobody believes a person who tells lies."}
+      ]
+    },
+    {
+      "id": "lion_mouse", "type": "fable", "zh": "狮子和老鼠", "en": "The Lion and the Mouse", "icon": "🦁",
+      "pages": [
+        {"e": "🦁💤", "zh": "狮子在睡觉，一只小老鼠不小心跑到他身上。", "en": "A lion was sleeping. A little mouse ran over him by mistake."},
+        {"e": "🦁🐭", "zh": "狮子抓住了他。小老鼠说：“放了我吧，我以后会帮你的。”", "en": "The lion caught him. The mouse said, \"Please let me go. One day I will help you.\""},
+        {"e": "😄", "zh": "狮子笑了：“你这么小，能帮我什么？”他还是放了小老鼠。", "en": "The lion laughed. \"You are so small! How can you help me?\" But he let the mouse go."},
+        {"e": "🕸️🦁", "zh": "有一天，狮子被猎人的大网困住了，怎么也出不来。", "en": "One day the lion was caught in a hunter's big net. He could not get out."},
+        {"e": "🐭❤️", "zh": "小老鼠跑来把网咬断，救了狮子。小小的朋友也能帮大忙。", "en": "The mouse came and chewed through the net to free the lion. Little friends can be a big help."}
+      ]
+    },
+    {
+      "id": "ant_grasshopper", "type": "fable", "zh": "蚂蚁和蚱蜢", "en": "The Ant and the Grasshopper", "icon": "🐜",
+      "pages": [
+        {"e": "☀️🐜", "zh": "夏天，小蚂蚁每天忙着搬粮食回家。", "en": "In summer, the little ant was busy every day carrying food home."},
+        {"e": "🦗🎵", "zh": "蚱蜢在草地上唱歌。他说：“天这么好，干吗这么辛苦？”", "en": "The grasshopper sang in the grass. He said, \"It is such a nice day. Why work so hard?\""},
+        {"e": "🐜🌾", "zh": "蚂蚁说：“我在准备冬天吃的东西。”他接着干活。", "en": "The ant said, \"I am getting food ready for winter.\" And he went on working."},
+        {"e": "❄️🦗", "zh": "冬天来了，下雪了。蚱蜢找不到吃的，又冷又饿。", "en": "Winter came, and it snowed. The grasshopper could find no food. He was cold and hungry."},
+        {"e": "🏠🍞", "zh": "蚂蚁在暖和的家里吃得饱饱的，还分给蚱蜢一点。要早做准备。", "en": "The ant was warm and full at home, and he shared a little with the grasshopper. Get ready early."}
+      ]
+    },
+    {
+      "id": "north_wind_sun", "type": "fable", "zh": "北风和太阳", "en": "The North Wind and the Sun", "icon": "🌬️",
+      "pages": [
+        {"e": "🌬️☀️", "zh": "北风和太阳在比谁的本领大。", "en": "The North Wind and the Sun were arguing about who was stronger."},
+        {"e": "🚶🧥", "zh": "路上走来一个穿大衣的人。他们说：“谁能让他脱下大衣，谁就赢。”", "en": "A man in a coat came down the road. They said, \"Whoever makes him take off his coat wins.\""},
+        {"e": "🌬️🥶", "zh": "北风用力地吹。那个人觉得冷，把大衣裹得更紧了。", "en": "The North Wind blew hard. The man felt cold and pulled his coat tighter."},
+        {"e": "☀️😊", "zh": "太阳出来了，暖暖地照着。那个人觉得热，就把大衣脱了。", "en": "Then the Sun came out and shone warmly. The man felt hot and took off his coat."},
+        {"e": "🏆", "zh": "太阳赢了。温柔比用力气更管用。", "en": "The Sun won. Being gentle works better than using force."}
+      ]
+    },
+    {
+      "id": "fox_crow", "type": "fable", "zh": "狐狸和乌鸦", "en": "The Fox and the Crow", "icon": "🦊",
+      "pages": [
+        {"e": "🐦🥩", "zh": "乌鸦找到一块肉，叼着它站在树上。", "en": "A crow found a piece of meat and sat in a tree, holding it in her beak."},
+        {"e": "🦊👀", "zh": "狐狸看见了，很想吃那块肉。", "en": "A fox saw her and wanted that piece of meat very much."},
+        {"e": "🦊💬", "zh": "狐狸说：“乌鸦，你的羽毛真漂亮！你唱歌一定也很好听。”", "en": "The fox said, \"Crow, your feathers are so pretty! I am sure you sing beautifully too.\""},
+        {"e": "🐦🎵", "zh": "乌鸦听了很得意，张开嘴就唱。肉掉了下去。", "en": "The crow felt very proud and opened her beak to sing. The meat fell down."},
+        {"e": "🦊🥩", "zh": "狐狸叼起肉跑了。别人说好听的话，不要随便相信。", "en": "The fox grabbed the meat and ran away. Do not believe sweet words too easily."}
+      ]
+    },
+    {
+      "id": "farmer_snake", "type": "fable", "zh": "农夫和蛇", "en": "The Farmer and the Snake", "icon": "🐍",
+      "pages": [
+        {"e": "❄️🐍", "zh": "冬天很冷。一个农夫在路边看见一条冻僵的蛇。", "en": "It was a cold winter. A farmer saw a frozen snake by the road."},
+        {"e": "🧥🐍", "zh": "农夫觉得蛇很可怜，把它放进怀里，让它暖和起来。", "en": "The farmer felt sorry for the snake. He put it inside his coat to warm it up."},
+        {"e": "🐍👀", "zh": "过了一会儿，蛇暖和了，慢慢醒了过来。", "en": "After a while the snake grew warm and slowly woke up."},
+        {"e": "😣", "zh": "蛇一醒来就咬了农夫一口，农夫疼得叫了起来。", "en": "As soon as it woke, the snake bit the farmer. It hurt, and he cried out."},
+        {"e": "🐍💨", "zh": "蛇溜走了。农夫说：“帮助别人也要看清楚，不能帮坏人。”", "en": "The snake slid away. The farmer said, \"Be kind, but be careful. Do not help those who are bad.\""}
+      ]
+    },
+    {
+      "id": "golden_goose", "type": "fable", "zh": "下金蛋的鹅", "en": "The Goose That Laid Golden Eggs", "icon": "🥚",
+      "pages": [
+        {"e": "👨‍🌾🦢", "zh": "一个农夫养了一只鹅。", "en": "A farmer had a goose."},
+        {"e": "🥚✨", "zh": "有一天，鹅下了一个金蛋，亮闪闪的。", "en": "One day the goose laid a golden egg. It was bright and shiny."},
+        {"e": "🥚💰", "zh": "鹅每天下一个金蛋，农夫慢慢有钱了。", "en": "The goose laid one golden egg every day, and little by little the farmer became rich."},
+        {"e": "🤔", "zh": "可是农夫嫌太慢。他想：“鹅肚子里一定有很多金蛋。”", "en": "But the farmer thought it was too slow. \"There must be many golden eggs inside the goose.\""},
+        {"e": "🦢💨", "zh": "他抓住鹅使劲摇，想把金蛋都倒出来。鹅吓坏了，飞走了。", "en": "He grabbed the goose and shook it to get all the eggs out. The scared goose flew away."},
+        {"e": "😢", "zh": "农夫再也没有金蛋了。做人不能太贪心。", "en": "The farmer never got another golden egg. Do not be greedy."}
+      ]
+    },
+    {
+      "id": "town_country_mouse", "type": "fable", "zh": "城里老鼠和乡下老鼠", "en": "The Town Mouse and the Country Mouse", "icon": "🐭",
+      "pages": [
+        {"e": "🐭🌾", "zh": "乡下老鼠请城里老鼠来做客，请他吃麦子和豆子。", "en": "The country mouse invited the town mouse to visit, and gave him wheat and beans to eat."},
+        {"e": "🏙️", "zh": "城里老鼠说：“这太普通了。来我家吧，城里有好多好吃的。”", "en": "The town mouse said, \"This is too plain. Come to my home. The town has lots of yummy food.\""},
+        {"e": "🍰🧀", "zh": "到了城里，桌上有蛋糕和奶酪。两只老鼠高兴极了。", "en": "In the town, there was cake and cheese on the table. The two mice were so happy."},
+        {"e": "🐱😱", "zh": "刚要吃，一只大猫冲进来。他们吓得赶紧躲进洞里。", "en": "Just as they began to eat, a big cat rushed in. They were scared and hid in a hole."},
+        {"e": "🏡", "zh": "乡下老鼠说：“我要回家了。平平安安比吃好东西更重要。”", "en": "The country mouse said, \"I am going home. Being safe matters more than eating fine food.\""}
+      ]
+    },
+    {
+      "id": "fox_stork", "type": "fable", "zh": "狐狸和鹤", "en": "The Fox and the Stork", "icon": "🍲",
+      "pages": [
+        {"e": "🦊🦩", "zh": "狐狸请鹤来家里吃饭。", "en": "The fox invited the stork to dinner at his home."},
+        {"e": "🍽️😟", "zh": "狐狸把汤盛在浅浅的盘子里。鹤的嘴又长又尖，一口也喝不到。", "en": "The fox served soup in a flat dish. With her long, thin beak, the stork could not drink a drop."},
+        {"e": "🦩🏠", "zh": "过了几天，鹤也请狐狸来吃饭。", "en": "A few days later, the stork invited the fox to dinner too."},
+        {"e": "🏺🦊", "zh": "鹤把饭菜装在细细长长的瓶子里。狐狸的嘴伸不进去，只能看着。", "en": "The stork served the food in a tall, thin jar. The fox could not get his mouth in. He could only look."},
+        {"e": "🦊😞", "zh": "狐狸饿着肚子回家了。你怎么对别人，别人就怎么对你。", "en": "The fox went home hungry. People will treat you the way you treat them."}
+      ]
+    },
+    {
+      "id": "dog_reflection", "type": "fable", "zh": "叼肉的狗", "en": "The Dog and His Reflection", "icon": "🐶",
+      "pages": [
+        {"e": "🐶🥩", "zh": "一只小狗找到一块肉，高高兴兴地叼着回家。", "en": "A little dog found a piece of meat and happily carried it home in his mouth."},
+        {"e": "🌉🐶", "zh": "小狗走过小桥，看见水里也有一只狗叼着肉。那是他的影子。", "en": "On a little bridge, he saw a dog in the water with meat too. It was his own reflection."},
+        {"e": "🐶💭", "zh": "小狗想：“我要把那块肉也抢过来。”他张嘴大叫：“汪！”", "en": "The dog thought, \"I want that meat too.\" He opened his mouth and barked, \"Woof!\""},
+        {"e": "💦🥩", "zh": "扑通一声，嘴里的肉掉进河里，被水冲走了。", "en": "Splash! The meat fell out of his mouth into the river, and the water carried it away."},
+        {"e": "🐶😢", "zh": "小狗什么也没有了。太贪心，会连自己的东西也丢掉。", "en": "Now the dog had nothing. If you are too greedy, you may lose what you already have."}
+      ]
+    },
+    {
+      "id": "wolf_sheepskin", "type": "fable", "zh": "披着羊皮的狼", "en": "The Wolf in Sheep's Clothing", "icon": "🐑",
+      "pages": [
+        {"e": "🐺🐑", "zh": "一只狼想抓羊，可是牧羊人看得很紧。", "en": "A wolf wanted to catch a sheep, but the shepherd watched his flock closely."},
+        {"e": "🐺🧥", "zh": "狼找到一张羊皮，披在身上，看起来就像一只羊。", "en": "The wolf found a sheepskin and put it on. Now he looked just like a sheep."},
+        {"e": "🐑🐑🐺", "zh": "狼混进了羊群，小羊们都没有认出他。", "en": "The wolf slipped into the flock, and none of the sheep knew who he was."},
+        {"e": "🌙👀", "zh": "晚上，牧羊人来数羊，发现有一只“羊”拖着大尾巴。", "en": "At night the shepherd came to count his sheep. He saw one \"sheep\" with a big bushy tail."},
+        {"e": "🐺💨", "zh": "牧羊人拿起棍子，把狼赶跑了。假装的样子，早晚会被发现。", "en": "The shepherd picked up his stick and chased the wolf away. Pretending is found out sooner or later."}
+      ]
+    },
+    {
+      "id": "donkey_salt", "type": "fable", "zh": "驮盐的驴", "en": "The Donkey Carrying Salt", "icon": "🐴",
+      "pages": [
+        {"e": "🐴🧂", "zh": "一头驴驮着两袋盐过河，盐很重。", "en": "A donkey was carrying two bags of salt across a river. The salt was very heavy."},
+        {"e": "🐴💦", "zh": "驴脚下一滑，摔进了水里。盐化在水里，袋子变轻了。", "en": "The donkey slipped and fell into the water. The salt melted away, and the bags became light."},
+        {"e": "😄", "zh": "驴很高兴，心想：“原来摔一跤就能变轻！”", "en": "The donkey was happy. He thought, \"So if I fall down, my load gets lighter!\""},
+        {"e": "🐴☁️", "zh": "第二天，驴驮的是棉花。过河的时候，他故意倒在水里。", "en": "The next day the donkey carried cotton. In the river, he fell down on purpose."},
+        {"e": "😩", "zh": "棉花吸饱了水，变得更重了。驴累坏了。偷懒耍小聪明会吃亏。", "en": "The cotton soaked up water and got much heavier. The donkey was worn out. Lazy tricks do not pay."}
+      ]
+    },
+    {
+      "id": "pull_seedlings", "type": "fable", "zh": "拔苗助长", "en": "Pulling Up the Seedlings to Help Them Grow", "icon": "🌱",
+      "pages": [
+        {"e": "👨‍🌾🌱", "zh": "一个农夫种了一片禾苗，他天天去田里看。", "en": "A farmer planted a field of seedlings. He went to look at them every day."},
+        {"e": "😟", "zh": "他觉得禾苗长得太慢了，心里很着急。", "en": "He thought the seedlings were growing too slowly, and he could not wait."},
+        {"e": "🌱⬆️", "zh": "他想了个办法，把禾苗一棵一棵往上拔高了一点。", "en": "He had an idea. He pulled each seedling up a little, one by one."},
+        {"e": "🏠😌", "zh": "他回到家说：“今天好累，我帮禾苗长高了！”", "en": "He went home and said, \"I am so tired today. I helped the seedlings grow taller!\""},
+        {"e": "🥀", "zh": "儿子跑去一看，禾苗全都枯了。做事不能太心急。", "en": "His son ran to look. All the seedlings had dried up. Do not be in too much of a hurry."}
+      ]
+    },
+    {
+      "id": "mend_pen", "type": "fable", "zh": "亡羊补牢", "en": "Mending the Pen After a Sheep Is Lost", "icon": "🔨",
+      "pages": [
+        {"e": "🐑🌅", "zh": "一个人养了一群羊。早上他发现少了一只羊。", "en": "A man kept a flock of sheep. One morning he found that one sheep was missing."},
+        {"e": "🕳️🐺", "zh": "原来羊圈破了一个洞，夜里狼钻进来，把羊带走了。", "en": "There was a hole in the sheep pen. At night a wolf had crept in and taken the sheep."},
+        {"e": "💬🤷", "zh": "邻居说：“快把洞补好吧。”他说：“羊都丢了，还补什么？”", "en": "His neighbor said, \"Fix the hole quickly.\" He said, \"The sheep is gone. Why fix it now?\""},
+        {"e": "🐑😟", "zh": "第二天早上，又少了一只羊。他后悔了。", "en": "The next morning another sheep was missing. Now he was sorry."},
+        {"e": "🔨🐑", "zh": "他赶快把洞补好，羊再也没有丢过。出了错马上改，就不晚。", "en": "He fixed the hole at once and never lost a sheep again. It is not too late to fix a mistake."}
+      ]
+    },
+    {
+      "id": "steal_bell", "type": "fable", "zh": "掩耳盗铃", "en": "Covering One's Ears to Steal a Bell", "icon": "🔔",
+      "pages": [
+        {"e": "🔔🏠", "zh": "一个人看见别人家门口挂着一个漂亮的铃铛，很想偷走。", "en": "A man saw a pretty bell hanging at someone's door, and he wanted to steal it."},
+        {"e": "🔔🎵", "zh": "可是一碰铃铛，它就会丁零丁零地响。", "en": "But as soon as anyone touched the bell, it would go ding-a-ling."},
+        {"e": "🙉", "zh": "他想：“我把耳朵捂住，就听不见声音了。”", "en": "He thought, \"If I cover my ears, I will not hear the sound.\""},
+        {"e": "🔔😮", "zh": "他捂着耳朵去拿铃铛。铃铛响了，大家都听见了。", "en": "He covered his ears and reached for the bell. The bell rang, and everyone heard it."},
+        {"e": "🤦", "zh": "他马上被抓住了。骗自己是骗不了别人的。", "en": "He was caught right away. Fooling yourself does not fool anyone else."}
+      ]
+    },
+    {
+      "id": "frog_well", "type": "fable", "zh": "井底之蛙", "en": "The Frog in the Well", "icon": "🐸",
+      "pages": [
+        {"e": "🐸🕳️", "zh": "一只青蛙住在井里。他觉得井里就是最好的地方。", "en": "A frog lived in a well. He thought the well was the best place of all."},
+        {"e": "🐢", "zh": "一天，一只大海龟来到井边。", "en": "One day a big sea turtle came to the edge of the well."},
+        {"e": "🐸💬", "zh": "青蛙说：“看，我的井多大！天也只有井口那么大。”", "en": "The frog said, \"Look how big my well is! The sky is only as big as the top of the well.\""},
+        {"e": "🐢🌊", "zh": "海龟说：“大海才大呢，一眼望不到边，水深得看不见底。”", "en": "The turtle said, \"The sea is truly big. You cannot see its end, and it is too deep to see the bottom.\""},
+        {"e": "🐸😮", "zh": "青蛙听呆了。世界很大，要多出去看看。", "en": "The frog was amazed. The world is very big. Go out and see more of it."}
+      ]
+    },
+    {
+      "id": "fox_tiger", "type": "fable", "zh": "狐假虎威", "en": "The Fox Borrows the Tiger's Might", "icon": "🐯",
+      "pages": [
+        {"e": "🐯🦊", "zh": "老虎在森林里抓住了一只狐狸。", "en": "A tiger caught a fox in the forest."},
+        {"e": "🦊👑", "zh": "狐狸说：“你不能吃我！我是森林的大王。不信你跟我走走。”", "en": "The fox said, \"You cannot eat me! I am king of the forest. Walk with me and you will see.\""},
+        {"e": "🦊🐯🌲", "zh": "狐狸走在前面，老虎跟在后面。", "en": "The fox walked in front, and the tiger followed behind."},
+        {"e": "🐇🦌💨", "zh": "小动物们看见了，吓得全都跑了。", "en": "The little animals saw them and all ran away in fright."},
+        {"e": "🐯🤔", "zh": "老虎以为大家怕狐狸，其实大家怕的是他自己。靠别人吓人不是真本领。", "en": "The tiger thought they feared the fox, but they feared him. Borrowed power is not real strength."}
+      ]
+    },
+    {
+      "id": "mark_boat", "type": "fable", "zh": "刻舟求剑", "en": "Marking the Boat to Find the Sword", "icon": "⛵",
+      "pages": [
+        {"e": "⛵🗡️", "zh": "一个人坐船过江。他的剑不小心掉进了水里。", "en": "A man was crossing a river by boat. His sword slipped and fell into the water."},
+        {"e": "✏️⛵", "zh": "他不着急，在船边刻了一个记号：“剑是从这里掉下去的。”", "en": "He did not hurry. He cut a mark on the side of the boat. \"My sword fell in right here.\""},
+        {"e": "⛵🌊", "zh": "船一直往前走，到了岸边才停下。", "en": "The boat kept moving on and only stopped when it reached the shore."},
+        {"e": "🏊❓", "zh": "他从刻记号的地方跳下水找剑，怎么也找不到。", "en": "He jumped into the water at the mark to look for his sword, but he could not find it."},
+        {"e": "🤷", "zh": "船走了，剑却没有动。事情变了，办法也要跟着变。", "en": "The boat had moved, but the sword had not. When things change, your way must change too."}
+      ]
+    },
+    {
+      "id": "snake_legs", "type": "fable", "zh": "画蛇添足", "en": "Drawing Legs on a Snake", "icon": "🖌️",
+      "pages": [
+        {"e": "🍵", "zh": "几个人有一壶好喝的茶，可是只够一个人喝。", "en": "Some men had a pot of tasty tea, but there was only enough for one."},
+        {"e": "🖌️🐍", "zh": "他们说：“大家比赛画蛇，谁先画好，这壶茶就给谁。”", "en": "They said, \"Let us each draw a snake. Whoever finishes first gets the tea.\""},
+        {"e": "😏", "zh": "有一个人很快就画好了。他看别人还在画，很得意。", "en": "One man finished very fast. He saw the others still drawing and felt proud."},
+        {"e": "🐍🦶", "zh": "他说：“我再给蛇画上几只脚吧。”", "en": "He said, \"I will add some feet to my snake as well.\""},
+        {"e": "🍵😮", "zh": "脚还没画完，另一个人画好了，说：“蛇没有脚！”茶被他喝了。", "en": "Before he was done, another man finished and said, \"Snakes have no feet!\" That man drank the tea."},
+        {"e": "🤦", "zh": "多做没用的事，反而会把事情弄坏。", "en": "Doing extra things that are not needed can spoil your work."}
+      ]
+    },
+    {
+      "id": "yugong_mountains", "type": "fable", "zh": "愚公移山", "en": "The Old Man Who Moved Mountains", "icon": "⛰️",
+      "pages": [
+        {"e": "⛰️🏠", "zh": "愚公家门口有两座大山，出门要绕很远的路。", "en": "Two big mountains stood in front of Yugong's home. To go out, his family had to walk a long way around."},
+        {"e": "👴💬", "zh": "愚公说：“我们一起把山搬走吧！”全家人都说好。", "en": "Yugong said, \"Let us move the mountains away together!\" The whole family agreed."},
+        {"e": "⛏️🪨", "zh": "他们每天挖土、搬石头，一点一点地干。", "en": "Every day they dug the earth and carried rocks, a little at a time."},
+        {"e": "😆", "zh": "有人笑他：“山这么大，你怎么搬得完？”", "en": "A man laughed at him. \"The mountains are so big. How can you ever finish?\""},
+        {"e": "👴👦", "zh": "愚公说：“我搬不完，还有孩子。山不会再长高，总能搬完。”", "en": "Yugong said, \"If I cannot finish, my children will. The mountains will not grow. One day it will be done.\""},
+        {"e": "✨🌄", "zh": "神仙被感动了，帮他把山搬走了。只要坚持，难事也能做成。", "en": "The gods were moved and carried the mountains away. If you keep going, you can do hard things."}
+      ]
+    },
+    {
+      "id": "lord_ye_dragon", "type": "fable", "zh": "叶公好龙", "en": "Lord Ye Loves Dragons", "icon": "🐉",
+      "pages": [
+        {"e": "🐉🖼️", "zh": "叶公最喜欢龙。他的衣服上、墙上、柱子上都画着龙。", "en": "Lord Ye loved dragons. There were dragons on his clothes, his walls and his pillars."},
+        {"e": "😍", "zh": "他天天对人说：“我最爱龙了！”", "en": "Every day he told people, \"I love dragons best of all!\""},
+        {"e": "🐉☁️", "zh": "天上的真龙听说了，很高兴，飞下来看他。", "en": "A real dragon in the sky heard this. It was very pleased and flew down to visit him."},
+        {"e": "🐉😱", "zh": "真龙把头伸进窗户。叶公吓得脸都白了，转身就跑。", "en": "The dragon put its head in at the window. Lord Ye turned white with fear and ran away."},
+        {"e": "🏃💨", "zh": "原来叶公喜欢的只是画里的龙。嘴上说喜欢，不是真的喜欢。", "en": "Lord Ye only liked dragons in pictures. Saying you love something is not the same as loving it."}
+      ]
+    },
+    {
+      "id": "spear_shield", "type": "fable", "zh": "自相矛盾", "en": "The Spear and the Shield", "icon": "🛡️",
+      "pages": [
+        {"e": "🗡️🛡️", "zh": "一个人在街上卖矛和盾。", "en": "A man was selling spears and shields in the street."},
+        {"e": "🛡️💪", "zh": "他举起盾说：“我的盾最结实，什么矛都刺不破！”", "en": "He held up a shield and said, \"My shield is the strongest. No spear can go through it!\""},
+        {"e": "🗡️✨", "zh": "他又举起矛说：“我的矛最尖，什么盾都能刺破！”", "en": "Then he held up a spear and said, \"My spear is the sharpest. It can go through any shield!\""},
+        {"e": "🙋❓", "zh": "有人问：“用你的矛刺你的盾，会怎么样呢？”", "en": "Someone asked, \"What happens if you use your spear on your own shield?\""},
+        {"e": "😳", "zh": "他一句话也答不上来。说话做事，不能前后不一样。", "en": "He could not say a word. What you say should not go against what you said before."}
+      ]
+    },
+    {
+      "id": "blind_elephant", "type": "fable", "zh": "盲人摸象", "en": "The Blind Men and the Elephant", "icon": "🐘",
+      "pages": [
+        {"e": "🐘✋", "zh": "几个盲人想知道大象长什么样，就用手去摸。", "en": "Some blind men wanted to know what an elephant was like, so they felt it with their hands."},
+        {"e": "🥕", "zh": "一个人摸到象牙，说：“大象像一根又长又滑的萝卜。”", "en": "One man touched the tusk and said, \"An elephant is like a long, smooth carrot.\""},
+        {"e": "👂🍃", "zh": "一个人摸到耳朵，说：“不对，大象像一把大扇子。”", "en": "One man touched the ear and said, \"No, an elephant is like a big fan.\""},
+        {"e": "🏛️🧵", "zh": "一个人摸到腿说：“像柱子。”一个人摸到尾巴说：“像绳子。”", "en": "One touched the leg and said, \"Like a pillar.\" One touched the tail and said, \"Like a rope.\""},
+        {"e": "🗯️🐘", "zh": "他们吵个不停，可是谁也没说对。只看一小部分，不知道全部。", "en": "They argued and argued, but nobody was right. One small part does not show you the whole thing."}
+      ]
+    },
+    {
+      "id": "pretend_yu", "type": "fable", "zh": "滥竽充数", "en": "The Man Who Pretended to Play the Yu", "icon": "🎶",
+      "pages": [
+        {"e": "👑🎶", "zh": "有个国王爱听吹竽，他喜欢很多人一起吹。", "en": "A king loved the sound of the yu, a reed pipe. He liked many people to play together."},
+        {"e": "🙊", "zh": "有个人不会吹竽，也混进了乐队里。", "en": "One man could not play the yu at all, but he slipped into the band anyway."},
+        {"e": "😗🎵", "zh": "大家吹的时候，他鼓着嘴装样子，谁也没有发现。", "en": "When the others played, he puffed his cheeks and pretended. Nobody noticed."},
+        {"e": "👑☝️", "zh": "后来新国王来了。他喜欢让大家一个一个地吹。", "en": "Later a new king came. He liked to hear the players one at a time."},
+        {"e": "🌙🏃", "zh": "那个人吓坏了，连夜偷偷跑了。没有真本领，早晚会露出来。", "en": "The man was scared and ran away in the night. Without real skill, you will be found out."}
+      ]
+    },
+    {
+      "id": "snipe_clam", "type": "fable", "zh": "鹬蚌相争", "en": "The Snipe and the Clam", "icon": "🐚",
+      "pages": [
+        {"e": "🐚☀️", "zh": "河边，一只河蚌张开壳晒太阳。", "en": "By the river, a clam opened its shell to lie in the sun."},
+        {"e": "🐦🐚", "zh": "一只鹬鸟飞来啄它的肉。河蚌马上合上壳，夹住了鸟嘴。", "en": "A snipe flew down to peck at it. The clam snapped its shell shut on the bird's beak."},
+        {"e": "😠😠", "zh": "鹬鸟说：“快松开！”河蚌说：“你先松开！”谁也不肯让。", "en": "The snipe said, \"Let go!\" The clam said, \"You let go first!\" Neither would give in."},
+        {"e": "🎣😄", "zh": "一个渔夫走过来，一下子把他们两个都抓走了。", "en": "A fisherman walked by and picked them both up at once."},
+        {"e": "🤝", "zh": "两个人争来争去，好处都让别人拿走了。", "en": "When two keep fighting, someone else walks away with the prize."}
+      ]
+    },
+    {
+      "id": "iron_needle", "type": "fable", "zh": "铁杵磨成针", "en": "Grinding an Iron Rod into a Needle", "icon": "🧵",
+      "pages": [
+        {"e": "👦📖", "zh": "有个小男孩不爱读书，常常偷偷跑出去玩。", "en": "A little boy did not like to study. He often ran off to play."},
+        {"e": "👵🪨", "zh": "一天，他看见一位老奶奶在石头上磨一根粗粗的铁棒。", "en": "One day he saw an old granny rubbing a thick iron rod on a stone."},
+        {"e": "👦❓", "zh": "他问：“奶奶，您在做什么？”奶奶说：“我要把它磨成针。”", "en": "He asked, \"Granny, what are you doing?\" She said, \"I am grinding this into a needle.\""},
+        {"e": "👵💬", "zh": "他说：“这么粗，怎么磨得成？”奶奶说：“天天磨，总会成的。”", "en": "He said, \"It is so thick! How can you?\" She said, \"I rub it every day. One day it will be done.\""},
+        {"e": "📚✨", "zh": "小男孩明白了，回去认真读书。只要坚持，就能成功。", "en": "The boy understood and went back to study hard. If you keep at it, you will succeed."}
+      ]
+    },
+    {
+      "id": "red_hood", "type": "fairy", "zh": "小红帽", "en": "Little Red Riding Hood", "icon": "👧",
+      "pages": [
+        {"e": "👧🧺", "zh": "小红帽带着蛋糕，去看望生病的外婆。", "en": "Little Red Riding Hood took a cake to visit her sick grandmother."},
+        {"e": "🐺🌲", "zh": "森林里，大灰狼问她：“你要去哪里呀？”小红帽告诉了他。", "en": "In the forest, a big bad wolf asked, \"Where are you going?\" And she told him."},
+        {"e": "🏠", "zh": "大灰狼抢先跑到外婆家，把外婆关起来，自己躺在床上。", "en": "The wolf ran ahead to Grandmother's house, locked her away, and lay down in her bed."},
+        {"e": "😲", "zh": "小红帽说：“外婆，你的耳朵好大呀！嘴巴也好大呀！”", "en": "\"Grandmother, what big ears you have! And what a big mouth!\" said Little Red Riding Hood."},
+        {"e": "🪓", "zh": "猎人听见喊声赶来，赶走了大灰狼，救出了外婆。", "en": "A hunter heard the cries, chased the wolf away and saved Grandmother."}
+      ]
+    },
+    {
+      "id": "ugly_duckling", "type": "fairy", "zh": "丑小鸭", "en": "The Ugly Duckling", "icon": "🦢",
+      "pages": [
+        {"e": "🥚", "zh": "鸭妈妈的蛋孵出来了，有一只小鸭又大又灰。", "en": "Mother Duck's eggs hatched. One duckling was big and gray."},
+        {"e": "😢", "zh": "大家都笑他丑，不和他玩，丑小鸭很伤心。", "en": "Everyone laughed at him and would not play with him. The ugly duckling was very sad."},
+        {"e": "❄️", "zh": "他独自离开了家，度过了又冷又长的冬天。", "en": "He left home all alone and lived through a long, cold winter."},
+        {"e": "🌷", "zh": "春天来了，他在湖水里看见了自己的影子。", "en": "Spring came, and he saw himself in the water of the lake."},
+        {"e": "🦢", "zh": "原来，他已经变成了一只美丽的白天鹅！", "en": "He had grown into a beautiful white swan!"}
+      ]
+    },
+    {
+      "id": "three_pigs", "type": "fairy", "zh": "三只小猪", "en": "The Three Little Pigs", "icon": "🐷",
+      "pages": [
+        {"e": "🐷🐷🐷", "zh": "三只小猪长大了，要自己盖房子。", "en": "Three little pigs grew up and went to build their own houses."},
+        {"e": "🛖", "zh": "老大盖了草房子，老二盖了木头房子，很快就盖好了。", "en": "The first pig built a house of straw, and the second a house of wood. They finished quickly."},
+        {"e": "🧱", "zh": "老三不怕辛苦，一块一块地盖了一座砖头房子。", "en": "The third pig worked hard and built a house of bricks, one by one."},
+        {"e": "🐺💨", "zh": "大灰狼来了，他一吹，草房子和木头房子都倒了。", "en": "The big bad wolf came. He huffed and puffed, and blew down the straw house and the wood house."},
+        {"e": "🏠", "zh": "三只小猪躲进砖头房子，大灰狼怎么吹也吹不倒。", "en": "The three pigs hid in the brick house, and the wolf could not blow it down."}
+      ]
+    },
+    {
+      "id": "turnip", "type": "fairy", "zh": "拔萝卜", "en": "The Giant Turnip", "icon": "🥕",
+      "pages": [
+        {"e": "👴🥕", "zh": "老爷爷种了一个萝卜，萝卜长得又大又圆。", "en": "Grandpa planted a turnip, and it grew big and round."},
+        {"e": "👵", "zh": "老爷爷拔呀拔，拔不动，叫来了老奶奶。", "en": "Grandpa pulled and pulled, but it would not move. He called Grandma."},
+        {"e": "👧", "zh": "老奶奶也拔不动，又叫来了小姑娘。", "en": "They still could not pull it up, so they called the little girl."},
+        {"e": "🐶🐱🐭", "zh": "小狗、小猫和小老鼠也都来帮忙。", "en": "The dog, the cat and the little mouse all came to help."},
+        {"e": "🎉", "zh": "嗨哟嗨哟，大萝卜终于拔出来了！人多力量大。", "en": "Heave-ho! Out came the giant turnip at last! Many hands make light work."}
+      ]
+    },
+    {
+      "id": "snow_white", "type": "fairy", "zh": "白雪公主", "en": "Snow White", "icon": "👸",
+      "pages": [
+        {"e": "👸❄️", "zh": "白雪公主又美丽又善良，大家都喜欢她。", "en": "Snow White was beautiful and kind, and everyone loved her."},
+        {"e": "👑😠", "zh": "王后不喜欢她比自己美，把她赶进了大森林。", "en": "The queen hated that Snow White was prettier than her, and sent her away into the deep forest."},
+        {"e": "🌲🏡", "zh": "她在森林里找到一座小屋，里面住着七个小矮人。", "en": "In the forest she found a little house where seven dwarfs lived."},
+        {"e": "👵🍎", "zh": "王后扮成老婆婆，送来一个毒苹果。公主咬了一口，就睡着了。", "en": "The queen dressed up as an old woman and brought a bad apple. One bite, and Snow White fell asleep."},
+        {"e": "🤴🍎", "zh": "王子来了，苹果从公主嘴里掉出来，她醒了。", "en": "A prince came. The bit of apple fell out of her mouth, and she woke up."},
+        {"e": "💒", "zh": "公主和王子结婚了。王后跑得远远的，再也没有回来。", "en": "Snow White married the prince. The queen ran far away and never came back."}
+      ]
+    },
+    {
+      "id": "cinderella", "type": "fairy", "zh": "灰姑娘", "en": "Cinderella", "icon": "👠",
+      "pages": [
+        {"e": "🧹", "zh": "灰姑娘每天扫地、洗衣服，后妈和姐姐们什么也不干。", "en": "Cinderella swept and washed every day, while her stepmother and stepsisters did nothing."},
+        {"e": "🏰🎶", "zh": "王宫要开舞会，姐姐们都去了，灰姑娘只能留在家里。", "en": "There was a ball at the palace. The sisters went, but Cinderella had to stay home."},
+        {"e": "🧚🎃", "zh": "仙女来了，把南瓜变成马车，还给了她漂亮的裙子和水晶鞋。", "en": "A fairy came. She turned a pumpkin into a coach and gave her a lovely dress and glass slippers."},
+        {"e": "💃🕛", "zh": "灰姑娘和王子跳舞。十二点的钟响了，她赶快跑回家。", "en": "Cinderella danced with the prince. When the clock struck twelve, she hurried home."},
+        {"e": "👠", "zh": "她跑掉了一只水晶鞋。王子拿着鞋子，到处找她。", "en": "She lost one glass slipper as she ran. The prince took it and looked for her everywhere."},
+        {"e": "👸🤴", "zh": "鞋子穿在灰姑娘脚上正合适。王子找到了她，他们结婚了。", "en": "The slipper fit Cinderella's foot just right. The prince had found her, and they got married."}
+      ]
+    },
+    {
+      "id": "frog_prince", "type": "fairy", "zh": "青蛙王子", "en": "The Frog Prince", "icon": "🐸",
+      "pages": [
+        {"e": "👸🟡", "zh": "小公主在井边玩金球，金球“扑通”一声掉进了井里。", "en": "A little princess was playing with her golden ball by the well. Plop! It fell in."},
+        {"e": "🐸🟡", "zh": "青蛙说：“我帮你捡球，你要和我做好朋友。”公主答应了。", "en": "A frog said, \"I will get your ball if you will be my friend.\" The princess said yes."},
+        {"e": "👸🏰", "zh": "公主拿到金球就跑回家，把青蛙忘在了井边。", "en": "The princess took her ball and ran home, leaving the frog behind at the well."},
+        {"e": "🚪🐸", "zh": "青蛙来敲门。国王说：“答应别人的事，一定要做到。”", "en": "The frog came knocking at the door. The king said, \"You must always keep your promise.\""},
+        {"e": "🍽️🐸", "zh": "公主请青蛙一起吃饭，慢慢地，他们成了好朋友。", "en": "The princess let the frog eat with her, and little by little they became good friends."},
+        {"e": "🤴✨", "zh": "青蛙忽然变成了王子！原来他被巫婆施了魔法。", "en": "Suddenly the frog turned into a prince! A witch had put a spell on him."}
+      ]
+    },
+    {
+      "id": "seven_goats", "type": "fairy", "zh": "狼和七只小羊", "en": "The Wolf and the Seven Little Goats", "icon": "🐐",
+      "pages": [
+        {"e": "🐐🧺", "zh": "羊妈妈要出门，她说：“谁来敲门都不要开，小心大灰狼。”", "en": "Mother Goat was going out. \"Do not open the door for anyone,\" she said. \"Watch out for the wolf.\""},
+        {"e": "🐺🚪", "zh": "大灰狼来敲门：“我是妈妈。”小羊说：“你的声音粗，你是狼！”", "en": "The wolf knocked. \"It's Mother.\" The kids said, \"Your voice is rough. You are the wolf!\""},
+        {"e": "🐺🐾", "zh": "狼把爪子涂白，把声音变细，小羊上当了，打开了门。", "en": "The wolf made his paws white and his voice soft. The kids were tricked and opened the door."},
+        {"e": "🐺🕰️", "zh": "狼冲进来，小羊们东躲西藏。最小的羊躲进了大钟里。", "en": "The wolf rushed in and the kids hid everywhere. The smallest one hid inside the big clock."},
+        {"e": "🐐💨", "zh": "妈妈回来了，用羊角把狼顶出门。狼吓得逃走了。", "en": "Mother came home and pushed the wolf out with her horns. The wolf ran away in fright."},
+        {"e": "🐐❤️", "zh": "小羊们一个个钻出来，抱住妈妈。他们再也不乱开门了。", "en": "One by one the kids came out and hugged Mother. They never opened the door to strangers again."}
+      ]
+    },
+    {
+      "id": "sleeping_beauty", "type": "fairy", "zh": "睡美人", "en": "Sleeping Beauty", "icon": "😴",
+      "pages": [
+        {"e": "👶🎉", "zh": "国王和王后生了一个小公主，请仙女们来祝福她。", "en": "The king and queen had a baby princess, and they asked the fairies to come and bless her."},
+        {"e": "🧙😠", "zh": "一个生气的老仙女说：“公主长大会被纺锤扎到手，一睡不醒。”", "en": "An angry old fairy said, \"One day she will prick her finger on a spindle and sleep forever.\""},
+        {"e": "🧚✨", "zh": "好仙女说：“别怕，她只是睡一百年，王子会叫醒她。”", "en": "A good fairy said, \"Don't be afraid. She will only sleep a hundred years, and a prince will wake her.\""},
+        {"e": "🧵😴", "zh": "公主长大了，真的被纺锤扎了一下，城堡里的人全都睡着了。", "en": "The princess grew up and did prick her finger. Everyone in the castle fell fast asleep."},
+        {"e": "🌹🏰", "zh": "城堡外面长满了玫瑰，一百年过去了。", "en": "Roses grew all around the castle, and a hundred years went by."},
+        {"e": "🤴💋", "zh": "王子走进城堡，轻轻亲了公主一下，公主醒了，大家也都醒了。", "en": "A prince walked in and gave the princess a gentle kiss. She woke up, and so did everyone else."}
+      ]
+    },
+    {
+      "id": "hansel_gretel", "type": "fairy", "zh": "糖果屋", "en": "Hansel and Gretel", "icon": "🍬",
+      "pages": [
+        {"e": "🌲👫", "zh": "哥哥和妹妹在大森林里迷路了，肚子饿得咕咕叫。", "en": "A brother and sister, Hansel and Gretel, were lost in the big forest, and their tummies rumbled."},
+        {"e": "🍭🏠", "zh": "他们看见一座小屋，是用面包、蛋糕和糖果做的。", "en": "They saw a little house made of bread, cake and candy."},
+        {"e": "🧙🔒", "zh": "屋里住着坏巫婆。她把哥哥关进笼子，让妹妹干活。", "en": "A bad witch lived there. She shut the brother in a cage and made the sister work."},
+        {"e": "🚪💥", "zh": "巫婆弯腰看大柜子，妹妹一推，把她关在了里面。", "en": "The witch bent down to look into a big cupboard. The sister gave a push and shut her inside."},
+        {"e": "🗝️🏃", "zh": "妹妹打开笼子救出哥哥，两个人手拉手跑出了糖果屋。", "en": "The sister opened the cage and freed her brother. Hand in hand, they ran out of the candy house."},
+        {"e": "🏡❤️", "zh": "他们找到了回家的路，爸爸紧紧抱住了他们。", "en": "They found the way home, and their father hugged them tight."}
+      ]
+    },
+    {
+      "id": "bremen_musicians", "type": "fairy", "zh": "不来梅的音乐家", "en": "The Town Musicians of Bremen", "icon": "🎺",
+      "pages": [
+        {"e": "🐴🎵", "zh": "老驴子干不动活了，他想去不来梅当音乐家。", "en": "An old donkey was too tired to work, so he set off for Bremen to become a musician."},
+        {"e": "🐶🐱🐓", "zh": "路上，老狗、老猫和大公鸡也跟着他一起走。", "en": "On the way, an old dog, an old cat and a rooster came along with him."},
+        {"e": "🌙🏠", "zh": "天黑了，他们看见一座小屋，里面有一伙强盗在吃饭。", "en": "Night fell. They saw a little house where a band of robbers sat eating."},
+        {"e": "🐓🎶", "zh": "驴、狗、猫、鸡叠在一起，一齐大叫，冲进了窗户。", "en": "Donkey, dog, cat and rooster stood on each other's backs, all shouted at once, and burst through the window."},
+        {"e": "🏃💨", "zh": "强盗以为是妖怪来了，吓得逃走了，再也不敢回来。", "en": "The robbers thought a monster had come. They ran away in fright and never dared come back."},
+        {"e": "🏠🎵", "zh": "四个好朋友住进小屋，天天一起唱歌，过得很快乐。", "en": "The four friends moved into the house and sang together happily every day."}
+      ]
+    },
+    {
+      "id": "rapunzel", "type": "fairy", "zh": "长发公主", "en": "Rapunzel", "icon": "🏰",
+      "pages": [
+        {"e": "🧙👶", "zh": "巫婆把一个小女孩带走了，给她起名叫长发公主。", "en": "A witch took a baby girl away and named her Rapunzel."},
+        {"e": "🏰", "zh": "巫婆把她关在高高的塔里。塔没有门，只有一扇小窗。", "en": "The witch shut her in a tall tower. It had no door, only one little window."},
+        {"e": "💇✨", "zh": "她的金头发又长又亮。巫婆喊一声，就拉着头发爬上去。", "en": "Her golden hair was long and shiny. The witch would call out, then climb up by her hair."},
+        {"e": "🤴🎶", "zh": "王子听见她唱歌，也拉着头发爬上塔，两个人成了好朋友。", "en": "A prince heard her singing. He climbed up her hair too, and the two became good friends."},
+        {"e": "🧙✂️", "zh": "巫婆发现了，剪掉她的长发，把她赶到很远的地方。", "en": "The witch found out. She cut off the long hair and sent Rapunzel far, far away."},
+        {"e": "🤴💕", "zh": "王子走了很远的路，终于找到了她，他们再也不分开。", "en": "The prince walked a long, long way and found her at last. They were never parted again."}
+      ]
+    },
+    {
+      "id": "elves_shoemaker", "type": "fairy", "zh": "小精灵和鞋匠", "en": "The Elves and the Shoemaker", "icon": "👞",
+      "pages": [
+        {"e": "👞✂️", "zh": "鞋匠很穷，只剩下做一双鞋的皮子了。他把皮子剪好就去睡了。", "en": "A poor shoemaker had leather for just one pair of shoes. He cut it out and went to bed."},
+        {"e": "✨👞", "zh": "第二天早上，桌上放着一双做好的新鞋，漂亮极了。", "en": "Next morning, a finished pair of shoes stood on the table. They were beautiful!"},
+        {"e": "💰👞", "zh": "鞋子卖了好价钱。从此每天早上，都有做好的新鞋。", "en": "The shoes sold for a good price. After that, new shoes were ready every morning."},
+        {"e": "🧝🌙", "zh": "夜里，鞋匠和妻子偷偷看：原来是两个小精灵在做鞋。", "en": "One night the shoemaker and his wife peeked. Two little elves were making the shoes!"},
+        {"e": "🧵👕", "zh": "小精灵没有衣服穿。鞋匠和妻子给他们做了小衣服和小鞋子。", "en": "The elves had no clothes. So the shoemaker and his wife made them tiny clothes and tiny shoes."},
+        {"e": "🧝🎉", "zh": "小精灵穿上新衣服，高兴地跳着舞走了。鞋匠一家越过越好。", "en": "The elves put on their new clothes and danced away. The shoemaker's family did well ever after."}
+      ]
+    },
+    {
+      "id": "golden_goose_tale", "type": "fairy", "zh": "金鹅", "en": "The Golden Goose", "icon": "🦆",
+      "pages": [
+        {"e": "🍞👴", "zh": "老三心肠好，在森林里把面包分给了一位老爷爷。", "en": "The youngest brother had a kind heart. In the forest he shared his bread with an old man."},
+        {"e": "🌳🦆✨", "zh": "老爷爷让他砍倒一棵树，树下有一只金光闪闪的鹅。", "en": "The old man told him to cut down a tree. Under it sat a goose with shining golden feathers."},
+        {"e": "👧👧👧", "zh": "三个姑娘想拔金羽毛，手一碰，就粘在了鹅身上。", "en": "Three girls tried to pull out a golden feather. One touch, and they were stuck to the goose."},
+        {"e": "🏃🏃🏃", "zh": "后面的人想拉开她们，也粘住了。大家排成一长串跟着跑。", "en": "People who tried to pull them off got stuck too. They all ran along in one long line."},
+        {"e": "👸😂", "zh": "有个公主从来不笑。她看见这一长串人，哈哈大笑起来。", "en": "There was a princess who never laughed. When she saw the long line, she laughed out loud."},
+        {"e": "👑💒", "zh": "国王很高兴，让老三和公主结了婚。", "en": "The king was so pleased that he let the youngest brother marry the princess."}
+      ]
+    },
+    {
+      "id": "fisherman_fish", "type": "fairy", "zh": "渔夫和金鱼", "en": "The Fisherman and the Golden Fish", "icon": "🐠",
+      "pages": [
+        {"e": "🎣🏚️", "zh": "老渔夫和老太婆住在海边的破房子里。", "en": "An old fisherman and his wife lived in a shabby hut by the sea."},
+        {"e": "🐠✨", "zh": "渔夫网到一条会说话的金鱼。金鱼求他，他就把金鱼放了。", "en": "The fisherman caught a golden fish that could talk. It begged him, so he let it go."},
+        {"e": "🏠", "zh": "老太婆知道了，要新木盆，又要新房子，金鱼都给了她。", "en": "When his wife heard, she asked for a new washtub, then a new house. The fish gave her both."},
+        {"e": "🏰👑", "zh": "老太婆还不满足，又要大宫殿，还要当女王。", "en": "Still she was not happy. She wanted a great palace, and then she wanted to be queen."},
+        {"e": "🐠🌊", "zh": "最后她要金鱼来给她干活。金鱼不说话，尾巴一摆游走了。", "en": "At last she wanted the fish to work for her. The fish said nothing, flicked its tail and swam away."},
+        {"e": "🏚️", "zh": "宫殿不见了，老太婆又坐在破房子前。太贪心，什么也得不到。", "en": "The palace was gone, and she sat by the old hut again. If you are greedy, you end up with nothing."}
+      ]
+    },
+    {
+      "id": "emperors_new_clothes", "type": "fairy", "zh": "皇帝的新装", "en": "The Emperor's New Clothes", "icon": "👑",
+      "pages": [
+        {"e": "👑👔", "zh": "有个皇帝最爱穿新衣服，每天要换好多套。", "en": "There was an emperor who loved new clothes and changed them many times a day."},
+        {"e": "🧵😏", "zh": "两个骗子说：“我们能织最美的布，可是笨人看不见。”", "en": "Two tricksters said, \"We can weave the finest cloth, but silly people cannot see it.\""},
+        {"e": "👀❓", "zh": "织布机上什么也没有。可是大家怕被说笨，都说：“真好看！”", "en": "The loom was empty. But nobody wanted to look silly, so they all said, \"How lovely!\""},
+        {"e": "👑🚶", "zh": "皇帝“穿”着新衣服上街了，其实他只穿着小短裤。", "en": "The emperor walked down the street in his \"new clothes\". Really, he had on only his underpants."},
+        {"e": "👦📣", "zh": "一个小孩大声说：“他什么衣服也没穿呀！”", "en": "A little child called out, \"But he has no clothes on at all!\""},
+        {"e": "😂😳", "zh": "大家都笑了。皇帝脸红了，他知道自己上当了。", "en": "Everybody laughed. The emperor turned red. He knew he had been tricked."}
+      ]
+    },
+    {
+      "id": "thumbelina", "type": "fairy", "zh": "拇指姑娘", "en": "Thumbelina", "icon": "🌷",
+      "pages": [
+        {"e": "🌷👧", "zh": "一朵花开了，里面坐着一个小姑娘，只有拇指那么大。", "en": "A flower opened, and inside sat a tiny girl no bigger than a thumb."},
+        {"e": "🐸🐟", "zh": "一只癞蛤蟆把她背走了。小鱼咬断荷叶的茎，帮她漂走了。", "en": "A toad carried her off. Little fish nibbled through the lily stem and helped her float away."},
+        {"e": "❄️🐭", "zh": "冬天来了，好冷啊。田鼠婆婆让她住进了暖和的家。", "en": "Winter came, and it was so cold. An old field mouse let her stay in her warm home."},
+        {"e": "🐦💗", "zh": "她发现一只冻坏的燕子，天天照顾他，燕子好起来了。", "en": "She found a swallow stiff with cold. She cared for him every day until he was well."},
+        {"e": "🐦☁️", "zh": "春天，燕子说：“坐到我背上来！”带着她飞向温暖的地方。", "en": "In spring the swallow said, \"Climb on my back!\" and he flew her to a warm land."},
+        {"e": "🌸🧚", "zh": "花里住着小小的花王子。拇指姑娘有了翅膀，过得很快乐。", "en": "In a flower lived a tiny flower prince. Thumbelina got wings of her own and lived happily."}
+      ]
+    },
+    {
+      "id": "princess_pea", "type": "fairy", "zh": "豌豆公主", "en": "The Princess and the Pea", "icon": "🛏️",
+      "pages": [
+        {"e": "🤴🔍", "zh": "王子想找一位真正的公主，找来找去都没找到。", "en": "A prince wanted to find a real princess. He looked and looked but could not find one."},
+        {"e": "⛈️🚪", "zh": "一个下大雨的晚上，有个姑娘来敲门，说自己是公主。", "en": "One rainy night a girl knocked at the door and said she was a princess."},
+        {"e": "🟢🛏️", "zh": "王后在床上放了一粒豌豆，又铺了二十层厚厚的垫子。", "en": "The queen put one pea on the bed and piled twenty thick mattresses on top."},
+        {"e": "🛏️😣", "zh": "早上，姑娘说：“床上有个硬东西，我一夜没睡好。”", "en": "In the morning the girl said, \"There was something hard in the bed. I hardly slept all night.\""},
+        {"e": "👸💒", "zh": "隔着那么多垫子还能感觉到，她是真正的公主！王子和她结婚了。", "en": "She felt it through all those mattresses, so she was a real princess! The prince married her."}
+      ]
+    },
+    {
+      "id": "little_mermaid", "type": "fairy", "zh": "海的女儿", "en": "The Little Mermaid", "icon": "🧜",
+      "pages": [
+        {"e": "🧜🌊", "zh": "海底住着小美人鱼，她很想看看海上面的世界。", "en": "A little mermaid lived deep in the sea. She longed to see the world above the water."},
+        {"e": "⛵⛈️", "zh": "暴风雨打翻了大船，小美人鱼把王子救到了岸上。", "en": "A storm tipped over a big ship, and the little mermaid carried the prince safely to shore."},
+        {"e": "🧙🧪", "zh": "她想变成人。海巫婆给了她两条腿，却拿走了她好听的声音。", "en": "She wished to be human. The sea witch gave her two legs but took away her lovely voice."},
+        {"e": "🤴🤐", "zh": "王子对她很好，可是她不能说话，王子不知道是她救了自己。", "en": "The prince was kind to her. But she could not speak, so he never knew she had saved him."},
+        {"e": "💒", "zh": "王子和别的公主结婚了。小美人鱼没有生气，还祝福他们。", "en": "The prince married another princess. The little mermaid was not angry. She wished them well."},
+        {"e": "🌈☁️", "zh": "善良的她变成了天空的小仙子，快乐地飞在云彩里。", "en": "Because she was so kind, she became a spirit of the air and flew happily among the clouds."}
+      ]
+    },
+    {
+      "id": "wild_swans", "type": "fairy", "zh": "野天鹅", "en": "The Wild Swans", "icon": "🦢",
+      "pages": [
+        {"e": "👸🤴", "zh": "小公主有十一个哥哥，他们一家人很快乐。", "en": "A little princess had eleven brothers, and they were a happy family."},
+        {"e": "🧙🦢", "zh": "坏王后用魔法把哥哥们变成了野天鹅，飞走了。", "en": "A wicked queen used magic to turn the brothers into wild swans, and they flew away."},
+        {"e": "🧚🌿", "zh": "仙女说：“用扎手的草织十一件衣服，织完以前不能说话。”", "en": "A fairy said, \"Knit eleven shirts from prickly plants, and do not speak until you are done.\""},
+        {"e": "🧶🤐", "zh": "草把手扎得很疼，公主不哭也不说话，一直织呀织。", "en": "The plants stung her hands, but she did not cry or speak. She just kept knitting."},
+        {"e": "🦢👕", "zh": "天鹅飞来了，公主把衣服披在他们身上，哥哥们变回来了！", "en": "The swans flew down. She threw the shirts over them, and they turned back into her brothers!"},
+        {"e": "🤗❤️", "zh": "公主终于可以说话了。她和哥哥们抱在一起，开心极了。", "en": "At last the princess could speak again. She and her brothers hugged, as happy as could be."}
+      ]
+    },
+    {
+      "id": "nightingale", "type": "fairy", "zh": "夜莺", "en": "The Nightingale", "icon": "🐦",
+      "pages": [
+        {"e": "🐦🎶", "zh": "森林里有一只小夜莺，歌声好听极了。", "en": "In the forest lived a little nightingale with the sweetest song."},
+        {"e": "👑😢", "zh": "皇帝请它到王宫唱歌，听着听着，感动得流下了眼泪。", "en": "The emperor asked it to sing at the palace. As he listened, happy tears ran down his face."},
+        {"e": "🎁💎", "zh": "有人送来一只镶着宝石的假鸟，一上发条就会唱歌。", "en": "Then someone sent a toy bird covered in jewels. Wind it up, and it sang."},
+        {"e": "🐦🌲", "zh": "大家都爱听假鸟唱，真夜莺悄悄飞回了森林。", "en": "Everyone loved the toy bird's song, and the real nightingale quietly flew back to the forest."},
+        {"e": "👑🤒", "zh": "后来假鸟坏了，皇帝也生病了，没有人唱歌给他听。", "en": "Later the toy bird broke. The emperor fell ill, and there was no one to sing to him."},
+        {"e": "🐦☀️", "zh": "夜莺飞回来为他唱歌，皇帝的病好了，他们成了好朋友。", "en": "The nightingale flew back and sang for him. The emperor got well, and they became good friends."}
+      ]
+    },
+    {
+      "id": "goldilocks", "type": "fairy", "zh": "金发姑娘和三只熊", "en": "Goldilocks and the Three Bears", "icon": "🐻",
+      "pages": [
+        {"e": "🐻🐻🐻", "zh": "熊爸爸、熊妈妈和小熊煮好了粥，出门去散步。", "en": "Father Bear, Mother Bear and Baby Bear cooked their porridge and went out for a walk."},
+        {"e": "👧🚪", "zh": "金发姑娘走进了小熊家，家里一个人也没有。", "en": "Goldilocks walked into the bears' house. Nobody was home."},
+        {"e": "🥣😋", "zh": "她尝了三碗粥，小碗的不烫也不凉，她全吃光了。", "en": "She tasted three bowls of porridge. The little bowl was not too hot or too cold, so she ate it all."},
+        {"e": "🪑💥", "zh": "她坐上小椅子，“咔嚓”一声，椅子坏了。", "en": "She sat on the little chair. Crack! The chair broke."},
+        {"e": "🛏️😴", "zh": "她躺到小床上，舒舒服服地睡着了。", "en": "She lay down on the little bed and fell fast asleep, snug and cozy."},
+        {"e": "🐻😲", "zh": "三只熊回来了。金发姑娘吓了一跳，跳下床，飞快地跑回了家。", "en": "The three bears came home. Goldilocks woke with a start, jumped out of bed and ran all the way home."}
+      ]
+    },
+    {
+      "id": "jack_beanstalk", "type": "fairy", "zh": "杰克与豆茎", "en": "Jack and the Beanstalk", "icon": "🌱",
+      "pages": [
+        {"e": "👦🐄", "zh": "杰克家里很穷，妈妈让他把奶牛牵去卖掉。", "en": "Jack's family was poor, so his mother sent him to sell their cow."},
+        {"e": "🥜✨", "zh": "杰克用奶牛换了几颗神奇的豆子，妈妈生气地把豆子扔出窗外。", "en": "Jack traded the cow for a few magic beans. His mother was cross and threw them out the window."},
+        {"e": "🌱☁️", "zh": "第二天，豆子长成了高高的豆茎，一直伸到云里。", "en": "Next day the beans had grown into a tall beanstalk that reached right up into the clouds."},
+        {"e": "🏰🐔", "zh": "杰克爬上去，看见巨人的城堡，里面有一只会下金蛋的母鸡。", "en": "Jack climbed up and found a giant's castle. Inside was a hen that laid golden eggs."},
+        {"e": "🐔🥚", "zh": "杰克抱着母鸡往下爬，巨人在后面追。", "en": "Jack climbed down with the hen in his arms, and the giant came after him."},
+        {"e": "🪓🌱", "zh": "杰克一落地就砍断豆茎，巨人下不来了。他和妈妈过上了好日子。", "en": "Jack reached the ground and chopped the beanstalk. The giant could not get down. Jack and his mother lived well."}
+      ]
+    },
+    {
+      "id": "gingerbread_man", "type": "fairy", "zh": "姜饼人", "en": "The Gingerbread Man", "icon": "🍪",
+      "pages": [
+        {"e": "👵🍪", "zh": "老奶奶烤了一个姜饼人。烤箱一打开，他跳出来就跑。", "en": "An old woman baked a gingerbread man. When she opened the oven, he jumped out and ran."},
+        {"e": "🍪🏃", "zh": "“跑呀跑，快快跑，你们追不上我，我是姜饼人！”", "en": "\"Run, run, as fast as you can! You can't catch me, I'm the Gingerbread Man!\""},
+        {"e": "👴🐄🐴", "zh": "老爷爷追，老奶奶追，奶牛和马也来追，谁都追不上他。", "en": "The old man ran, the old woman ran, a cow and a horse ran too. Nobody could catch him."},
+        {"e": "🦊🌊", "zh": "河边，狐狸说：“我背你过河吧，站到我鼻子上来。”", "en": "At the river a fox said, \"I will carry you across. Come and stand on my nose.\""},
+        {"e": "🦊😮", "zh": "狐狸张开了大嘴巴！姜饼人用力一跳，跳到岸上，又跑远了。", "en": "The fox opened his big mouth! The gingerbread man took a great leap to the bank and ran off again."}
+      ]
+    },
+    {
+      "id": "little_red_hen", "type": "fairy", "zh": "小红母鸡", "en": "The Little Red Hen", "icon": "🐔",
+      "pages": [
+        {"e": "🐔🌾", "zh": "小红母鸡捡到一些麦粒。“谁来帮我种麦子？”", "en": "The little red hen found some grains of wheat. \"Who will help me plant the wheat?\""},
+        {"e": "🐱🐶🦆", "zh": "小猫、小狗和小鸭都说：“我不干！”小红母鸡就自己种。", "en": "\"Not I!\" said the cat, the dog and the duck. So the little red hen planted it herself."},
+        {"e": "🌾💪", "zh": "割麦子、磨面粉，他们还是说：“我不干！”她又自己干。", "en": "Cutting the wheat, grinding the flour: still they said, \"Not I!\" So she did it herself again."},
+        {"e": "🍞😋", "zh": "香喷喷的面包烤好了。“谁来帮我吃面包？”“我来！我来！”", "en": "The bread was baked and smelled so good. \"Who will help me eat the bread?\" \"I will! I will!\""},
+        {"e": "🐔🐥🍞", "zh": "小红母鸡说：“干活的人才有面包吃。”她和小鸡们吃了。", "en": "The little red hen said, \"Only those who work get bread.\" She and her chicks ate it."},
+        {"e": "🤝🌾", "zh": "下一次，小猫、小狗和小鸭都抢着来帮忙了。", "en": "Next time, the cat, the dog and the duck all rushed to help."}
+      ]
+    },
+    {
+      "id": "three_billy_goats", "type": "fairy", "zh": "三只山羊", "en": "The Three Billy Goats Gruff", "icon": "🌉",
+      "pages": [
+        {"e": "🐐🐐🐐", "zh": "三只山羊想过桥，到对面的山坡上吃青草。", "en": "Three billy goats wanted to cross the bridge to eat the green grass on the far hillside."},
+        {"e": "🌉👹", "zh": "桥下住着一个凶巴巴的山怪，他不让别人过桥。", "en": "Under the bridge lived a grumpy troll who would not let anyone cross."},
+        {"e": "🐐🌉", "zh": "小山羊“踢踏踢踏”上了桥。他说：“等我哥哥吧，他比我大。”", "en": "Trip, trap, the littlest goat went onto the bridge. \"Wait for my brother,\" he said. \"He is bigger.\""},
+        {"e": "🐐🐐", "zh": "二山羊也说：“等我大哥吧，他比我大得多。”山怪放他过去了。", "en": "The middle goat said, \"Wait for my big brother. He is much bigger.\" The troll let him pass too."},
+        {"e": "🐐💦", "zh": "大山羊来了。他用大角一顶，把山怪顶进了河里。", "en": "Then the biggest goat came. With one push of his big horns, he tossed the troll into the river."},
+        {"e": "🐐🌿", "zh": "山怪逃走了，再也不敢回来。三只山羊吃到了嫩嫩的青草。", "en": "The troll ran off and never dared come back. The three goats ate the sweet green grass."}
+      ]
+    },
+    {
+      "id": "puss_in_boots", "type": "fairy", "zh": "穿靴子的猫", "en": "Puss in Boots", "icon": "🐱",
+      "pages": [
+        {"e": "👦🐱", "zh": "一个穷小伙子只有一只猫。猫说：“给我一双靴子，我来帮你。”", "en": "A poor young man had nothing but a cat. The cat said, \"Give me a pair of boots and I will help you.\""},
+        {"e": "🐱👢🐇", "zh": "猫穿上靴子，抓了兔子送给国王，说是主人送的礼物。", "en": "The cat pulled on the boots, caught a rabbit and gave it to the king as a gift from his master."},
+        {"e": "🏞️👑", "zh": "猫让主人到河里洗澡，又请路过的国王送他漂亮的衣服。", "en": "The cat told his master to bathe in the river, then asked the passing king to give him fine clothes."},
+        {"e": "🏰👹", "zh": "城堡里住着会变身的妖怪。猫说：“你能变成小老鼠吗？”", "en": "In a castle lived an ogre who could change shape. The cat said, \"Can you turn into a tiny mouse?\""},
+        {"e": "🐱🐭", "zh": "妖怪变成了小老鼠，猫一扑，老鼠吓得逃走了，再也没回来。", "en": "The ogre became a mouse. The cat pounced, and the mouse ran away in fright and never came back."},
+        {"e": "🏰💒", "zh": "小伙子住进了城堡，和公主结了婚，猫也过上了好日子。", "en": "The young man moved into the castle and married the princess, and the cat lived well too."}
+      ]
+    },
+    {
+      "id": "beauty_beast", "type": "fairy", "zh": "美女与野兽", "en": "Beauty and the Beast", "icon": "🌹",
+      "pages": [
+        {"e": "🏰🌹", "zh": "爸爸在一座城堡的花园里，给小女儿摘了一朵玫瑰。", "en": "In the garden of a castle, a father picked a rose for his youngest daughter, Beauty."},
+        {"e": "👹😠", "zh": "野兽生气了。小女儿为了救爸爸，自己来到城堡住下。", "en": "The Beast was angry. To save her father, Beauty came to live in the castle herself."},
+        {"e": "👹🍽️", "zh": "野兽样子很吓人，可是对她很好，他们慢慢成了朋友。", "en": "The Beast looked scary, but he was kind to her, and slowly they became friends."},
+        {"e": "🏡🤒", "zh": "她回家看爸爸，回来晚了。野兽想念她，生病倒在了花园里。", "en": "She went home to see her father and came back late. The Beast missed her so much he lay ill in the garden."},
+        {"e": "😢❤️", "zh": "她抱着野兽说：“别离开我，我爱你。”", "en": "She hugged the Beast and said, \"Don't leave me. I love you.\""},
+        {"e": "🤴✨", "zh": "魔法解开了，野兽变成了王子。他们从此快乐地在一起。", "en": "The spell was broken, and the Beast turned into a prince. They lived happily together ever after."}
+      ]
+    },
+    {
+      "id": "aladdin", "type": "fairy", "zh": "阿拉丁神灯", "en": "Aladdin and the Magic Lamp", "icon": "🧞",
+      "pages": [
+        {"e": "⛰️🪔", "zh": "一个坏魔法师让阿拉丁到山洞里，帮他拿一盏旧油灯。", "en": "A wicked magician sent Aladdin down into a cave to fetch an old oil lamp."},
+        {"e": "🌑😨", "zh": "阿拉丁不肯先把灯交出来，魔法师生气了，把他关在洞里。", "en": "Aladdin would not hand over the lamp first. The magician got angry and shut him in the cave."},
+        {"e": "🪔🧞", "zh": "阿拉丁擦了擦油灯，一个灯神飘了出来：“主人，我听你的！”", "en": "Aladdin rubbed the lamp, and out floated a genie. \"Master, your wish is my command!\""},
+        {"e": "👸🏰", "zh": "灯神送他回了家，还帮他盖了宫殿，他和公主结婚了。", "en": "The genie took him home and built him a palace, and Aladdin married the princess."},
+        {"e": "🧙🪔", "zh": "魔法师用新灯换旧灯，骗走了神灯，把宫殿和公主都搬走了。", "en": "The magician traded new lamps for old, tricked the lamp away, and carried off the palace and princess."},
+        {"e": "🪔❤️", "zh": "阿拉丁和公主一起把神灯拿了回来，魔法师逃得远远的。", "en": "Together Aladdin and the princess got the lamp back, and the magician ran far, far away."}
+      ]
+    },
+    {
+      "id": "pinocchio", "type": "fairy", "zh": "匹诺曹", "en": "Pinocchio", "icon": "🤥",
+      "pages": [
+        {"e": "👴🔨", "zh": "老木匠用一块木头做了个小木偶，给他起名叫匹诺曹。", "en": "An old woodcarver made a little puppet from a piece of wood and named him Pinocchio."},
+        {"e": "🤥", "zh": "匹诺曹会跑会跳会说话。可是他一说谎，鼻子就变长。", "en": "Pinocchio could run, jump and talk. But whenever he told a lie, his nose grew longer."},
+        {"e": "🎪🦊🐱", "zh": "他不去上学，跑去看木偶戏，还被坏狐狸和坏猫骗了。", "en": "He skipped school to see a puppet show, and a sly fox and cat tricked him."},
+        {"e": "⛵🐋", "zh": "爸爸坐船去找他，连人带船被大鱼吞进了肚子。", "en": "His father sailed out to look for him, and a giant fish swallowed him, boat and all."},
+        {"e": "🌊💪", "zh": "匹诺曹跳进海里找到爸爸，背着他从大鱼嘴里游了出来。", "en": "Pinocchio dived into the sea, found his father, and swam out of the fish's mouth with him on his back."},
+        {"e": "👦❤️", "zh": "他变得又勇敢又诚实。一天早上醒来，他变成了真正的小男孩。", "en": "He grew brave and honest. One morning he woke up and found he was a real boy."}
+      ]
+    },
+    {
+      "id": "change", "type": "myth", "zh": "嫦娥奔月", "en": "Chang'e Flies to the Moon", "icon": "🌕",
+      "pages": [
+        {"e": "🏹", "zh": "很久以前，英雄后羿得到了一颗仙药。", "en": "Long, long ago, the hero Hou Yi was given a magic pill."},
+        {"e": "💊", "zh": "他把仙药交给妻子嫦娥保管。", "en": "He gave it to his wife Chang'e to keep safe."},
+        {"e": "🦹", "zh": "有个坏人趁后羿不在家，来抢仙药。", "en": "One day while Hou Yi was away, a bad man came to steal the pill."},
+        {"e": "🌙", "zh": "嫦娥没有办法，只好自己吃下仙药。她飘了起来，飞到了月亮上。", "en": "Chang'e had no choice but to swallow it. She floated up and flew all the way to the moon."},
+        {"e": "🥮", "zh": "每年中秋节，人们吃着月饼看月亮，思念嫦娥。", "en": "Every Mid-Autumn Festival, people eat mooncakes, look at the moon and think of Chang'e."}
+      ]
+    },
+    {
+      "id": "kuafu", "type": "myth", "zh": "夸父追日", "en": "Kuafu Chases the Sun", "icon": "☀️",
+      "pages": [
+        {"e": "☀️", "zh": "古时候有个巨人叫夸父，他想追上太阳。", "en": "In ancient times there was a giant named Kuafu, who wanted to catch the sun."},
+        {"e": "⛰️", "zh": "他迈开大步，翻过一座座高山，追呀追。", "en": "He took great strides, crossed mountain after mountain, and ran and ran."},
+        {"e": "🥵", "zh": "太阳越来越近，夸父又热又渴。", "en": "The sun came closer and closer. Kuafu was hot and thirsty."},
+        {"e": "🌊", "zh": "他喝干了黄河的水，又喝干了渭河的水，还是不够。", "en": "He drank up the Yellow River and then the Wei River, but it was still not enough."},
+        {"e": "🍑", "zh": "夸父倒下了，他的手杖变成了一片桃林，为路人解渴。", "en": "Kuafu fell down at last. His walking stick turned into a peach forest to give travelers fruit and shade."}
+      ]
+    },
+    {
+      "id": "nuwa", "type": "myth", "zh": "女娲补天", "en": "Nüwa Mends the Sky", "icon": "🌈",
+      "pages": [
+        {"e": "🌩️", "zh": "很久以前，天空破了一个大洞，大水淹没了大地。", "en": "Long ago, a great hole opened in the sky, and floods covered the land."},
+        {"e": "😢", "zh": "人们没有地方住，非常害怕。", "en": "People had nowhere to live and were very afraid."},
+        {"e": "👸", "zh": "女神女娲看了很难过，决心把天补好。", "en": "The goddess Nüwa felt sad for them and decided to mend the sky."},
+        {"e": "🔥", "zh": "她找来五种颜色的石头，用大火炼了很多天。", "en": "She gathered stones of five colors and melted them in a great fire for many days."},
+        {"e": "🌈", "zh": "女娲用五彩石把天补好了，人们又过上了平安的日子。", "en": "Nüwa patched the sky with the colorful stones, and people lived in peace again."}
+      ]
+    },
+    {
+      "id": "jingwei", "type": "myth", "zh": "精卫填海", "en": "Jingwei Fills the Sea", "icon": "🐦",
+      "pages": [
+        {"e": "👧🌊", "zh": "炎帝的小女儿到东海去玩，不幸被大浪卷走了。", "en": "The young daughter of Emperor Yan went to play at the East Sea, and the great waves carried her away."},
+        {"e": "🐦", "zh": "她变成了一只小鸟，名字叫精卫。", "en": "She turned into a little bird named Jingwei."},
+        {"e": "🪵", "zh": "精卫每天从山上衔来小树枝和小石子。", "en": "Every day Jingwei carried twigs and pebbles from the mountain in her beak."},
+        {"e": "🌊", "zh": "她把它们丢进大海，想把大海填平。", "en": "She dropped them into the sea, hoping to fill it up."},
+        {"e": "💪", "zh": "一天又一天，精卫从不放弃。", "en": "Day after day, Jingwei never gave up."}
+      ]
+    },
+    {
+      "id": "pangu", "type": "myth", "zh": "盘古开天地", "en": "Pangu Separates Heaven and Earth", "icon": "🥚",
+      "pages": [
+        {"e": "🥚", "zh": "很久以前，天和地连在一起，像一个大鸡蛋。", "en": "Long ago, the sky and the earth were stuck together like one big egg."},
+        {"e": "😴", "zh": "巨人盘古在里面睡了很久很久。", "en": "The giant Pangu slept inside it for a very, very long time."},
+        {"e": "🪓", "zh": "他醒来后，用大斧头一劈，天和地分开了。", "en": "When he woke, he swung his great axe, and the sky and the earth came apart."},
+        {"e": "💪☁️", "zh": "盘古用手撑着天，用脚踩着地，一天天长高。", "en": "Pangu held up the sky with his hands, stood on the earth, and grew taller every day."},
+        {"e": "⛰️🌊", "zh": "后来他累了，躺下休息，变成了高山和河流。", "en": "At last he grew tired and lay down to rest, and he became the mountains and rivers."}
+      ]
+    },
+    {
+      "id": "houyi", "type": "myth", "zh": "后羿射日", "en": "Hou Yi Shoots the Suns", "icon": "🏹",
+      "pages": [
+        {"e": "☀️☀️☀️", "zh": "很久以前，天上有十个太阳，一起出来玩。", "en": "Long ago, there were ten suns in the sky, and they all came out to play at once."},
+        {"e": "🥵🌾", "zh": "大地热得像火炉，庄稼都晒干了。", "en": "The earth was as hot as an oven, and the crops dried up."},
+        {"e": "🏹⛰️", "zh": "神箭手后羿爬上高山，拉开了大弓。", "en": "The great archer Hou Yi climbed a high mountain and drew his mighty bow."},
+        {"e": "🏹☀️", "zh": "他一箭一箭地射，九个太阳从天上掉了下来。", "en": "He shot arrow after arrow, and nine suns fell from the sky."},
+        {"e": "🌤️", "zh": "只留下一个太阳，大地又变得温暖舒服了。", "en": "Only one sun was left, and the earth was warm and pleasant again."}
+      ]
+    },
+    {
+      "id": "dayu", "type": "myth", "zh": "大禹治水", "en": "Yu the Great Tames the Flood", "icon": "🌊",
+      "pages": [
+        {"e": "🌊🏠", "zh": "很久以前，大水到处流，冲走了房子和田地。", "en": "Long ago, floodwaters ran everywhere and washed away houses and fields."},
+        {"e": "🧱", "zh": "大家用土去堵水，可是怎么也堵不住。", "en": "People tried to block the water with earth, but it could not be stopped."},
+        {"e": "⛏️", "zh": "大禹想了个好办法：挖河道，让水流进大海。", "en": "Yu had a better idea: dig channels and let the water flow to the sea."},
+        {"e": "🚪", "zh": "他忙了很多年，三次路过家门都没有进去。", "en": "He worked for many years and passed his own door three times without going in."},
+        {"e": "🌾🏡", "zh": "大水终于流走了，人们又能种田盖房了。", "en": "At last the water flowed away, and people could farm and build homes again."}
+      ]
+    },
+    {
+      "id": "nuwa_makes_people", "type": "myth", "zh": "女娲造人", "en": "Nüwa Makes People", "icon": "👫",
+      "pages": [
+        {"e": "🏞️", "zh": "天地刚分开的时候，有山有水，却没有人。", "en": "When the world was new, there were mountains and rivers, but no people."},
+        {"e": "👸", "zh": "女神女娲觉得很孤单，想找些伙伴。", "en": "The goddess Nüwa felt lonely and wished for some friends."},
+        {"e": "👸💧", "zh": "她在水边用黄泥捏了一个小泥人。", "en": "By the water, she shaped a little figure out of yellow clay."},
+        {"e": "👶", "zh": "小泥人一落地就活了，又跳又笑。", "en": "As soon as it touched the ground it came alive, jumping and laughing."},
+        {"e": "🌿💦", "zh": "女娲拿藤条蘸上泥一甩，泥点也变成了许多人。", "en": "Nüwa dipped a vine in the mud and flicked it, and the drops became many more people."},
+        {"e": "👫", "zh": "从此，大地上到处都是人，热闹极了。", "en": "From then on, there were people all over the earth, and it was lively and merry."}
+      ]
+    },
+    {
+      "id": "shennong", "type": "myth", "zh": "神农尝百草", "en": "Shennong Tastes the Herbs", "icon": "🌿",
+      "pages": [
+        {"e": "🤒", "zh": "很久以前，人们生病了，不知道吃什么能好。", "en": "Long ago, when people got sick, they did not know what would make them better."},
+        {"e": "🌿⛰️", "zh": "神农决定亲自尝一尝山上的各种草。", "en": "Shennong decided to taste the plants on the mountains himself."},
+        {"e": "👅", "zh": "有的草甜，有的草苦，有的吃了肚子疼。", "en": "Some were sweet, some were bitter, and some gave him a tummy ache."},
+        {"e": "🍵", "zh": "他记住了能治病的草，还发现了茶叶。", "en": "He remembered which plants could heal, and he discovered tea, too."},
+        {"e": "😊", "zh": "神农把这些都教给大家，人们生病也不怕了。", "en": "Shennong taught everyone what he had learned, and people no longer feared being sick."}
+      ]
+    },
+    {
+      "id": "cowherd_weaver", "type": "myth", "zh": "牛郎织女", "en": "The Cowherd and the Weaver Girl", "icon": "🌌",
+      "pages": [
+        {"e": "🐂", "zh": "牛郎和一头老牛住在一起，每天辛苦种田。", "en": "The Cowherd lived with an old ox and worked hard in the fields every day."},
+        {"e": "🧵☁️", "zh": "织女住在天上，能织出像彩云一样美的布。", "en": "The Weaver Girl lived in the sky and wove cloth as lovely as rosy clouds."},
+        {"e": "💕", "zh": "织女来到人间，和牛郎成了相亲相爱的一家人。", "en": "The Weaver Girl came down to earth, and she and the Cowherd became a loving family."},
+        {"e": "🌌", "zh": "天上的王母知道了，用一条银河把他们分开了。", "en": "The Queen of Heaven found out and drew a river of stars to keep them apart."},
+        {"e": "🐦", "zh": "喜鹊们飞来搭成一座桥，帮他们见面。", "en": "Flocks of magpies flew up and made a bridge so the two could meet."},
+        {"e": "🌉💕", "zh": "每年七月初七，牛郎和织女就在鹊桥上相会。", "en": "Every year, on the seventh night of the seventh month, they meet on the magpie bridge."}
+      ]
+    },
+    {
+      "id": "nezha", "type": "myth", "zh": "哪吒闹海", "en": "Nezha and the Dragon King", "icon": "🐉",
+      "pages": [
+        {"e": "👦🏖️", "zh": "哪吒是个本领很大的小男孩。天热了，他去海边玩。", "en": "Nezha was a little boy with great powers. One hot day he went to play by the sea."},
+        {"e": "🌊", "zh": "他用红绸带在水里一搅，大海翻起了大浪。", "en": "He swirled his red silk sash in the water, and the sea rose in huge waves."},
+        {"e": "🐉😠", "zh": "海底的龙宫摇个不停，龙王非常生气。", "en": "The Dragon King's palace under the sea shook and shook, and he was very angry."},
+        {"e": "⛈️", "zh": "龙王带着大雨来到小城，要找闯祸的人。", "en": "The Dragon King brought a great storm to the town, looking for whoever had done it."},
+        {"e": "🙋", "zh": "哪吒勇敢地站出来：“是我做的，不要怪大家！”", "en": "Nezha bravely stepped forward: \"I did it. Please don't blame anyone else!\""},
+        {"e": "🤝", "zh": "他向龙王道了歉，大海平静了，小城也平安了。", "en": "He said sorry to the Dragon King. The sea grew calm, and the town was safe."}
+      ]
+    },
+    {
+      "id": "nian", "type": "myth", "zh": "年兽的传说", "en": "The Legend of the Nian Monster", "icon": "🧨",
+      "pages": [
+        {"e": "👹", "zh": "很久以前，有只怪兽叫年，每到冬天就来村子里。", "en": "Long ago, a monster called Nian came to the village every winter."},
+        {"e": "😨⛰️", "zh": "人们很害怕，都躲到山上去。", "en": "The people were frightened and hid up in the mountains."},
+        {"e": "👴", "zh": "一位老爷爷说：“年兽怕红色，怕火光，也怕响声。”", "en": "An old man said, \"Nian is afraid of the color red, of firelight, and of loud noises.\""},
+        {"e": "🏮🧨", "zh": "大家贴上红纸，点亮灯笼，放起了鞭炮。", "en": "So everyone pasted up red paper, lit lanterns, and set off firecrackers."},
+        {"e": "👹💨", "zh": "年兽吓得转身就逃，再也不敢来了。", "en": "Nian was so scared that it turned and ran away, and it never dared come back."},
+        {"e": "🎉", "zh": "从此每到过年，人们都贴红对联，放鞭炮。", "en": "Ever since, people put up red banners and set off firecrackers at New Year."}
+      ]
+    },
+    {
+      "id": "zodiac_race", "type": "myth", "zh": "十二生肖的故事", "en": "The Great Race of the Twelve Animals", "icon": "🐀",
+      "pages": [
+        {"e": "👑", "zh": "玉帝要选十二种动物，说：“比赛过河，先到先选！”", "en": "The Jade Emperor wanted twelve animals. \"Race across the river! First come, first chosen!\""},
+        {"e": "🐀🐂", "zh": "小老鼠不会游泳，就请老牛背它过河。", "en": "The little rat could not swim, so it asked the ox for a ride across."},
+        {"e": "🐀🥇", "zh": "快到岸边时，老鼠一跳，得了第一名，牛第二。", "en": "Near the bank, the rat jumped ahead and came first. The ox came second."},
+        {"e": "🐅🐇🐉", "zh": "老虎、兔子和龙紧跟着到了，接着是蛇、马、羊。", "en": "The tiger, the rabbit and the dragon came next, then the snake, the horse and the goat."},
+        {"e": "🐒🐓🐕", "zh": "猴子、鸡和狗也到了，小猪慢慢走，排在最后。", "en": "The monkey, the rooster and the dog arrived, and the slow little pig came last."},
+        {"e": "🎊", "zh": "从此，每一年都有一种动物的名字。", "en": "Ever since, each year has been named after one of the animals."}
+      ]
+    },
+    {
+      "id": "cangjie", "type": "myth", "zh": "仓颉造字", "en": "Cangjie Invents Writing", "icon": "📜",
+      "pages": [
+        {"e": "🧶", "zh": "很久以前没有字，人们在绳子上打结来记事。", "en": "Long ago there was no writing, so people tied knots in rope to remember things."},
+        {"e": "🤔", "zh": "事情一多，绳结就看不懂了。仓颉很着急。", "en": "With too many things to remember, the knots made no sense. Cangjie was worried."},
+        {"e": "🐾", "zh": "有一天，他看见雪地上的脚印，一眼就认出是什么动物。", "en": "One day he saw footprints in the snow and knew at once which animal had made them."},
+        {"e": "☀️🌙⛰️", "zh": "他照着太阳、月亮、高山的样子，画出了一个个字。", "en": "He drew the shapes of the sun, the moon and the mountains, and they became words."},
+        {"e": "📜", "zh": "仓颉把字教给大家，人们从此会写字了。", "en": "Cangjie taught the words to everyone, and from then on people could write."}
+      ]
+    },
+    {
+      "id": "jade_rabbit", "type": "myth", "zh": "玉兔捣药", "en": "The Jade Rabbit on the Moon", "icon": "🐇",
+      "pages": [
+        {"e": "🦊🐒🐇", "zh": "森林里，狐狸、猴子和兔子是好朋友。", "en": "In the forest, a fox, a monkey and a rabbit were good friends."},
+        {"e": "👴", "zh": "一天，来了一位又累又饿的老爷爷。", "en": "One day a tired and hungry old man came by."},
+        {"e": "🍎🐟", "zh": "猴子摘来果子，狐狸抓来小鱼，送给老爷爷。", "en": "The monkey picked fruit and the fox caught fish, and they gave them to the old man."},
+        {"e": "🐇🥕", "zh": "兔子找不到别的，就把自己过冬的粮食全送给了他。", "en": "The rabbit found nothing else, so it gave him all the food it had saved for winter."},
+        {"e": "🌕", "zh": "老爷爷原来是神仙。他很感动，把兔子带到了月亮上。", "en": "The old man was really a god. Deeply moved, he carried the rabbit up to the moon."},
+        {"e": "🌕🐇", "zh": "现在，玉兔还在月亮上捣着药呢。", "en": "Even now, the Jade Rabbit is up on the moon, pounding medicine."}
+      ]
+    },
+    {
+      "id": "eight_immortals", "type": "myth", "zh": "八仙过海", "en": "The Eight Immortals Cross the Sea", "icon": "🧙",
+      "pages": [
+        {"e": "🧙", "zh": "八位神仙一起去赴宴，走到了大海边。", "en": "Eight immortals were on their way to a feast when they came to the sea."},
+        {"e": "🌊", "zh": "大海又宽又深，没有船，怎么过去呢？", "en": "The sea was wide and deep, and there was no boat. How could they get across?"},
+        {"e": "💡", "zh": "一位神仙说：“我们各用各的宝贝过海吧！”", "en": "One immortal said, \"Let's each cross with our own magic treasure!\""},
+        {"e": "🌸🐴", "zh": "有的坐葫芦，有的踩荷花，有的骑着纸驴。", "en": "One sat on a gourd, one stood on a lotus flower, and one rode a paper donkey."},
+        {"e": "🎶", "zh": "有的站在扇子上，有的吹着笛子漂在水面。", "en": "One stood on a fan, and one floated on the water playing a flute."},
+        {"e": "🎉", "zh": "八位神仙各显本领，都平平安安过了大海。", "en": "Each of the eight used a special skill, and they all crossed the sea safely."}
+      ]
+    },
+    {
+      "id": "monkey_king", "type": "myth", "zh": "猴王出世", "en": "The Birth of the Monkey King", "icon": "🐒",
+      "pages": [
+        {"e": "⛰️", "zh": "大海边有一座花果山，山顶上有一块大石头。", "en": "By the sea stood the Mountain of Flowers and Fruit, with a great rock on its top."},
+        {"e": "💥🐒", "zh": "有一天，石头裂开了，蹦出一只小石猴。", "en": "One day the rock cracked open, and out jumped a little stone monkey."},
+        {"e": "🍑", "zh": "石猴和山里的猴子们一起玩耍，摘果子吃。", "en": "The stone monkey played with the other monkeys and picked fruit to eat."},
+        {"e": "💦", "zh": "他们发现一道大瀑布，谁也不敢钻进去看。", "en": "They found a big waterfall, but no one dared to go through and look."},
+        {"e": "🐒💦", "zh": "石猴闭上眼睛一跳，里面竟是一个漂亮的石洞。", "en": "The stone monkey shut his eyes and leaped. Behind the water was a lovely cave!"},
+        {"e": "👑", "zh": "猴子们搬进去住，都拜石猴做了猴王。", "en": "The monkeys moved in and made the stone monkey their king."}
+      ]
+    },
+    {
+      "id": "carp_dragon_gate", "type": "myth", "zh": "鲤鱼跳龙门", "en": "The Carp Leaps the Dragon Gate", "icon": "🐟",
+      "pages": [
+        {"e": "🐟", "zh": "黄河里住着一群小鲤鱼。", "en": "A school of little carp lived in the Yellow River."},
+        {"e": "⛩️", "zh": "它们听说，跳过高高的龙门，就能变成龙。", "en": "They heard that a fish who leaped over the tall Dragon Gate would become a dragon."},
+        {"e": "🌊", "zh": "小鲤鱼们逆着大浪，游了很远很远。", "en": "The little carp swam against the big waves for a very long way."},
+        {"e": "😓", "zh": "龙门太高了，它们跳了一次又一次，总是掉下来。", "en": "The gate was so high. They jumped again and again, but always fell back."},
+        {"e": "🐟💪", "zh": "一条小鲤鱼不放弃，用尽力气高高一跳。", "en": "One little carp would not give up, and leaped with all its strength."},
+        {"e": "🐉", "zh": "它跳过了龙门，变成了一条金色的大龙。", "en": "It sailed over the Dragon Gate and turned into a great golden dragon."}
+      ]
+    },
+    {
+      "id": "suiren_fire", "type": "myth", "zh": "钻木取火", "en": "How People Learned to Make Fire", "icon": "✨",
+      "pages": [
+        {"e": "🌑", "zh": "很久以前，人们不会生火，夜里又黑又冷。", "en": "Long ago, people could not make fire, and the nights were dark and cold."},
+        {"e": "🥶", "zh": "他们吃生的东西，常常肚子疼。", "en": "They ate their food raw and often had tummy aches."},
+        {"e": "🐦🌳", "zh": "有个年轻人看见大鸟啄树，树上冒出了火星。", "en": "A young man saw a big bird pecking a tree, and sparks flew from the wood."},
+        {"e": "🌳💨", "zh": "他拿小木棍在木头上钻啊钻，钻了很久。", "en": "He took a small stick and drilled and drilled into a piece of wood for a long time."},
+        {"e": "🔥", "zh": "木头冒烟了，小火苗跳了出来！", "en": "The wood began to smoke, and a little flame jumped out!"},
+        {"e": "🍖🔥", "zh": "从此人们能取暖，能吃熟食，大家叫他燧人氏。", "en": "Now people could keep warm and cook their food. They called him Suiren, the Fire Maker."}
+      ]
+    },
+    {
+      "id": "prometheus", "type": "myth", "zh": "普罗米修斯盗火", "en": "Prometheus Brings Fire", "icon": "🔥",
+      "pages": [
+        {"e": "🌑", "zh": "很久以前，人们没有火，夜里又冷又怕。", "en": "Long ago, people had no fire, and at night they were cold and afraid."},
+        {"e": "🏔️", "zh": "火只在高高的神山上，天神宙斯不肯给人。", "en": "Fire was kept high on the mountain of the gods, and Zeus would not share it."},
+        {"e": "😟", "zh": "普罗米修斯很心疼人们，决定帮帮他们。", "en": "Prometheus felt sorry for the people and decided to help them."},
+        {"e": "🌿🔥", "zh": "他悄悄上山，用一根空心草秆装了一点火种。", "en": "He crept up the mountain and hid a tiny spark inside a hollow stalk."},
+        {"e": "🔥🍲", "zh": "他把火带给了人们，教大家取暖和做饭。", "en": "He brought the fire to the people and taught them to keep warm and to cook."},
+        {"e": "❤️", "zh": "宙斯很生气，可人们永远记得这位好朋友。", "en": "Zeus was very angry, but people always remembered their good friend."}
+      ]
+    },
+    {
+      "id": "pandora", "type": "myth", "zh": "潘多拉的盒子", "en": "Pandora's Box", "icon": "📦",
+      "pages": [
+        {"e": "👧", "zh": "很久以前，有个女孩叫潘多拉，她什么都想知道。", "en": "Long ago there was a girl named Pandora, who wanted to know about everything."},
+        {"e": "📦", "zh": "天神送给她一个盒子，说：“千万不要打开。”", "en": "The gods gave her a box and said, \"You must never open it.\""},
+        {"e": "🤔", "zh": "她天天看着盒子想：里面到底有什么呢？", "en": "Every day she looked at the box and wondered: what could be inside?"},
+        {"e": "📦💨", "zh": "她忍不住打开一条缝，许多烦恼呼地飞了出来。", "en": "She could not resist and lifted the lid a crack. Whoosh! Out flew many troubles."},
+        {"e": "✨", "zh": "她赶紧盖上，盒子里还有个小小的声音：“放我出来吧。”", "en": "She shut it fast, but a tiny voice inside said, \"Please let me out.\""},
+        {"e": "🦋", "zh": "那是希望。有了希望，人们就不怕烦恼了。", "en": "It was Hope. With Hope, people are not afraid of their troubles."}
+      ]
+    },
+    {
+      "id": "midas", "type": "myth", "zh": "点石成金的国王", "en": "King Midas and the Golden Touch", "icon": "👑",
+      "pages": [
+        {"e": "👑", "zh": "有个国王叫迈达斯，他最喜欢金子。", "en": "There was once a king named Midas who loved gold more than anything."},
+        {"e": "✨", "zh": "神仙答应他一个愿望。他说：“我碰到的东西都变成金子！”", "en": "A god granted him one wish. He said, \"Let everything I touch turn to gold!\""},
+        {"e": "🌹✨", "zh": "他摸摸花，花变成了金子。他高兴极了。", "en": "He touched a flower and it turned to gold. He was delighted."},
+        {"e": "🍞💧", "zh": "可是面包和水一碰也变成金子，他吃不了也喝不了。", "en": "But his bread and water turned to gold too, and he could not eat or drink."},
+        {"e": "👧😭", "zh": "小女儿跑来抱他，也变成了金像。国王急哭了。", "en": "His little daughter ran to hug him and became a golden statue. The king wept."},
+        {"e": "🏞️🤗", "zh": "神仙让他去河里洗手。一切都变回来了，他紧紧抱住女儿。", "en": "The god told him to wash in the river. Everything changed back, and he hugged her tight."}
+      ]
+    },
+    {
+      "id": "icarus", "type": "myth", "zh": "伊卡洛斯的翅膀", "en": "The Wings of Icarus", "icon": "🕊️",
+      "pages": [
+        {"e": "🏝️", "zh": "伊卡洛斯和爸爸被关在一座小岛上，四面都是海。", "en": "Icarus and his father were kept on a small island with sea all around."},
+        {"e": "🐦🕯️", "zh": "爸爸用羽毛和蜡做了两对大翅膀。", "en": "His father made two pairs of big wings from feathers and wax."},
+        {"e": "☀️⚠️", "zh": "爸爸说：“不要飞得太高，太阳会把蜡晒化。”", "en": "His father said, \"Do not fly too high, or the sun will melt the wax.\""},
+        {"e": "🕊️", "zh": "他们飞了起来。伊卡洛斯太开心，越飞越高。", "en": "Up they flew. Icarus was so happy that he flew higher and higher."},
+        {"e": "☀️🌊", "zh": "太阳把蜡晒化了，羽毛散了，他掉进了海里。", "en": "The sun melted the wax, the feathers came loose, and he fell into the sea."},
+        {"e": "🤗", "zh": "爸爸赶紧把他拉上来。伊卡洛斯说：“我以后一定听话。”", "en": "His father quickly pulled him out. Icarus said, \"I will listen from now on.\""}
+      ]
+    },
+    {
+      "id": "trojan_horse", "type": "myth", "zh": "特洛伊木马", "en": "The Trojan Horse", "icon": "🐴",
+      "pages": [
+        {"e": "🏰", "zh": "很久以前，有一座城叫特洛伊，城墙又高又厚。", "en": "Long ago there was a city called Troy, with walls that were tall and thick."},
+        {"e": "🛡️", "zh": "城外的士兵攻了很多年，怎么也进不去。", "en": "The soldiers outside tried for many years, but they could not get in."},
+        {"e": "🐴", "zh": "他们想出一个办法：做一匹大木马，让士兵藏在里面。", "en": "They made a plan: build a huge wooden horse and hide soldiers inside it."},
+        {"e": "⛵", "zh": "其他人假装坐船走了，只把木马留在城外。", "en": "The others pretended to sail away, leaving only the horse outside the city."},
+        {"e": "🎉", "zh": "城里的人以为赢了，高高兴兴把木马拉进了城。", "en": "The people of Troy thought they had won, and happily pulled the horse inside."},
+        {"e": "🌙🚪", "zh": "夜里，士兵悄悄爬出来打开城门，长长的战争结束了。", "en": "At night the soldiers crept out and opened the gate, and the long war was over."}
+      ]
+    },
+    {
+      "id": "heracles", "type": "myth", "zh": "大力神赫拉克勒斯", "en": "Heracles the Strong", "icon": "💪",
+      "pages": [
+        {"e": "💪", "zh": "赫拉克勒斯是世界上力气最大的人。", "en": "Heracles was the strongest man in the world."},
+        {"e": "👑📋", "zh": "国王给了他许多很难很难的任务。", "en": "A king gave him many very, very hard tasks."},
+        {"e": "🦁", "zh": "他赶跑了凶猛的大狮子，村里人不再害怕。", "en": "He chased away a fierce lion, and the villagers were no longer afraid."},
+        {"e": "🐂🌊", "zh": "他引来河水，一天就把又脏又大的牛棚冲干净了。", "en": "He turned a river to wash out a huge, dirty cattle barn in a single day."},
+        {"e": "🍎✨", "zh": "他还从很远的地方，带回了金苹果。", "en": "He even brought back golden apples from a faraway land."},
+        {"e": "🏅", "zh": "他不怕难，也不怕累，成了人人喜爱的大英雄。", "en": "He never feared hard work, and he became a hero loved by everyone."}
+      ]
+    },
+    {
+      "id": "noah_ark", "type": "myth", "zh": "诺亚方舟", "en": "Noah's Ark", "icon": "🚢",
+      "pages": [
+        {"e": "🌧️", "zh": "很久以前，神告诉诺亚：“要下很大很大的雨了。”", "en": "Long ago, God told Noah, \"A very, very great rain is coming.\""},
+        {"e": "🔨🚢", "zh": "诺亚和家人造了一条很大很大的木船。", "en": "Noah and his family built a very, very big wooden boat."},
+        {"e": "🐘🦒🐑", "zh": "动物们一对一对走上了船。", "en": "The animals walked onto the boat two by two."},
+        {"e": "🌊🚢", "zh": "大雨下了四十个白天和黑夜，大船稳稳漂在水上。", "en": "It rained for forty days and forty nights, and the big boat floated safely."},
+        {"e": "🕊️🌿", "zh": "雨停了，诺亚放出鸽子，鸽子衔回一片绿叶子。", "en": "When the rain stopped, Noah sent out a dove, and it came back with a green leaf."},
+        {"e": "🌈", "zh": "水退了，大家走下船，天上挂着一道彩虹。", "en": "The water went down, everyone stepped off the boat, and a rainbow shone in the sky."}
+      ]
+    },
+    {
+      "id": "thor_hammer", "type": "myth", "zh": "雷神的锤子", "en": "Thor's Hammer", "icon": "🔨",
+      "pages": [
+        {"e": "🔨⚡", "zh": "雷神托尔有一把大锤子，一挥就打雷。", "en": "Thor, the god of thunder, had a great hammer. When he swung it, thunder rolled."},
+        {"e": "😱", "zh": "一天早上，他的锤子不见了！", "en": "One morning, his hammer was gone!"},
+        {"e": "👹", "zh": "原来是一个巨人偷走了，藏在深深的地下。", "en": "A giant had stolen it and hidden it deep under the ground."},
+        {"e": "👹💍", "zh": "巨人说：“让美丽的女神嫁给我，我才还锤子。”", "en": "The giant said, \"I will give it back only if the lovely goddess marries me.\""},
+        {"e": "👰", "zh": "托尔穿上新娘的裙子，戴上头纱，去了巨人的家。", "en": "So Thor put on a bride's dress and veil and went to the giant's hall."},
+        {"e": "⚡🔨", "zh": "巨人拿出锤子，托尔一把抓住，巨人们吓得全逃了。", "en": "The giant brought out the hammer. Thor grabbed it, and the giants all ran away in fright."}
+      ]
+    },
+    {
+      "id": "persephone", "type": "myth", "zh": "四季的由来", "en": "Persephone and the Seasons", "icon": "🌸",
+      "pages": [
+        {"e": "🌸", "zh": "丰收女神有个女儿，叫珀耳塞福涅，她最爱花。", "en": "The goddess of the harvest had a daughter named Persephone, who loved flowers."},
+        {"e": "🌼🌻", "zh": "那时候，大地一年到头都开满鲜花。", "en": "In those days, the earth was covered in flowers all year round."},
+        {"e": "👑🌑", "zh": "一天，地下的国王把她带到了地下的王国。", "en": "One day, the king of the underworld carried her off to his kingdom below."},
+        {"e": "😢❄️", "zh": "妈妈找不到女儿，伤心极了。花谢了，大地变冷了。", "en": "Her mother could not find her and was so sad. The flowers faded and the earth grew cold."},
+        {"e": "🤝", "zh": "后来大家说好：她一年里一半在地上，一半在地下。", "en": "At last they agreed: she would spend half of each year above and half below."},
+        {"e": "🌷🍂", "zh": "女儿回来，就是春天和夏天。她离开，就是秋天和冬天。", "en": "When she comes home, it is spring and summer. When she leaves, it is autumn and winter."}
+      ]
+    },
+    {
+      "id": "phaethon", "type": "myth", "zh": "太阳神的金马车", "en": "Phaethon and the Sun Chariot", "icon": "🌞",
+      "pages": [
+        {"e": "🌞🐎", "zh": "太阳神每天驾着金马车，把阳光带给大地。", "en": "Every day the sun god drove his golden chariot and brought light to the earth."},
+        {"e": "👦", "zh": "他的儿子法厄同说：“爸爸，让我驾一天吧！”", "en": "His son Phaethon said, \"Father, let me drive it for one day!\""},
+        {"e": "😟", "zh": "爸爸说很危险，可是他一定要去，爸爸只好答应。", "en": "His father said it was too dangerous, but the boy begged until he gave in."},
+        {"e": "🐎💨", "zh": "马儿跑得太快，他拉不住。马车一会儿太高，一会儿太低。", "en": "The horses ran too fast to hold. The chariot swung too high, then too low."},
+        {"e": "❄️🔥", "zh": "大地一会儿结冰，一会儿烫得冒烟。", "en": "The earth froze one moment and smoked with heat the next."},
+        {"e": "⚡🌊", "zh": "天神宙斯拦住马车，法厄同掉进河里，被人救了上来。", "en": "Zeus stopped the chariot. Phaethon fell into a river and was pulled out safely."}
+      ]
+    },
+    {
+      "id": "arachne", "type": "myth", "zh": "阿拉克涅和蜘蛛", "en": "Arachne the Weaver", "icon": "🕷️",
+      "pages": [
+        {"e": "🧵", "zh": "女孩阿拉克涅织的布，是全城最漂亮的。", "en": "A girl named Arachne wove the most beautiful cloth in the whole town."},
+        {"e": "😤", "zh": "她骄傲地说：“我织得比女神雅典娜还好！”", "en": "She boasted, \"I weave even better than the goddess Athena!\""},
+        {"e": "👵", "zh": "雅典娜变成老奶奶来劝她，她不听，还要比一比。", "en": "Athena came as an old woman to warn her, but Arachne would not listen and asked for a contest."},
+        {"e": "🧶🎨", "zh": "两人都织得很美，可阿拉克涅织的图画在笑话神仙。", "en": "Both wove beautifully, but Arachne's pictures made fun of the gods."},
+        {"e": "🕷️", "zh": "雅典娜生气了，把她变成了一只小蜘蛛。", "en": "Athena was angry and turned her into a little spider."},
+        {"e": "🕸️", "zh": "所以直到今天，蜘蛛还在不停地织网。", "en": "And so, to this very day, spiders keep on spinning their webs."}
+      ]
+    }
+  ]
+}
