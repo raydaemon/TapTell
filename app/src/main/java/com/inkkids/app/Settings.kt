@@ -1,25 +1,22 @@
 package com.inkkids.app
 
-import android.content.res.ColorStateList
-import android.graphics.Color
 import android.view.Gravity
 import android.view.View
 import android.view.ViewGroup.LayoutParams.MATCH_PARENT
 import android.view.ViewGroup.LayoutParams.WRAP_CONTENT
 import android.view.WindowManager
 import android.widget.LinearLayout
-import android.widget.SeekBar
 import android.widget.TextView
 
 /** What a parent sets once: speech speed, card size and front-light brightness. Volume lives on the same page. */
 object Settings {
-    private const val PREF_SPEED = "speech_speed"
+    private const val PREF_SPEED = "speech_step"
     private const val PREF_LIGHT = "brightness"
 
     /** Playback speeds of the spoken clips; pitch is kept. */
-    const val MIN_SPEED = 0.5f
-    const val MAX_SPEED = 1.5f
-    private const val DEFAULT_SPEED = 0.8f // unhurried enough for a toddler
+    private const val MIN_SPEED = 0.5f
+    const val SPEED_STEPS = 10 // 0.5x to 1.5x in tenths
+    private const val DEFAULT_STEP = 3 // 0.8x: unhurried enough for a toddler
 
     /** Cards per page, as columns x rows. Fewer cards are bigger cards. */
     val PAGE_SIZES = listOf(2 to (1 to 2), 4 to (2 to 2), 8 to (2 to 4), 12 to (3 to 4))
@@ -39,9 +36,12 @@ object Settings {
     const val LIGHT_STEPS = 10
     const val FOLLOW_SYSTEM = -1
 
-    fun speed(act: MainActivity) = act.prefs.getFloat(PREF_SPEED, DEFAULT_SPEED).coerceIn(MIN_SPEED, MAX_SPEED)
+    /** Speed as a step from 0 (slowest) to [SPEED_STEPS]. */
+    fun speedStep(act: MainActivity) = act.prefs.getInt(PREF_SPEED, DEFAULT_STEP).coerceIn(0, SPEED_STEPS)
 
-    fun setSpeed(act: MainActivity, speed: Float) = act.prefs.edit().putFloat(PREF_SPEED, speed).apply()
+    fun speed(act: MainActivity) = MIN_SPEED + speedStep(act) / 10f
+
+    fun setSpeed(act: MainActivity, step: Int) = act.prefs.edit().putInt(PREF_SPEED, step.coerceIn(0, SPEED_STEPS)).apply()
 
     fun light(act: MainActivity) = act.prefs.getInt(PREF_LIGHT, FOLLOW_SYSTEM)
 
@@ -61,23 +61,7 @@ object Settings {
 }
 
 class SettingsScreen(act: MainActivity) : Screen(act) {
-    private val speedLabel = Ui.label(act, "", 28f, bold = true)
-
-    /** Speech speed in percent, anywhere from half to one and a half times the recorded pace. */
-    private val speedBar = SeekBar(act).apply {
-        min = (Settings.MIN_SPEED * 100).toInt()
-        max = (Settings.MAX_SPEED * 100).toInt()
-        progress = (Settings.speed(act) * 100).toInt()
-        progressTintList = ColorStateList.valueOf(Color.BLACK)
-        thumbTintList = ColorStateList.valueOf(Color.BLACK)
-        val pad = Ui.dp(act, 24)
-        setPadding(pad, pad, pad, pad)
-        setOnSeekBarChangeListener(object : SeekBar.OnSeekBarChangeListener {
-            override fun onProgressChanged(bar: SeekBar, value: Int, fromUser: Boolean) = showSpeed(value)
-            override fun onStartTrackingTouch(bar: SeekBar) {}
-            override fun onStopTrackingTouch(bar: SeekBar) = pickSpeed(bar.progress / 100f)
-        })
-    }
+    private val speedLevel = Ui.label(act, "", 28f)
     private val sizeBtns = Settings.PAGE_SIZES.associate { (n, _) -> n to Ui.button(act, "$n 个", 28f) { Settings.setPerPage(act, n); render() } }
     private val lightLevel = Ui.label(act, "", 28f)
     private val volumeLevel = Ui.label(act, "", 28f)
@@ -96,12 +80,12 @@ class SettingsScreen(act: MainActivity) : Screen(act) {
         }
         addView(volume, Ui.lp(MATCH_PARENT, WRAP_CONTENT))
 
-        addView(section("语速", "往左慢，往右快；松手会读一遍"))
+        addView(section("语速", "每按一下会读一遍，听听快慢"))
         val speeds = Ui.row(act).apply {
-            addView(Ui.label(act, "慢", 24f), Ui.lp(WRAP_CONTENT, WRAP_CONTENT, margin = m))
-            addView(speedBar, Ui.lp(0, WRAP_CONTENT, 1f))
-            addView(Ui.label(act, "快", 24f), Ui.lp(WRAP_CONTENT, WRAP_CONTENT, margin = m))
-            addView(speedLabel, Ui.lp(Ui.dp(act, 120), WRAP_CONTENT, margin = m))
+            gravity = Gravity.CENTER
+            addView(Ui.button(act, "－", 28f) { stepSpeed(-1) }, Ui.lp(WRAP_CONTENT, WRAP_CONTENT, margin = m))
+            addView(speedLevel, Ui.lp(0, WRAP_CONTENT, 1f, m))
+            addView(Ui.button(act, "＋", 28f) { stepSpeed(1) }, Ui.lp(WRAP_CONTENT, WRAP_CONTENT, margin = m))
         }
         addView(speeds, Ui.lp(MATCH_PARENT, WRAP_CONTENT))
 
@@ -150,13 +134,11 @@ class SettingsScreen(act: MainActivity) : Screen(act) {
         addView(Ui.label(act, hint, 20f).apply { gravity = Gravity.START })
     }
 
-    private fun pickSpeed(speed: Float) {
-        Settings.setSpeed(act, speed)
+    /** One step is a tenth of the recorded pace; the sample is replayed at the new speed. */
+    private fun stepSpeed(by: Int) {
+        Settings.setSpeed(act, Settings.speedStep(act) + by)
+        render()
         act.speaker.play(listOf(SAMPLE))
-    }
-
-    private fun showSpeed(percent: Int) {
-        speedLabel.text = "%.2f 倍".format(percent / 100f)
     }
 
     /** From "follow system" the first press starts in the middle, where either direction is visible. */
@@ -171,7 +153,8 @@ class SettingsScreen(act: MainActivity) : Screen(act) {
     }
 
     private fun render() {
-        showSpeed(speedBar.progress)
+        val step = Settings.speedStep(act)
+        speedLevel.text = "■".repeat(step) + "□".repeat(Settings.SPEED_STEPS - step) + "  %.1f 倍".format(Settings.speed(act))
         for ((n, b) in sizeBtns) Ui.setInverted(b, n == Settings.perPage(act))
         volumeLevel.text = act.volumeText()
         val level = Settings.light(act)
