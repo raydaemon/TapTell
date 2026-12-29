@@ -40,6 +40,8 @@ class LearnScreen(act: MainActivity, private val cat: Category) : Screen(act) {
 
     override fun onHide() = act.speaker.stop()
 
+    override fun fresh() = LearnScreen(act, cat)
+
     private fun refresh() {
         langBtn.text = when (lang) {
             Lang.EN -> "English ⇄ 中文"
@@ -59,8 +61,7 @@ class LearnScreen(act: MainActivity, private val cat: Category) : Screen(act) {
         pic.shape = item.shape
         pic.count = item.count
         pic.unit = item.unit
-        // Bigger cards (fewer per page) get bigger captions.
-        val scale = when (grid.first * grid.second) { 2 -> 2.0f; 4 -> 1.6f; 8 -> 1.3f; else -> 1f }
+        val scale = Settings.captionScale(act)
         py.textSize = 19f * scale
         title.textSize = 28f * scale
         py.text = item.py

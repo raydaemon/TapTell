@@ -17,16 +17,20 @@ import kotlin.math.max
 
 /** All songs: the bundled ones, then the user's own. */
 class SongListScreen(act: MainActivity) : Screen(act) {
+    override fun fresh() = SongListScreen(act)
+
     private val songs = Content.songs(act)
-    private val pager = PagedGrid(act, 3, 4, songs.size) { i ->
+    private val grid = Settings.grid(act)
+    private val pager = PagedGrid(act, grid.first, grid.second, songs.size) { i ->
         val song = songs[i]
         Card(act).apply {
             pic.emoji = song.icon
             py.visibility = View.GONE
             title.text = song.title
-            title.textSize = 24f
+            title.textSize = 24f * Settings.captionScale(act)
             sub.text = song.subtitle
-            sub.textSize = 15f
+            sub.textSize = 15f * Settings.captionScale(act)
+            sub.ellipsize = android.text.TextUtils.TruncateAt.END
             sub.visibility = if (song.subtitle.isEmpty()) View.GONE else View.VISIBLE
             setOnClickListener { act.push(SongPlayScreen(act, song)) }
         }

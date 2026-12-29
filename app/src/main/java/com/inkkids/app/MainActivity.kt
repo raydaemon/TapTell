@@ -7,15 +7,11 @@ import android.media.AudioManager
 import android.media.MediaPlayer
 import android.os.Bundle
 import android.util.Log
-import android.view.Gravity
 import android.view.KeyEvent
 import android.view.View
-import android.view.ViewGroup.LayoutParams.MATCH_PARENT
-import android.view.ViewGroup.LayoutParams.WRAP_CONTENT
 import android.view.WindowInsets
 import android.view.WindowInsetsController
 import android.widget.FrameLayout
-import android.widget.TextView
 
 /** One full-screen page. Screens are swapped inside a single activity so nothing ever animates. */
 abstract class Screen(val act: MainActivity) {
@@ -29,6 +25,9 @@ abstract class Screen(val act: MainActivity) {
 
     /** The app went to the background while this screen was visible. */
     open fun onPause() {}
+
+    /** A new copy of this screen, for screens whose layout depends on the settings; else itself. */
+    open fun fresh(): Screen = this
 }
 
 /** Plays a queue of short clips from assets one after another, at the speech speed from the settings. */
@@ -97,7 +96,6 @@ class MainActivity : Activity() {
 
     private lateinit var root: FrameLayout
     private lateinit var audio: AudioManager
-    private lateinit var volumeLevel: TextView
     private val stack = ArrayList<Screen>()
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -111,45 +109,27 @@ class MainActivity : Activity() {
 
         audio = getSystemService(AudioManager::class.java)
         root = FrameLayout(this)
-        val page = Ui.column(this)
         val pad = Ui.dp(this, 12)
-        page.setPadding(pad, pad, pad, pad)
-        page.addView(root, Ui.lp(MATCH_PARENT, 0, 1f))
-        page.addView(volumeBar(), Ui.lp(MATCH_PARENT, WRAP_CONTENT))
-        setContentView(page)
+        root.setPadding(pad, pad, pad, pad)
+        setContentView(root)
         push(HomeScreen(this))
     }
 
-    /** Always on screen, below every page: a child-proof way to set the volume without the side keys. */
-    private fun volumeBar(): View = Ui.row(this).apply {
-        gravity = Gravity.CENTER
-        val m = Ui.dp(context, 6)
-        volumeLevel = Ui.label(context, "", 22f)
-        addView(Ui.label(context, "音量", 20f), Ui.lp(WRAP_CONTENT, WRAP_CONTENT, margin = m))
-        addView(Ui.button(context, "－", 22f) { changeVolume(AudioManager.ADJUST_LOWER) }, Ui.lp(WRAP_CONTENT, WRAP_CONTENT, margin = m))
-        addView(volumeLevel, Ui.lp(WRAP_CONTENT, WRAP_CONTENT, margin = m))
-        addView(Ui.button(context, "＋", 22f) { changeVolume(AudioManager.ADJUST_RAISE) }, Ui.lp(WRAP_CONTENT, WRAP_CONTENT, margin = m))
-    }
-
-    private fun changeVolume(direction: Int) {
-        audio.adjustStreamVolume(AudioManager.STREAM_MUSIC, direction, 0)
-        showVolume()
-    }
-
-    private fun showVolume() {
+    /** Media volume as filled and empty steps, for the settings page. */
+    fun volumeText(): String {
         val max = audio.getStreamMaxVolume(AudioManager.STREAM_MUSIC)
         val now = audio.getStreamVolume(AudioManager.STREAM_MUSIC)
-        volumeLevel.text = "■".repeat(now) + "□".repeat(max - now)
+        return "■".repeat(now) + "□".repeat(max - now)
     }
 
-    override fun onResume() {
-        super.onResume()
-        showVolume()
-    }
+    fun changeVolume(up: Boolean) =
+        audio.adjustStreamVolume(AudioManager.STREAM_MUSIC, if (up) AudioManager.ADJUST_RAISE else AudioManager.ADJUST_LOWER, 0)
 
-    /** Keeps the bar in step with the hardware volume keys. */
+    /** Set by the settings page so that it can follow the hardware volume keys. */
+    var onVolumeKey: (() -> Unit)? = null
+
     override fun onKeyUp(keyCode: Int, event: KeyEvent?): Boolean {
-        if (keyCode == KeyEvent.KEYCODE_VOLUME_UP || keyCode == KeyEvent.KEYCODE_VOLUME_DOWN) root.postDelayed({ showVolume() }, 150)
+        if (keyCode == KeyEvent.KEYCODE_VOLUME_UP || keyCode == KeyEvent.KEYCODE_VOLUME_DOWN) root.postDelayed({ onVolumeKey?.invoke() }, 150)
         return super.onKeyUp(keyCode, event)
     }
 
@@ -164,7 +144,10 @@ class MainActivity : Activity() {
             finish()
             return
         }
-        stack.removeAt(stack.lastIndex).onHide()
+        val closed = stack.removeAt(stack.lastIndex)
+        closed.onHide()
+        // The settings may have changed the grid size of the page underneath.
+        if (closed is SettingsScreen) stack[stack.lastIndex] = stack.last().fresh()
         show()
     }
 

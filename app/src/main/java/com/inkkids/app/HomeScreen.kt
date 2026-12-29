@@ -1,52 +1,104 @@
 package com.inkkids.app
 
+import android.os.SystemClock
+import android.util.TypedValue
 import android.view.Gravity
 import android.view.View
 import android.view.ViewGroup.LayoutParams.MATCH_PARENT
 import android.view.ViewGroup.LayoutParams.WRAP_CONTENT
 import android.widget.FrameLayout
 import android.widget.LinearLayout
+import android.widget.TextView
+import android.widget.Toast
 
-internal fun topBar(screen: Screen, title: String, vararg right: View): LinearLayout {
-    val act = screen.act
-    val m = Ui.dp(act, 7)
-    return Ui.row(act).apply {
-        addView(Ui.button(act, "◀ 返回") { act.pop() }, Ui.lp(WRAP_CONTENT, WRAP_CONTENT, margin = m))
-        addView(Ui.label(act, title, 34f, bold = true), Ui.lp(0, WRAP_CONTENT, 1f, m))
-        for (v in right) addView(v, Ui.lp(WRAP_CONTENT, WRAP_CONTENT, margin = m))
+/**
+ * The settings button. It opens only on a double tap, so that a small child poking at the screen
+ * does not end up in the settings; a single tap just says so.
+ */
+internal fun settingsButton(act: MainActivity, text: String): TextView {
+    var lastTap = 0L
+    return Ui.button(act, text) {
+        val now = SystemClock.uptimeMillis()
+        if (now - lastTap <= 600) {
+            lastTap = 0
+            act.push(SettingsScreen(act))
+        } else {
+            lastTap = now
+            Toast.makeText(act, "连点两下打开设置", Toast.LENGTH_SHORT).show()
+        }
     }
 }
 
-/** The start page: one big tile per category, nursery rhymes, and one per kind of story. */
+/** Back button, title, the screen's own buttons, and the settings button at the far right. */
+internal fun topBar(screen: Screen, title: String, vararg right: View): LinearLayout {
+    val act = screen.act
+    val m = Ui.dp(act, 5)
+    return Ui.row(act).apply {
+        addView(Ui.button(act, "◀ 返回") { act.pop() }, Ui.lp(WRAP_CONTENT, WRAP_CONTENT, margin = m))
+        val heading = Ui.label(act, title, 34f, bold = true).apply {
+            maxLines = 1 // shrinks instead of wrapping when the bar is full of buttons
+            setAutoSizeTextTypeUniformWithConfiguration(16, 34, 1, TypedValue.COMPLEX_UNIT_SP)
+        }
+        addView(heading, Ui.lp(0, WRAP_CONTENT, 1f, m))
+        for (v in right) addView(v, Ui.lp(WRAP_CONTENT, WRAP_CONTENT, margin = m))
+        if (screen !is SettingsScreen) {
+            val gear = settingsButton(act, "⚙")
+            gear.minWidth = 0
+            addView(gear, Ui.lp(WRAP_CONTENT, WRAP_CONTENT, margin = m))
+        }
+    }
+}
+
+/**
+ * The start page: one big tile per category, nursery rhymes, and one per kind of story. It follows
+ * the cards-per-page setting like every other grid, so it is rebuilt each time it is shown.
+ */
 class HomeScreen(act: MainActivity) : Screen(act) {
+    private class Entry(val emoji: String?, val shape: String?, val zh: String, val py: String, val en: String, val open: () -> Unit)
+
+    private val entries: List<Entry> = Content.categories.map { cat ->
+        Entry(cat.icon, cat.shapeIcon, cat.zh, cat.py, cat.en) { act.push(LearnScreen(act, cat)) }
+    } + Entry("🎵", null, "儿歌", "ér gē", "Songs") { act.push(SongListScreen(act)) } +
+        Content.storyTypes.map { t -> Entry(t.icon, null, t.zh, t.py, t.en) { act.push(StoryListScreen(act, t)) } }
+
+    private val body = FrameLayout(act)
+
     override val view: View = Ui.column(act).apply {
         val header = FrameLayout(act).apply {
             addView(Ui.label(act, "点读乐园", 46f, bold = true), FrameLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT, Gravity.CENTER))
             addView(
-                Ui.button(act, "⚙ 设置") { act.push(SettingsScreen(act)) },
+                settingsButton(act, "⚙ 设置"),
                 FrameLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT, Gravity.END or Gravity.CENTER_VERTICAL),
             )
         }
         addView(header, Ui.lp(MATCH_PARENT, WRAP_CONTENT, margin = Ui.dp(act, 10)))
-        val tiles = Content.categories.map { cat ->
-            tile(cat.icon, cat.shapeIcon, cat.zh, cat.py, cat.en) { act.push(LearnScreen(act, cat)) }
-        } + tile("🎵", null, "儿歌", "ér gē", "Songs") { act.push(SongListScreen(act)) } +
-            Content.storyTypes.map { t -> tile(t.icon, null, t.zh, t.py, t.en) { act.push(StoryListScreen(act, t)) } }
-        addView(Ui.grid(act, 2, (tiles.size + 1) / 2, tiles), Ui.lp(MATCH_PARENT, 0, 1f))
+        addView(body, Ui.lp(MATCH_PARENT, 0, 1f))
     }
 
-    private fun tile(emoji: String?, shape: String?, zh: String, pinyin: String, en: String, onClick: () -> Unit) =
-        Card(act).apply {
-            val p = Ui.dp(act, 16)
-            setPadding(p, p, p, p)
-            pic.emoji = emoji
-            pic.shape = shape
-            py.text = pinyin
-            py.textSize = 20f
-            title.text = zh
-            title.textSize = 32f
-            sub.text = en
-            sub.textSize = 19f
-            setOnClickListener { onClick() }
+    override fun onShow() {
+        body.removeAllViews()
+        if (Settings.perPage(act) >= entries.size) {
+            // Everything fits on one page: two columns fill the screen better than the 3 x 4 grid.
+            body.addView(Ui.grid(act, 2, (entries.size + 1) / 2, entries.map { tile(it, 1.15f) }))
+        } else {
+            val (cols, rows) = Settings.grid(act)
+            val pager = PagedGrid(act, cols, rows, entries.size) { tile(entries[it], Settings.captionScale(act)) }
+            pager.rebuild()
+            body.addView(pager.view)
         }
+    }
+
+    private fun tile(entry: Entry, scale: Float) = Card(act).apply {
+        val p = Ui.dp(act, 16)
+        setPadding(p, p, p, p)
+        pic.emoji = entry.emoji
+        pic.shape = entry.shape
+        py.text = entry.py
+        py.textSize = 18f * scale
+        title.text = entry.zh
+        title.textSize = 28f * scale
+        sub.text = entry.en
+        sub.textSize = 16f * scale
+        setOnClickListener { entry.open() }
+    }
 }

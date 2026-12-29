@@ -115,17 +115,20 @@ class RubyTextView(c: Context) : View(c) {
 }
 
 /** The stories of one kind (fables, fairy tales or myths). */
-class StoryListScreen(act: MainActivity, type: StoryType) : Screen(act) {
+class StoryListScreen(act: MainActivity, private val type: StoryType) : Screen(act) {
+    override fun fresh() = StoryListScreen(act, type)
+
     private val stories = Content.stories.filter { it.type == type.id }
-    private val pager = PagedGrid(act, 3, 4, stories.size) { i ->
+    private val grid = Settings.grid(act)
+    private val pager = PagedGrid(act, grid.first, grid.second, stories.size) { i ->
         val story = stories[i]
         Card(act).apply {
             pic.emoji = story.icon
             py.visibility = View.GONE
             title.text = story.zh
-            title.textSize = 24f
+            title.textSize = 24f * Settings.captionScale(act)
             sub.text = story.en
-            sub.textSize = 15f
+            sub.textSize = 15f * Settings.captionScale(act)
             sub.ellipsize = TextUtils.TruncateAt.END
             setOnClickListener { act.push(StoryScreen(act, story)) }
         }
