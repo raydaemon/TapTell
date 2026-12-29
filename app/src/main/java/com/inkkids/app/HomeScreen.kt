@@ -64,7 +64,8 @@ class HomeScreen(act: MainActivity) : Screen(act) {
     private val entries: List<Entry> = Content.categories.map { cat ->
         Entry(cat.icon, cat.shapeIcon, cat.zh, cat.py, cat.en) { act.push(LearnScreen(act, cat)) }
     } + Entry("🎵", null, "儿歌", "ér gē", "Songs") { act.push(SongListScreen(act)) } +
-        Content.storyTypes.map { t -> Entry(t.icon, null, t.zh, t.py, t.en) { act.push(StoryListScreen(act, t)) } }
+        Content.storyTypes.map { t -> Entry(t.icon, null, t.zh, t.py, t.en) { act.push(StoryListScreen(act, t)) } } +
+        Entry("🎨", null, "涂鸦", "tú yā", "Doodle") { act.push(DrawScreen(act)) }
 
     private val body = FrameLayout(act)
 

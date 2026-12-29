@@ -13,7 +13,8 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 ICONS = ["settings", "chevron-left", "chevron-right", "volume-2", "play", "pause", "minus", "plus",
-         "languages", "pointer", "search", "book-open", "gauge", "layout-grid", "sun", "music"]
+         "languages", "pointer", "search", "book-open", "gauge", "layout-grid", "sun", "music",
+         "pencil", "eraser", "undo-2", "trash-2"]
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "app", "src", "main", "res", "drawable")
 URL = "https://unpkg.com/lucide-static@latest/icons/{}.svg"
