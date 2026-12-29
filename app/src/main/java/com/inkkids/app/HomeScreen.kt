@@ -12,22 +12,27 @@ import android.widget.TextView
 import android.widget.Toast
 
 /**
- * The settings button. It opens only on a double tap, so that a small child poking at the screen
- * does not end up in the settings; a single tap just says so.
+ * The settings button. It opens only after five quick taps in a row, so that a small child poking
+ * at the screen does not end up in the settings; the first tap says how.
  */
 internal fun settingsButton(act: MainActivity, text: String): TextView {
+    var taps = 0
     var lastTap = 0L
     return Ui.iconButton(act, R.drawable.ic_settings, text) {
         val now = SystemClock.uptimeMillis()
-        if (now - lastTap <= 600) {
-            lastTap = 0
+        taps = if (now - lastTap <= SETTINGS_TAP_GAP_MS) taps + 1 else 1
+        lastTap = now
+        if (taps >= SETTINGS_TAPS) {
+            taps = 0
             act.push(SettingsScreen(act))
-        } else {
-            lastTap = now
-            Toast.makeText(act, "连点两下打开设置", Toast.LENGTH_SHORT).show()
+        } else if (taps == 1) {
+            Toast.makeText(act, "连按 $SETTINGS_TAPS 下打开设置", Toast.LENGTH_SHORT).show()
         }
     }
 }
+
+private const val SETTINGS_TAPS = 5
+private const val SETTINGS_TAP_GAP_MS = 800L // longest pause between two taps of the run
 
 /** Back button, title, the screen's own buttons, and the settings button at the far right. */
 internal fun topBar(screen: Screen, title: String, vararg right: View): LinearLayout {
