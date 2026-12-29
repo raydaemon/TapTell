@@ -1,0 +1,451 @@
+{
+  "categories": [
+    {
+      "id": "numbers", "zh": "识数", "py": "shí shù", "en": "Numbers", "icon": "🔢",
+      "items": [
+        {"id": "num_0", "e": "0", "zh": "零", "py": "líng", "en": "Zero"},
+        {"id": "num_1", "e": "1", "zh": "一", "py": "yī", "en": "One"},
+        {"id": "num_2", "e": "2", "zh": "二", "py": "èr", "en": "Two"},
+        {"id": "num_3", "e": "3", "zh": "三", "py": "sān", "en": "Three"},
+        {"id": "num_4", "e": "4", "zh": "四", "py": "sì", "en": "Four"},
+        {"id": "num_5", "e": "5", "zh": "五", "py": "wǔ", "en": "Five"},
+        {"id": "num_6", "e": "6", "zh": "六", "py": "liù", "en": "Six"},
+        {"id": "num_7", "e": "7", "zh": "七", "py": "qī", "en": "Seven"},
+        {"id": "num_8", "e": "8", "zh": "八", "py": "bā", "en": "Eight"},
+        {"id": "num_9", "e": "9", "zh": "九", "py": "jiǔ", "en": "Nine"},
+        {"id": "num_10", "e": "10", "zh": "十", "py": "shí", "en": "Ten"},
+        {"id": "num_11", "e": "11", "zh": "十一", "py": "shí yī", "en": "Eleven"},
+        {"id": "num_12", "e": "12", "zh": "十二", "py": "shí èr", "en": "Twelve"},
+        {"id": "num_13", "e": "13", "zh": "十三", "py": "shí sān", "en": "Thirteen"},
+        {"id": "num_14", "e": "14", "zh": "十四", "py": "shí sì", "en": "Fourteen"},
+        {"id": "num_15", "e": "15", "zh": "十五", "py": "shí wǔ", "en": "Fifteen"},
+        {"id": "num_16", "e": "16", "zh": "十六", "py": "shí liù", "en": "Sixteen"},
+        {"id": "num_17", "e": "17", "zh": "十七", "py": "shí qī", "en": "Seventeen"},
+        {"id": "num_18", "e": "18", "zh": "十八", "py": "shí bā", "en": "Eighteen"},
+        {"id": "num_19", "e": "19", "zh": "十九", "py": "shí jiǔ", "en": "Nineteen"},
+        {"id": "num_20", "e": "20", "zh": "二十", "py": "èr shí", "en": "Twenty"},
+        {"id": "num_30", "e": "30", "zh": "三十", "py": "sān shí", "en": "Thirty"},
+        {"id": "num_50", "e": "50", "zh": "五十", "py": "wǔ shí", "en": "Fifty"},
+        {"id": "num_100", "e": "100", "zh": "一百", "py": "yì bǎi", "en": "One hundred"}
+      ]
+    },
+    {
+      "id": "animals", "zh": "动物", "py": "dòng wù", "en": "Animals", "icon": "🐶",
+      "items": [
+        {"id": "dog", "e": "🐶", "zh": "小狗", "py": "xiǎo gǒu", "en": "Dog"},
+        {"id": "cat", "e": "🐱", "zh": "小猫", "py": "xiǎo māo", "en": "Cat"},
+        {"id": "rabbit", "e": "🐰", "zh": "兔子", "py": "tù zi", "en": "Rabbit"},
+        {"id": "pig", "e": "🐷", "zh": "小猪", "py": "xiǎo zhū", "en": "Pig"},
+        {"id": "cow", "e": "🐮", "zh": "奶牛", "py": "nǎi niú", "en": "Cow"},
+        {"id": "horse", "e": "🐴", "zh": "马", "py": "mǎ", "en": "Horse"},
+        {"id": "sheep", "e": "🐑", "zh": "绵羊", "py": "mián yáng", "en": "Sheep"},
+        {"id": "rooster", "e": "🐓", "zh": "公鸡", "py": "gōng jī", "en": "Rooster"},
+        {"id": "duck", "e": "🦆", "zh": "鸭子", "py": "yā zi", "en": "Duck"},
+        {"id": "mouse", "e": "🐭", "zh": "老鼠", "py": "lǎo shǔ", "en": "Mouse"},
+        {"id": "frog", "e": "🐸", "zh": "青蛙", "py": "qīng wā", "en": "Frog"},
+        {"id": "fish", "e": "🐟", "zh": "鱼", "py": "yú", "en": "Fish"},
+        {"id": "tiger", "e": "🐯", "zh": "老虎", "py": "lǎo hǔ", "en": "Tiger"},
+        {"id": "lion", "e": "🦁", "zh": "狮子", "py": "shī zi", "en": "Lion"},
+        {"id": "elephant", "e": "🐘", "zh": "大象", "py": "dà xiàng", "en": "Elephant"},
+        {"id": "monkey", "e": "🐵", "zh": "猴子", "py": "hóu zi", "en": "Monkey"},
+        {"id": "panda", "e": "🐼", "zh": "熊猫", "py": "xióng māo", "en": "Panda"},
+        {"id": "giraffe", "e": "🦒", "zh": "长颈鹿", "py": "cháng jǐng lù", "en": "Giraffe"},
+        {"id": "zebra", "e": "🦓", "zh": "斑马", "py": "bān mǎ", "en": "Zebra"},
+        {"id": "bear", "e": "🐻", "zh": "熊", "py": "xióng", "en": "Bear"},
+        {"id": "fox", "e": "🦊", "zh": "狐狸", "py": "hú li", "en": "Fox"},
+        {"id": "turtle", "e": "🐢", "zh": "乌龟", "py": "wū guī", "en": "Turtle"},
+        {"id": "penguin", "e": "🐧", "zh": "企鹅", "py": "qǐ é", "en": "Penguin"},
+        {"id": "butterfly", "e": "🦋", "zh": "蝴蝶", "py": "hú dié", "en": "Butterfly"}
+      ]
+    },
+    {
+      "id": "plants", "zh": "植物", "py": "zhí wù", "en": "Plants", "icon": "🌻",
+      "items": [
+        {"id": "sunflower", "e": "🌻", "zh": "向日葵", "py": "xiàng rì kuí", "en": "Sunflower"},
+        {"id": "rose", "e": "🌹", "zh": "玫瑰", "py": "méi gui", "en": "Rose"},
+        {"id": "tulip", "e": "🌷", "zh": "郁金香", "py": "yù jīn xiāng", "en": "Tulip"},
+        {"id": "cherry_blossom", "e": "🌸", "zh": "樱花", "py": "yīng huā", "en": "Cherry blossom"},
+        {"id": "lotus", "e": "🪷", "zh": "荷花", "py": "hé huā", "en": "Lotus"},
+        {"id": "tree", "e": "🌳", "zh": "大树", "py": "dà shù", "en": "Tree"},
+        {"id": "pine", "e": "🌲", "zh": "松树", "py": "sōng shù", "en": "Pine tree"},
+        {"id": "palm", "e": "🌴", "zh": "椰子树", "py": "yē zi shù", "en": "Palm tree"},
+        {"id": "cactus", "e": "🌵", "zh": "仙人掌", "py": "xiān rén zhǎng", "en": "Cactus"},
+        {"id": "clover", "e": "🍀", "zh": "四叶草", "py": "sì yè cǎo", "en": "Clover"},
+        {"id": "maple_leaf", "e": "🍁", "zh": "枫叶", "py": "fēng yè", "en": "Maple leaf"},
+        {"id": "seedling", "e": "🌱", "zh": "小苗", "py": "xiǎo miáo", "en": "Seedling"}
+      ]
+    },
+    {
+      "id": "food", "zh": "水果蔬菜", "py": "shuǐ guǒ shū cài", "en": "Fruits & Veggies", "icon": "🍎",
+      "items": [
+        {"id": "apple", "e": "🍎", "zh": "苹果", "py": "píng guǒ", "en": "Apple"},
+        {"id": "banana", "e": "🍌", "zh": "香蕉", "py": "xiāng jiāo", "en": "Banana"},
+        {"id": "orange", "e": "🍊", "zh": "橘子", "py": "jú zi", "en": "Orange"},
+        {"id": "grapes", "e": "🍇", "zh": "葡萄", "py": "pú tao", "en": "Grapes"},
+        {"id": "strawberry", "e": "🍓", "zh": "草莓", "py": "cǎo méi", "en": "Strawberry"},
+        {"id": "watermelon", "e": "🍉", "zh": "西瓜", "py": "xī guā", "en": "Watermelon"},
+        {"id": "peach", "e": "🍑", "zh": "桃子", "py": "táo zi", "en": "Peach"},
+        {"id": "pear", "e": "🍐", "zh": "梨", "py": "lí", "en": "Pear"},
+        {"id": "cherry", "e": "🍒", "zh": "樱桃", "py": "yīng táo", "en": "Cherry"},
+        {"id": "pineapple", "e": "🍍", "zh": "菠萝", "py": "bō luó", "en": "Pineapple"},
+        {"id": "kiwi", "e": "🥝", "zh": "猕猴桃", "py": "mí hóu táo", "en": "Kiwi"},
+        {"id": "lemon", "e": "🍋", "zh": "柠檬", "py": "níng méng", "en": "Lemon"},
+        {"id": "carrot", "e": "🥕", "zh": "胡萝卜", "py": "hú luó bo", "en": "Carrot"},
+        {"id": "corn", "e": "🌽", "zh": "玉米", "py": "yù mǐ", "en": "Corn"},
+        {"id": "tomato", "e": "🍅", "zh": "西红柿", "py": "xī hóng shì", "en": "Tomato"},
+        {"id": "broccoli", "e": "🥦", "zh": "西兰花", "py": "xī lán huā", "en": "Broccoli"},
+        {"id": "eggplant", "e": "🍆", "zh": "茄子", "py": "qié zi", "en": "Eggplant"},
+        {"id": "potato", "e": "🥔", "zh": "土豆", "py": "tǔ dòu", "en": "Potato"},
+        {"id": "cucumber", "e": "🥒", "zh": "黄瓜", "py": "huáng guā", "en": "Cucumber"},
+        {"id": "pepper", "e": "🌶️", "zh": "辣椒", "py": "là jiāo", "en": "Chili pepper"},
+        {"id": "onion", "e": "🧅", "zh": "洋葱", "py": "yáng cōng", "en": "Onion"},
+        {"id": "garlic", "e": "🧄", "zh": "大蒜", "py": "dà suàn", "en": "Garlic"},
+        {"id": "pumpkin", "e": "🎃", "zh": "南瓜", "py": "nán guā", "en": "Pumpkin"},
+        {"id": "mushroom", "e": "🍄", "zh": "蘑菇", "py": "mó gu", "en": "Mushroom"}
+      ]
+    },
+    {
+      "id": "shapes", "zh": "形状", "py": "xíng zhuàng", "en": "Shapes", "shapeIcon": "star",
+      "items": [
+        {"id": "circle", "s": "circle", "zh": "圆形", "py": "yuán xíng", "en": "Circle"},
+        {"id": "square", "s": "square", "zh": "正方形", "py": "zhèng fāng xíng", "en": "Square"},
+        {"id": "triangle", "s": "triangle", "zh": "三角形", "py": "sān jiǎo xíng", "en": "Triangle"},
+        {"id": "rectangle", "s": "rectangle", "zh": "长方形", "py": "cháng fāng xíng", "en": "Rectangle"},
+        {"id": "oval", "s": "oval", "zh": "椭圆形", "py": "tuǒ yuán xíng", "en": "Oval"},
+        {"id": "star", "s": "star", "zh": "五角星", "py": "wǔ jiǎo xīng", "en": "Star"},
+        {"id": "heart", "s": "heart", "zh": "爱心", "py": "ài xīn", "en": "Heart"},
+        {"id": "diamond", "s": "diamond", "zh": "菱形", "py": "líng xíng", "en": "Diamond"},
+        {"id": "pentagon", "s": "pentagon", "zh": "五边形", "py": "wǔ biān xíng", "en": "Pentagon"},
+        {"id": "hexagon", "s": "hexagon", "zh": "六边形", "py": "liù biān xíng", "en": "Hexagon"},
+        {"id": "semicircle", "s": "semicircle", "zh": "半圆形", "py": "bàn yuán xíng", "en": "Semicircle"},
+        {"id": "trapezoid", "s": "trapezoid", "zh": "梯形", "py": "tī xíng", "en": "Trapezoid"}
+      ]
+    },
+    {
+      "id": "vehicles", "zh": "交通工具", "py": "jiāo tōng gōng jù", "en": "Vehicles", "icon": "🚗",
+      "items": [
+        {"id": "car", "e": "🚗", "zh": "小汽车", "py": "xiǎo qì chē", "en": "Car"},
+        {"id": "bus", "e": "🚌", "zh": "公交车", "py": "gōng jiāo chē", "en": "Bus"},
+        {"id": "fire_truck", "e": "🚒", "zh": "消防车", "py": "xiāo fáng chē", "en": "Fire truck"},
+        {"id": "ambulance", "e": "🚑", "zh": "救护车", "py": "jiù hù chē", "en": "Ambulance"},
+        {"id": "police_car", "e": "🚓", "zh": "警车", "py": "jǐng chē", "en": "Police car"},
+        {"id": "truck", "e": "🚚", "zh": "卡车", "py": "kǎ chē", "en": "Truck"},
+        {"id": "bicycle", "e": "🚲", "zh": "自行车", "py": "zì xíng chē", "en": "Bicycle"},
+        {"id": "train", "e": "🚂", "zh": "火车", "py": "huǒ chē", "en": "Train"},
+        {"id": "airplane", "e": "✈️", "zh": "飞机", "py": "fēi jī", "en": "Airplane"},
+        {"id": "helicopter", "e": "🚁", "zh": "直升机", "py": "zhí shēng jī", "en": "Helicopter"},
+        {"id": "rocket", "e": "🚀", "zh": "火箭", "py": "huǒ jiàn", "en": "Rocket"},
+        {"id": "ship", "e": "🚢", "zh": "轮船", "py": "lún chuán", "en": "Ship"}
+      ]
+    }
+  ],
+  "songs": [
+    {
+      "id": "twinkle", "zh": "小星星", "en": "Twinkle Twinkle Little Star", "icon": "⭐", "bpm": 96,
+      "notes": "C C G G A A G:2 | F F E E D D C:2 | G G F F E E D:2 | G G F F E E D:2 | C C G G A A G:2 | F F E E D D C:2",
+      "scenes": [
+        {"e": "⭐", "t": "一闪一闪亮晶晶", "py": "yì shǎn yì shǎn liàng jīng jīng", "en": "Twinkle, twinkle, little star"},
+        {"e": "✨🌟✨", "t": "满天都是小星星", "py": "mǎn tiān dōu shì xiǎo xīng xing", "en": "How I wonder what you are"},
+        {"e": "🌙", "t": "挂在天上放光明", "py": "guà zài tiān shàng fàng guāng míng", "en": "Up above the world so high"},
+        {"e": "👀", "t": "好像许多小眼睛", "py": "hǎo xiàng xǔ duō xiǎo yǎn jing", "en": "Like a diamond in the sky"},
+        {"e": "🌃", "t": "满天都是小星星", "py": "mǎn tiān dōu shì xiǎo xīng xing", "en": "How I wonder what you are"}
+      ]
+    },
+    {
+      "id": "tigers", "zh": "两只老虎", "en": "Two Tigers", "icon": "🐯", "bpm": 112,
+      "notes": "C D E C | C D E C | E F G:2 | E F G:2 | G:0.5 A:0.5 G:0.5 F:0.5 E C | G:0.5 A:0.5 G:0.5 F:0.5 E C | C G, C:2 | C G, C:2",
+      "scenes": [
+        {"e": "🐯🐯", "t": "两只老虎，两只老虎", "py": "liǎng zhī lǎo hǔ, liǎng zhī lǎo hǔ", "en": "Two little tigers, two little tigers"},
+        {"e": "🐅💨", "t": "跑得快，跑得快", "py": "pǎo de kuài, pǎo de kuài", "en": "Running fast, running fast"},
+        {"e": "👂", "t": "一只没有耳朵", "py": "yì zhī méi yǒu ěr duo", "en": "One has no ears"},
+        {"e": "🐅", "t": "一只没有尾巴", "py": "yì zhī méi yǒu wěi ba", "en": "One has no tail"},
+        {"e": "😮", "t": "真奇怪，真奇怪", "py": "zhēn qí guài, zhēn qí guài", "en": "How strange, how strange"}
+      ]
+    },
+    {
+      "id": "birthday", "zh": "生日快乐", "en": "Happy Birthday", "icon": "🎂", "bpm": 100,
+      "notes": "G,:0.75 G,:0.25 A, G, C B,:2 | G,:0.75 G,:0.25 A, G, D C:2 | G,:0.75 G,:0.25 G E C B, A, | F:0.75 F:0.25 E C D C:2",
+      "scenes": [
+        {"e": "🎂", "t": "祝你生日快乐", "py": "zhù nǐ shēng rì kuài lè", "en": "Happy birthday to you"},
+        {"e": "🎈🎈🎈", "t": "祝你生日快乐", "py": "zhù nǐ shēng rì kuài lè", "en": "Happy birthday to you"},
+        {"e": "🎁", "t": "祝你生日快乐", "py": "zhù nǐ shēng rì kuài lè", "en": "Happy birthday to you"},
+        {"e": "🥳", "t": "祝你生日快乐", "py": "zhù nǐ shēng rì kuài lè", "en": "Happy birthday to you"}
+      ]
+    },
+    {
+      "id": "newyear", "zh": "新年好", "en": "Happy New Year", "icon": "🧧", "bpm": 110,
+      "notes": "C:0.5 C:0.5 C G, | E:0.5 E:0.5 E C | C:0.5 E:0.5 G G | F:0.5 E:0.5 D:2 | D:0.5 E:0.5 F F | E:0.5 D:0.5 E C | C:0.5 E:0.5 D G, | B,:0.5 D:0.5 C:2",
+      "scenes": [
+        {"e": "🧧", "t": "新年好呀，新年好呀", "py": "xīn nián hǎo ya, xīn nián hǎo ya", "en": "Happy New Year, Happy New Year"},
+        {"e": "🎆", "t": "祝贺大家新年好", "py": "zhù hè dà jiā xīn nián hǎo", "en": "Happy New Year to you all"},
+        {"e": "🎤", "t": "我们唱歌", "py": "wǒ men chàng gē", "en": "We are singing"},
+        {"e": "💃", "t": "我们跳舞", "py": "wǒ men tiào wǔ", "en": "We are dancing"},
+        {"e": "🏮", "t": "祝贺大家新年好", "py": "zhù hè dà jiā xīn nián hǎo", "en": "Happy New Year to you all"}
+      ]
+    },
+    {
+      "id": "mary", "zh": "玛丽有只小羊羔", "en": "Mary Had a Little Lamb", "icon": "🐑", "bpm": 112,
+      "notes": "E D C D E E E:2 | D D D:2 | E G G:2 | E D C D E E E E | D D E D C:4",
+      "scenes": [
+        {"e": "🐑", "t": "玛丽有只小羊羔", "py": "mǎ lì yǒu zhī xiǎo yáng gāo", "en": "Mary had a little lamb"},
+        {"e": "❄️", "t": "羊毛白得像雪花", "py": "yáng máo bái de xiàng xuě huā", "en": "Its fleece was white as snow"},
+        {"e": "👧🐑", "t": "不管玛丽去哪里", "py": "bù guǎn mǎ lì qù nǎ lǐ", "en": "Everywhere that Mary went"},
+        {"e": "🏫", "t": "小羊总是跟着她", "py": "xiǎo yáng zǒng shì gēn zhe tā", "en": "The lamb was sure to go"}
+      ]
+    },
+    {
+      "id": "rowboat", "zh": "划小船", "en": "Row Row Row Your Boat", "icon": "🚣", "bpm": 150,
+      "notes": "C:1.5 C:1.5 | C D:0.5 E:1.5 | E D:0.5 E F:0.5 | G:3 | C':0.5 C':0.5 C':0.5 G:0.5 G:0.5 G:0.5 | E:0.5 E:0.5 E:0.5 C:0.5 C:0.5 C:0.5 | G F:0.5 E D:0.5 | C:3",
+      "scenes": [
+        {"e": "🚣", "t": "划呀划呀划小船", "py": "huá ya huá ya huá xiǎo chuán", "en": "Row, row, row your boat"},
+        {"e": "🏞️", "t": "顺着小河漂", "py": "shùn zhe xiǎo hé piāo", "en": "Gently down the stream"},
+        {"e": "😄", "t": "快乐地，快乐地", "py": "kuài lè de, kuài lè de", "en": "Merrily, merrily, merrily, merrily"},
+        {"e": "🌈", "t": "生活像美梦", "py": "shēng huó xiàng měi mèng", "en": "Life is but a dream"}
+      ]
+    },
+    {
+      "id": "london", "zh": "伦敦桥", "en": "London Bridge", "icon": "🌉", "bpm": 120,
+      "notes": "G:1.5 A:0.5 G F | E F G:2 | D E F:2 | E F G:2 | G:1.5 A:0.5 G F | E F G:2 | D:2 G:2 | E C:3",
+      "scenes": [
+        {"e": "🌉", "t": "伦敦桥要倒下来", "py": "lún dūn qiáo yào dǎo xià lái", "en": "London Bridge is falling down"},
+        {"e": "🧱", "t": "倒下来，倒下来", "py": "dǎo xià lái, dǎo xià lái", "en": "Falling down, falling down"},
+        {"e": "🏰", "t": "伦敦桥要倒下来", "py": "lún dūn qiáo yào dǎo xià lái", "en": "London Bridge is falling down"},
+        {"e": "👸", "t": "我美丽的淑女", "py": "wǒ měi lì de shū nǚ", "en": "My fair lady"}
+      ]
+    },
+    {
+      "id": "macdonald", "zh": "王老先生有块地", "en": "Old MacDonald Had a Farm", "icon": "🚜", "bpm": 120,
+      "notes": "C C C G, | A, A, G,:2 | E E D D | C:3 G, | C C C G, | A, A, G,:2 | E E D D | C:3 G,:0.5 G,:0.5 | C C C G,:0.5 G,:0.5 | C C C:2 | C:0.5 C:0.5 C C:0.5 C:0.5 C | C:0.5 C:0.5 C:0.5 C:0.5 C C | C C C G, | A, A, G,:2 | E E D D | C:4",
+      "scenes": [
+        {"e": "👨‍🌾", "t": "王老先生有块地", "py": "wáng lǎo xiān sheng yǒu kuài dì", "en": "Old MacDonald had a farm"},
+        {"e": "🎵", "t": "咿呀咿呀哟", "py": "yī yā yī yā yō", "en": "E-I-E-I-O"},
+        {"e": "🐤", "t": "他在田边养小鸡，叽叽叽", "py": "tā zài tián biān yǎng xiǎo jī, jī jī jī", "en": "On his farm he had some chicks, cheep cheep"},
+        {"e": "🦆", "t": "他在田边养小鸭，嘎嘎嘎", "py": "tā zài tián biān yǎng xiǎo yā, gā gā gā", "en": "On his farm he had some ducks, quack quack"},
+        {"e": "🐮", "t": "他在田边养小牛，哞哞哞", "py": "tā zài tián biān yǎng xiǎo niú, mōu mōu mōu", "en": "On his farm he had some cows, moo moo"},
+        {"e": "🐷", "t": "他在田边养小猪，噜噜噜", "py": "tā zài tián biān yǎng xiǎo zhū, lū lū lū", "en": "On his farm he had some pigs, oink oink"}
+      ]
+    },
+    {
+      "id": "jingle", "zh": "铃儿响叮当", "en": "Jingle Bells", "icon": "🔔", "bpm": 132,
+      "notes": "E E E:2 | E E E:2 | E G C:1.5 D:0.5 | E:4 | F F F:1.5 F:0.5 | F E E E:0.5 E:0.5 | E D D E | D:2 G:2 | E E E:2 | E E E:2 | E G C:1.5 D:0.5 | E:4 | F F F:1.5 F:0.5 | F E E E:0.5 E:0.5 | G G F D | C:4",
+      "scenes": [
+        {"e": "🔔", "t": "叮叮当，叮叮当", "py": "dīng dīng dāng, dīng dīng dāng", "en": "Jingle bells, jingle bells"},
+        {"e": "🔔🔔", "t": "铃儿响叮当", "py": "líng ér xiǎng dīng dāng", "en": "Jingle all the way"},
+        {"e": "🛷", "t": "我们滑雪多快乐", "py": "wǒ men huá xuě duō kuài lè", "en": "Oh what fun it is to ride"},
+        {"e": "🦌", "t": "我们坐在雪橇上", "py": "wǒ men zuò zài xuě qiāo shàng", "en": "In a one-horse open sleigh"},
+        {"e": "⛄", "t": "叮叮当，叮叮当", "py": "dīng dīng dāng, dīng dīng dāng", "en": "Jingle bells, jingle bells"},
+        {"e": "🎄", "t": "铃儿响叮当", "py": "líng ér xiǎng dīng dāng", "en": "Jingle all the way"}
+      ]
+    },
+    {
+      "id": "abc", "zh": "字母歌", "en": "ABC Song", "icon": "🔤", "bpm": 100,
+      "notes": "C C G G A A G:2 | F F E E D:0.5 D:0.5 D:0.5 D:0.5 C:2 | G G F:2 E E D:2 | G:0.5 G:0.5 G F:2 E E D:2 | C C G G A A G:2 | F F E E D D C:2",
+      "scenes": [
+        {"e": "🔤", "t": "A B C D E F G", "py": "", "en": "A B C D E F G"},
+        {"e": "✏️", "t": "H I J K L M N", "py": "", "en": "H I J K L M N"},
+        {"e": "📖", "t": "O P Q R S T", "py": "", "en": "O P Q R S T"},
+        {"e": "🎈", "t": "U V W X Y Z", "py": "", "en": "U V W X Y Z"},
+        {"e": "👏", "t": "我会唱我的字母歌", "py": "wǒ huì chàng wǒ de zì mǔ gē", "en": "Now I know my ABCs"}
+      ]
+    },
+    {
+      "id": "bee", "zh": "小蜜蜂", "en": "Little Bee", "icon": "🐝", "bpm": 112,
+      "notes": "G E E:2 | F D D:2 | C D E F | G G G:2 | G E E:2 | F D D:2 | C E G G | E:4 | D D D D | D E F:2 | E E E E | E F G:2 | G E E:2 | F D D:2 | C E G G | C:4",
+      "scenes": [
+        {"e": "🐝", "t": "嗡嗡嗡，嗡嗡嗡", "py": "wēng wēng wēng, wēng wēng wēng", "en": "Buzz, buzz, buzz"},
+        {"e": "🐝🌼", "t": "大家一起勤做工", "py": "dà jiā yì qǐ qín zuò gōng", "en": "We all work hard together"},
+        {"e": "💨", "t": "来匆匆，去匆匆", "py": "lái cōng cōng, qù cōng cōng", "en": "Hurry here, hurry there"},
+        {"e": "🍯", "t": "采蜜忙又忙", "py": "cǎi mì máng yòu máng", "en": "Busy making honey"}
+      ]
+    },
+    {
+      "id": "ode", "zh": "欢乐颂", "en": "Ode to Joy", "icon": "🎶", "bpm": 112,
+      "notes": "E E F G | G F E D | C C D E | E:1.5 D:0.5 D:2 | E E F G | G F E D | C C D E | D:1.5 C:0.5 C:2",
+      "scenes": [
+        {"e": "🎶", "t": "欢乐的歌声多么美", "py": "huān lè de gē shēng duō me měi", "en": "What a beautiful song of joy"},
+        {"e": "☀️", "t": "阳光照耀着大地", "py": "yáng guāng zhào yào zhe dà dì", "en": "Sunshine fills the earth"},
+        {"e": "🤝", "t": "我们手拉手", "py": "wǒ men shǒu lā shǒu", "en": "We join our hands"},
+        {"e": "👫", "t": "大家都是好朋友", "py": "dà jiā dōu shì hǎo péng you", "en": "Everyone is a friend"}
+      ]
+    },
+    {
+      "id": "silent", "zh": "平安夜", "en": "Silent Night", "icon": "🌟", "bpm": 84,
+      "notes": "G:1.5 A:0.5 G | E:3 | G:1.5 A:0.5 G | E:3 | D':2 D' | B:3 | C':2 C' | G:3 | A:2 A | C':1.5 B:0.5 A | G:1.5 A:0.5 G | E:3 | A:2 A | C':1.5 B:0.5 A | G:1.5 A:0.5 G | E:3 | D':2 D' | F':1.5 D':0.5 B | C':3 | E':3 | C' G E | G:1.5 F:0.5 D | C:3",
+      "scenes": [
+        {"e": "🌙", "t": "平安夜，圣善夜", "py": "píng ān yè, shèng shàn yè", "en": "Silent night, holy night"},
+        {"e": "✨", "t": "万物安静，星光闪", "py": "wàn wù ān jìng, xīng guāng shǎn", "en": "All is calm, all is bright"},
+        {"e": "👶", "t": "小宝宝睡得香甜", "py": "xiǎo bǎo bao shuì de xiāng tián", "en": "The little baby sleeps so sweetly"},
+        {"e": "😴", "t": "静静地睡到天明", "py": "jìng jìng de shuì dào tiān míng", "en": "Sleep in heavenly peace"}
+      ]
+    },
+    {
+      "id": "wewish", "zh": "祝你圣诞快乐", "en": "We Wish You a Merry Christmas", "icon": "🎄", "bpm": 132,
+      "notes": "G, | C C:0.5 D:0.5 C:0.5 B,:0.5 | A, A, A, | D D:0.5 E:0.5 D:0.5 C:0.5 | B, G, G, | E E:0.5 F:0.5 E:0.5 D:0.5 | C A, G,:0.5 G,:0.5 | A, D B, | C:2",
+      "scenes": [
+        {"e": "🎄", "t": "我们祝你圣诞快乐", "py": "wǒ men zhù nǐ shèng dàn kuài lè", "en": "We wish you a merry Christmas"},
+        {"e": "🎅", "t": "我们祝你圣诞快乐", "py": "wǒ men zhù nǐ shèng dàn kuài lè", "en": "We wish you a merry Christmas"},
+        {"e": "🎁", "t": "祝你新年快乐", "py": "zhù nǐ xīn nián kuài lè", "en": "And a happy New Year"},
+        {"e": "🔔", "t": "把好消息带给你", "py": "bǎ hǎo xiāo xi dài gěi nǐ", "en": "Good tidings we bring to you"}
+      ]
+    },
+    {
+      "id": "yankee", "zh": "扬基歌", "en": "Yankee Doodle", "icon": "🐴", "bpm": 126,
+      "notes": "C C D E | C E D G, | C C D E | C:2 B,:2 | C C D E | F E D C | B, G, A, B, | C:2 C:2",
+      "scenes": [
+        {"e": "🐴", "t": "扬基骑着小马进城", "py": "yáng jī qí zhe xiǎo mǎ jìn chéng", "en": "Yankee Doodle went to town, riding on a pony"},
+        {"e": "🪶", "t": "帽子上插根羽毛", "py": "mào zi shàng chā gēn yǔ máo", "en": "He stuck a feather in his cap"},
+        {"e": "💃", "t": "大家一起跳舞", "py": "dà jiā yì qǐ tiào wǔ", "en": "Mind the music and the step"},
+        {"e": "🎵", "t": "开开心心唱歌", "py": "kāi kāi xīn xīn chàng gē", "en": "And sing a happy song"}
+      ]
+    },
+    {
+      "id": "susanna", "zh": "哦，苏珊娜", "en": "Oh! Susanna", "icon": "🪕", "bpm": 120,
+      "notes": "C:0.5 D:0.5 | E G G:1.5 A:0.5 | G E C:1.5 D:0.5 | E E D C | D:3 C:0.5 D:0.5 | E G G:1.5 A:0.5 | G E C:1.5 D:0.5 | E E D D | C:3",
+      "scenes": [
+        {"e": "🪕", "t": "我带着班卓琴去远方", "py": "wǒ dài zhe bān zhuó qín qù yuǎn fāng", "en": "I come with my banjo on my knee"},
+        {"e": "🌦️", "t": "一路上又下雨又出太阳", "py": "yí lù shàng yòu xià yǔ yòu chū tài yang", "en": "It rained all night, the sun was hot"},
+        {"e": "😢", "t": "哦，苏珊娜，不要哭", "py": "ó, sū shān nà, bú yào kū", "en": "Oh! Susanna, don't you cry for me"},
+        {"e": "🤗", "t": "我来看你啦", "py": "wǒ lái kàn nǐ la", "en": "I've come to see you"}
+      ]
+    },
+    {
+      "id": "auld", "zh": "友谊地久天长", "en": "Auld Lang Syne", "icon": "🤝", "bpm": 96,
+      "notes": "G, | C:1.5 C:0.5 C E | D:1.5 C:0.5 D E | C:1.5 C:0.5 E G | A:3 A | G:1.5 E:0.5 E C | D:1.5 C:0.5 D E | C:1.5 A,:0.5 A, G, | C:3",
+      "scenes": [
+        {"e": "🤝", "t": "老朋友怎能忘记", "py": "lǎo péng you zěn néng wàng jì", "en": "Should old friends be forgotten"},
+        {"e": "💭", "t": "心中常常想起你", "py": "xīn zhōng cháng cháng xiǎng qǐ nǐ", "en": "We think of them so often"},
+        {"e": "🎉", "t": "友谊万岁，朋友", "py": "yǒu yì wàn suì, péng you", "en": "For auld lang syne, my dear"},
+        {"e": "❤️", "t": "友谊地久天长", "py": "yǒu yì dì jiǔ tiān cháng", "en": "For auld lang syne"}
+      ]
+    },
+    {
+      "id": "jasmine", "zh": "茉莉花", "en": "Jasmine Flower", "icon": "🌼", "bpm": 84,
+      "notes": "E E:0.5 G:0.5 A:0.5 C':0.5 C':0.5 A:0.5 | G G:0.5 A:0.5 G:2 | E E:0.5 G:0.5 A:0.5 C':0.5 C':0.5 A:0.5 | G G:0.5 A:0.5 G:2 | G G G E:0.5 G:0.5 | A A G:2 | E D:0.5 E:0.5 G E:0.5 D:0.5 | C C:0.5 D:0.5 C:2",
+      "scenes": [
+        {"e": "🌼", "t": "好一朵美丽的茉莉花", "py": "hǎo yì duǒ měi lì de mò lì huā", "en": "What a beautiful jasmine flower"},
+        {"e": "🌿", "t": "芬芳美丽满枝桠", "py": "fēn fāng měi lì mǎn zhī yā", "en": "Sweet and lovely on every branch"},
+        {"e": "🤍", "t": "又香又白人人夸", "py": "yòu xiāng yòu bái rén rén kuā", "en": "So white and fragrant, loved by all"},
+        {"e": "🎁", "t": "让我来将你摘下，送给别人家", "py": "ràng wǒ lái jiāng nǐ zhāi xià, sòng gěi bié rén jiā", "en": "Let me pick you and give you to a friend"}
+      ]
+    },
+    {
+      "id": "lullaby", "zh": "摇篮曲", "en": "Brahms' Lullaby", "icon": "🌙", "bpm": 80,
+      "notes": "E:0.5 E:0.5 | G:2 E:0.5 E:0.5 | G:2 E:0.5 G:0.5 | C' B A | A G D:0.5 E:0.5 | F D D:0.5 E:0.5 | F:2 D:0.5 F:0.5 | B A G | B C':2",
+      "scenes": [
+        {"e": "👶", "t": "睡吧，睡吧，我的宝贝", "py": "shuì ba, shuì ba, wǒ de bǎo bèi", "en": "Lullaby and good night, my baby"},
+        {"e": "🌙", "t": "月亮在天上看着你", "py": "yuè liang zài tiān shàng kàn zhe nǐ", "en": "The moon is watching over you"},
+        {"e": "⭐", "t": "小星星眨着眼睛", "py": "xiǎo xīng xing zhǎ zhe yǎn jing", "en": "The little stars are twinkling"},
+        {"e": "💤", "t": "做个甜甜的梦", "py": "zuò gè tián tián de mèng", "en": "Have the sweetest dreams"}
+      ]
+    },
+    {
+      "id": "spider", "zh": "小蜘蛛", "en": "Itsy Bitsy Spider", "icon": "🕷️", "bpm": 150,
+      "notes": "G,:0.5 | C C:0.5 C D:0.5 | E:1.5 E E:0.5 | D C:0.5 D E:0.5 | C:3 | E:1.5 E F:0.5 | G:1.5 G:1.5 | F E:0.5 F G:0.5 | E:3 | C:1.5 C D:0.5 | E:1.5 E:1.5 | D C:0.5 D E:0.5 | C:1.5 G, G,:0.5 | C C:0.5 C D:0.5 | E:1.5 E E:0.5 | D C:0.5 D E:0.5 | C:3",
+      "scenes": [
+        {"e": "🕷️", "t": "小小蜘蛛爬水管", "py": "xiǎo xiǎo zhī zhū pá shuǐ guǎn", "en": "The itsy bitsy spider climbed up the water spout"},
+        {"e": "🌧️", "t": "大雨哗哗把它冲下来", "py": "dà yǔ huā huā bǎ tā chōng xià lái", "en": "Down came the rain and washed the spider out"},
+        {"e": "☀️", "t": "太阳出来把雨晒干", "py": "tài yang chū lái bǎ yǔ shài gān", "en": "Out came the sun and dried up all the rain"},
+        {"e": "🕸️", "t": "小蜘蛛又往上爬", "py": "xiǎo zhī zhū yòu wǎng shàng pá", "en": "And the itsy bitsy spider climbed up the spout again"}
+      ]
+    },
+    {
+      "id": "baabaa", "zh": "黑绵羊", "en": "Baa Baa Black Sheep", "icon": "🐑", "bpm": 108,
+      "notes": "C C G G | A:0.5 B:0.5 C':0.5 A:0.5 G:2 | F F E E | D D C:2 | G G:0.5 G:0.5 F F | E E:0.5 E:0.5 D:2 | G G:0.5 G:0.5 F:0.5 F:0.5 F:0.5 F:0.5 | E E:0.5 E:0.5 D:2 | C C G G | A:0.5 B:0.5 C':0.5 A:0.5 G:2 | F F E E | D D C:2",
+      "scenes": [
+        {"e": "🐑", "t": "咩咩黑绵羊，你有羊毛吗", "py": "miē miē hēi mián yáng, nǐ yǒu yáng máo ma", "en": "Baa, baa, black sheep, have you any wool"},
+        {"e": "🧶", "t": "有的有的，满满三袋", "py": "yǒu de yǒu de, mǎn mǎn sān dài", "en": "Yes sir, yes sir, three bags full"},
+        {"e": "🎁", "t": "一袋给主人，一袋给太太", "py": "yí dài gěi zhǔ rén, yí dài gěi tài tai", "en": "One for the master and one for the dame"},
+        {"e": "👦", "t": "一袋给巷子里的小男孩", "py": "yí dài gěi xiàng zi lǐ de xiǎo nán hái", "en": "And one for the little boy who lives down the lane"}
+      ]
+    },
+    {
+      "id": "oldman", "zh": "这位老爷爷", "en": "This Old Man", "icon": "👴", "bpm": 116,
+      "notes": "G E G:2 | G E G:2 | A G F E | D E F:2 | E:0.5 F:0.5 G C C | C:0.5 D:0.5 E:0.5 F:0.5 G:2 | G D D F | E D C:2",
+      "scenes": [
+        {"e": "👴", "t": "这位老爷爷，他敲一", "py": "zhè wèi lǎo yé ye, tā qiāo yī", "en": "This old man, he played one"},
+        {"e": "🥁", "t": "他在我的鼓上敲", "py": "tā zài wǒ de gǔ shàng qiāo", "en": "He played knick-knack on my drum"},
+        {"e": "🐶🦴", "t": "给小狗一根骨头", "py": "gěi xiǎo gǒu yì gēn gǔ tou", "en": "Give the dog a bone"},
+        {"e": "🏠", "t": "老爷爷摇摇晃晃回家了", "py": "lǎo yé ye yáo yáo huàng huàng huí jiā le", "en": "This old man came rolling home"}
+      ]
+    },
+    {
+      "id": "farmer", "zh": "山谷里的农夫", "en": "The Farmer in the Dell", "icon": "👨‍🌾", "bpm": 150,
+      "notes": "G,:0.5 | C C:0.5 C C:0.5 | C:2.5 D:0.5 | E E:0.5 E E:0.5 | E:3 | G:1.5 G A:0.5 | G E:0.5 C D:0.5 | E E:0.5 D D:0.5 | C:3",
+      "scenes": [
+        {"e": "👨‍🌾", "t": "农夫在山谷里", "py": "nóng fū zài shān gǔ lǐ", "en": "The farmer in the dell"},
+        {"e": "😄", "t": "嗨哟，真快乐", "py": "hāi yō, zhēn kuài lè", "en": "Hi-ho, the derry-o"},
+        {"e": "🏡", "t": "农夫有个好家", "py": "nóng fū yǒu gè hǎo jiā", "en": "The farmer has a happy home"},
+        {"e": "🐶🐱", "t": "小狗小猫都来了", "py": "xiǎo gǒu xiǎo māo dōu lái le", "en": "The dog and the cat come too"}
+      ]
+    },
+    {
+      "id": "mice", "zh": "三只小老鼠", "en": "Three Blind Mice", "icon": "🐭", "bpm": 150,
+      "notes": "E:1.5 D:1.5 | C:3 | E:1.5 D:1.5 | C:3 | G:1.5 F F:0.5 | E:3 | G:1.5 F F:0.5 | E:2.5 G:0.5 | C' C':0.5 B:0.5 A:0.5 B:0.5 | C' G:0.5 G G:0.5 | C' C':0.5 B:0.5 A:0.5 B:0.5 | C' G:0.5 G G:0.5 | C' C':0.5 B:0.5 A:0.5 B:0.5 | C' G:0.5 G F:0.5 | E:1.5 D:1.5 | C:3",
+      "scenes": [
+        {"e": "🐭🐭🐭", "t": "三只小老鼠", "py": "sān zhī xiǎo lǎo shǔ", "en": "Three blind mice"},
+        {"e": "💨", "t": "看它们跑得多快", "py": "kàn tā men pǎo de duō kuài", "en": "See how they run"},
+        {"e": "👩‍🌾", "t": "它们追着农夫的太太", "py": "tā men zhuī zhe nóng fū de tài tai", "en": "They all ran after the farmer's wife"},
+        {"e": "😆", "t": "你见过这么好玩的事吗", "py": "nǐ jiàn guò zhè me hǎo wán de shì ma", "en": "Did you ever see such a sight in your life"}
+      ]
+    },
+    {
+      "id": "hotbuns", "zh": "热面包", "en": "Hot Cross Buns", "icon": "🍞", "bpm": 104,
+      "notes": "E D C:2 | E D C:2 | C:0.5 C:0.5 C:0.5 C:0.5 D:0.5 D:0.5 D:0.5 D:0.5 | E D C:2",
+      "scenes": [
+        {"e": "🍞", "t": "热面包，热面包", "py": "rè miàn bāo, rè miàn bāo", "en": "Hot cross buns, hot cross buns"},
+        {"e": "🪙", "t": "一分钱一个，两分钱一个", "py": "yì fēn qián yí gè, liǎng fēn qián yí gè", "en": "One a penny, two a penny"},
+        {"e": "👧👦", "t": "给你的女儿，给你的儿子", "py": "gěi nǐ de nǚ ér, gěi nǐ de ér zi", "en": "Give them to your daughters, give them to your sons"},
+        {"e": "😋", "t": "热乎乎的面包", "py": "rè hū hū de miàn bāo", "en": "Hot cross buns"}
+      ]
+    },
+    {
+      "id": "cuckoo", "zh": "布谷鸟", "en": "Cuckoo", "icon": "🐦", "bpm": 120,
+      "notes": "G E R | G E R | D C D | C:2 R | D D E | F:2 D | E E F | G:2 E | G:2 E | G:2 E | F E D | C:3",
+      "scenes": [
+        {"e": "🐦🌳", "t": "布谷，布谷，林中在唱歌", "py": "bù gǔ, bù gǔ, lín zhōng zài chàng gē", "en": "Cuckoo, cuckoo, calls from the wood"},
+        {"e": "💃", "t": "让我们唱歌，跳舞又欢乐", "py": "ràng wǒ men chàng gē, tiào wǔ yòu huān lè", "en": "Let us be singing, dancing and springing"},
+        {"e": "🌷", "t": "春天，春天，就要来到了", "py": "chūn tiān, chūn tiān, jiù yào lái dào le", "en": "Spring, spring will soon be here"}
+      ]
+    },
+    {
+      "id": "bonnie", "zh": "我的邦尼", "en": "My Bonnie", "icon": "🌊", "bpm": 132,
+      "notes": "G, | E D C | D C A, | G, E,:2 | R R G, | E D C | C B, C | D:3 | R R G, | E D C | D C A, | G, E,:2 | R R G, | A, D C | B, A, B, | C:3",
+      "scenes": [
+        {"e": "🌊", "t": "我的邦尼在大海那边", "py": "wǒ de bāng ní zài dà hǎi nà biān", "en": "My Bonnie lies over the ocean"},
+        {"e": "⛵", "t": "我的邦尼在远方", "py": "wǒ de bāng ní zài yuǎn fāng", "en": "My Bonnie lies over the sea"},
+        {"e": "🙏", "t": "请把我的邦尼带回来", "py": "qǐng bǎ wǒ de bāng ní dài huí lái", "en": "Oh, bring back my Bonnie to me"},
+        {"e": "❤️", "t": "回到我身边", "py": "huí dào wǒ shēn biān", "en": "Bring back my Bonnie to me"}
+      ]
+    },
+    {
+      "id": "deck", "zh": "装饰大厅", "en": "Deck the Halls", "icon": "🎄", "bpm": 132,
+      "notes": "G:1.5 F:0.5 E D | C D E C | D:0.5 E:0.5 F:0.5 D:0.5 E:1.5 D:0.5 | C B, C:2 | G:1.5 F:0.5 E D | C D E C | D:0.5 E:0.5 F:0.5 D:0.5 E:1.5 D:0.5 | C B, C:2 | D:1.5 E:0.5 F D | E:1.5 F:0.5 G D | E:0.5 F#:0.5 G A:0.5 B:0.5 C' | B A G:2 | G:1.5 F:0.5 E D | C D E C | A:0.5 A:0.5 A:0.5 A:0.5 G:1.5 F:0.5 | E D C:2",
+      "scenes": [
+        {"e": "🌿", "t": "用绿叶装饰大厅", "py": "yòng lǜ yè zhuāng shì dà tīng", "en": "Deck the halls with boughs of holly"},
+        {"e": "🎶", "t": "啦啦啦，啦啦啦", "py": "la la la, la la la", "en": "Fa la la la la, la la la la"},
+        {"e": "🎉", "t": "快乐的节日来到了", "py": "kuài lè de jié rì lái dào le", "en": "'Tis the season to be jolly"},
+        {"e": "👗", "t": "穿上漂亮的新衣服", "py": "chuān shàng piào liang de xīn yī fu", "en": "Put on our bright new clothes"}
+      ]
+    },
+    {
+      "id": "skiplou", "zh": "跳到我身边", "en": "Skip to My Lou", "icon": "💃", "bpm": 126,
+      "notes": "E E C C | E E G:2 | D D B, B, | D D F:2 | E E C C | E E G:2 | D E:0.5 F:0.5 E D | C:2 C:2",
+      "scenes": [
+        {"e": "💃", "t": "跳呀跳，跳到我身边", "py": "tiào ya tiào, tiào dào wǒ shēn biān", "en": "Skip, skip, skip to my Lou"},
+        {"e": "🥛", "t": "苍蝇掉进牛奶里", "py": "cāng yíng diào jìn niú nǎi lǐ", "en": "Flies in the buttermilk, shoo, fly, shoo"},
+        {"e": "🐱", "t": "小猫跑进了厨房", "py": "xiǎo māo pǎo jìn le chú fáng", "en": "The cat ran into the kitchen"},
+        {"e": "❤️", "t": "跳到我身边，亲爱的", "py": "tiào dào wǒ shēn biān, qīn ài de", "en": "Skip to my Lou, my darling"}
+      ]
+    },
+    {
+      "id": "joy", "zh": "普世欢腾", "en": "Joy to the World", "icon": "🌍", "bpm": 100,
+      "notes": "C' B:0.75 A:0.25 G:1.5 F:0.5 | E D C:1.5 G:0.5 | A:1.5 A:0.5 B:1.5 B:0.5 | C':3 R",
+      "scenes": [
+        {"e": "🌍", "t": "欢乐的歌声传四方", "py": "huān lè de gē shēng chuán sì fāng", "en": "Joy to the world"},
+        {"e": "🎶", "t": "大地一起来歌唱", "py": "dà dì yì qǐ lái gē chàng", "en": "Let heaven and nature sing"},
+        {"e": "⛰️", "t": "高山和田野也在唱", "py": "gāo shān hé tián yě yě zài chàng", "en": "Fields and hills repeat the joy"},
+        {"e": "❤️", "t": "快乐充满每个人的心", "py": "kuài lè chōng mǎn měi gè rén de xīn", "en": "Joy fills every heart"}
+      ]
+    }
+  ]
+}
