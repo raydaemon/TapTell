@@ -10,13 +10,14 @@ import android.widget.TextView
 
 /** What a parent sets once: speech speed, card size and front-light brightness. Volume lives on the same page. */
 object Settings {
-    private const val PREF_SPEED = "speech_step"
+    private const val PREF_SPEED = "speech_speed_level"
     private const val PREF_LIGHT = "brightness"
 
     /** Playback speeds of the spoken clips; pitch is kept. */
-    private const val MIN_SPEED = 0.5f
-    const val SPEED_STEPS = 10 // 0.5x to 1.5x in tenths
-    private const val DEFAULT_STEP = 3 // 0.8x: unhurried enough for a toddler
+    /** 0.1x to 4x: three very slow steps, then quarters. */
+    private val SPEEDS: List<Float> = listOf(0.1f, 0.2f) + (1..16).map { it / 4f }
+    val SPEED_STEPS = SPEEDS.lastIndex
+    private val DEFAULT_STEP = SPEEDS.indexOf(0.75f) // unhurried enough for a toddler
 
     /** Cards per page, as columns x rows. Fewer cards are bigger cards. */
     val PAGE_SIZES = listOf(2 to (1 to 2), 4 to (2 to 2), 8 to (2 to 4), 12 to (3 to 4))
@@ -39,7 +40,7 @@ object Settings {
     /** Speed as a step from 0 (slowest) to [SPEED_STEPS]. */
     fun speedStep(act: MainActivity) = act.prefs.getInt(PREF_SPEED, DEFAULT_STEP).coerceIn(0, SPEED_STEPS)
 
-    fun speed(act: MainActivity) = MIN_SPEED + speedStep(act) / 10f
+    fun speed(act: MainActivity) = SPEEDS[speedStep(act)]
 
     fun setSpeed(act: MainActivity, step: Int) = act.prefs.edit().putInt(PREF_SPEED, step.coerceIn(0, SPEED_STEPS)).apply()
 
@@ -61,7 +62,7 @@ object Settings {
 }
 
 class SettingsScreen(act: MainActivity) : Screen(act) {
-    private val speedLevel = Ui.label(act, "", 28f)
+    private val speedLevel = Ui.label(act, "", 22f)
     private val sizeBtns = Settings.PAGE_SIZES.associate { (n, _) -> n to Ui.button(act, "$n 个", 28f) { Settings.setPerPage(act, n); render() } }
     private val lightLevel = Ui.label(act, "", 28f)
     private val volumeLevel = Ui.label(act, "", 28f)
@@ -134,7 +135,7 @@ class SettingsScreen(act: MainActivity) : Screen(act) {
         addView(Ui.label(act, hint, 20f).apply { gravity = Gravity.START })
     }
 
-    /** One step is a tenth of the recorded pace; the sample is replayed at the new speed. */
+    /** Moves one step along the speed scale; the sample is replayed at the new speed. */
     private fun stepSpeed(by: Int) {
         Settings.setSpeed(act, Settings.speedStep(act) + by)
         render()
@@ -154,7 +155,7 @@ class SettingsScreen(act: MainActivity) : Screen(act) {
 
     private fun render() {
         val step = Settings.speedStep(act)
-        speedLevel.text = "■".repeat(step) + "□".repeat(Settings.SPEED_STEPS - step) + "  %.1f 倍".format(Settings.speed(act))
+        speedLevel.text = "■".repeat(step) + "□".repeat(Settings.SPEED_STEPS - step) + "  %.2f 倍".format(Settings.speed(act))
         for ((n, b) in sizeBtns) Ui.setInverted(b, n == Settings.perPage(act))
         volumeLevel.text = act.volumeText()
         val level = Settings.light(act)

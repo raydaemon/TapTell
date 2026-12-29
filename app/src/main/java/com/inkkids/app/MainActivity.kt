@@ -78,7 +78,14 @@ class Speaker(private val ctx: Context, private val speed: () -> Float) {
             }
             mp.prepare()
             val rate = speed()
-            if (rate != 1f) mp.playbackParams = mp.playbackParams.setSpeed(rate) // keeps the pitch
+            if (rate != 1f) {
+                // Keeps the pitch. A device that cannot stretch this far plays at normal speed instead.
+                try {
+                    mp.playbackParams = mp.playbackParams.setSpeed(rate)
+                } catch (e: Exception) {
+                    Log.w("InkKids", "speed $rate not supported", e)
+                }
+            }
             mp.start()
             player = mp
         } catch (e: Exception) {
