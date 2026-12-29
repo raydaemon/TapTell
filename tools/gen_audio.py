@@ -32,7 +32,7 @@ ASSETS = os.path.join(ROOT, "app", "src", "main", "assets")
 AUDIO = os.path.join(ASSETS, "audio")
 ENGINE = os.environ.get("TTS", "edge")  # "edge" or "say"
 ZH_VOICE = os.environ.get("ZH_VOICE", "zh-CN-XiaoxiaoNeural" if ENGINE == "edge" else "Tingting")
-EN_VOICE = os.environ.get("EN_VOICE", "en-US-JennyNeural" if ENGINE == "edge" else "Samantha")
+EN_VOICE = os.environ.get("EN_VOICE", "en-US-AvaNeural" if ENGINE == "edge" else "Samantha")
 
 FX = {
     "zh": {"right1": "答对了，你真棒！", "right2": "太棒了！", "right3": "真聪明！", "wrong": "不对哦，再试一试。"},
@@ -41,9 +41,11 @@ FX = {
 
 
 # Cuts the silence before and after speech (never inside it), then leaves a short breath at the end,
+# The threshold is low and 60 ms are kept on each side: soft consonants ("s", "f", "h") at the edge
+# of a word are barely louder than silence, and a word that loses them sounds clipped.
 # so that clips played back to back ("小狗", "Dog") follow each other briskly.
-TRIM = ("silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
-        "silenceremove=start_periods=1:start_threshold=-45dB,areverse,apad=pad_dur=0.2")
+TRIM = ("silenceremove=start_periods=1:start_threshold=-60dB:start_silence=0.06,areverse,"
+        "silenceremove=start_periods=1:start_threshold=-60dB:start_silence=0.06,areverse,apad=pad_dur=0.2")
 
 
 def encode(src, dst, rate, bitrate, trim=False):
