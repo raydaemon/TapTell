@@ -8,7 +8,11 @@ import android.graphics.Paint
 import android.graphics.Path
 import android.graphics.RectF
 import android.graphics.Typeface
+import android.graphics.drawable.Drawable
 import android.graphics.drawable.GradientDrawable
+import android.text.SpannableStringBuilder
+import android.text.Spanned
+import android.text.style.ImageSpan
 import android.view.Gravity
 import android.view.View
 import android.view.ViewGroup.LayoutParams.MATCH_PARENT
@@ -52,10 +56,36 @@ object Ui {
             setOnClickListener { onClick() }
         }
 
+    /** A button showing a Lucide icon, alone or beside [text] (after it when [atEnd]). */
+    fun iconButton(c: Context, icon: Int, text: String = "", sp: Float = 22f, atEnd: Boolean = false, onClick: () -> Unit) =
+        button(c, "", sp, onClick).also { setIconText(it, icon, text, atEnd) }
+
+    /**
+     * Sets the label to an icon plus [text]. The icon is drawn inline, as tall as the text and in
+     * its colour, so it stays next to the words however wide the button is.
+     */
+    fun setIconText(tv: TextView, icon: Int, text: String, atEnd: Boolean = false) {
+        val drawable = tv.context.getDrawable(icon)!!.mutate()
+        val size = (tv.textSize * 1.15f).toInt()
+        drawable.setBounds(0, 0, size, size)
+        drawable.setTint(tv.currentTextColor)
+        val label = SpannableStringBuilder()
+        if (atEnd && text.isNotEmpty()) label.append(text).append("  ")
+        val at = label.length
+        label.append("\uFFFC")
+        label.setSpan(ImageSpan(drawable, ImageSpan.ALIGN_CENTER), at, at + 1, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+        if (!atEnd && text.isNotEmpty()) label.append("  ").append(text)
+        tv.text = label
+        tv.tag = drawable // kept so that setInverted can recolour it
+    }
+
     /** Black-on-white normally, white-on-black when [on]: the "selected" look. */
     fun setInverted(tv: TextView, on: Boolean) {
+        val ink = if (on) Color.WHITE else Color.BLACK
         tv.background = box(tv.context, fill = if (on) Color.BLACK else Color.WHITE)
-        tv.setTextColor(if (on) Color.WHITE else Color.BLACK)
+        tv.setTextColor(ink)
+        (tv.tag as? Drawable)?.setTint(ink)
+        tv.invalidate()
     }
 
     fun lp(w: Int, h: Int, weight: Float = 0f, margin: Int = 0) =
@@ -135,8 +165,8 @@ class PagedGrid(
     /** Middle of the bottom bar; holds the page indicator unless the screen puts something else there. */
     val center = FrameLayout(c)
     private val holder = FrameLayout(c)
-    private val prev = Ui.button(c, "◀ 上一页") { go(page - 1) }
-    private val next = Ui.button(c, "下一页 ▶") { go(page + 1) }
+    private val prev = Ui.iconButton(c, R.drawable.ic_chevron_left, "上一页") { go(page - 1) }
+    private val next = Ui.iconButton(c, R.drawable.ic_chevron_right, "下一页", atEnd = true) { go(page + 1) }
 
     val view: LinearLayout = Ui.column(c).apply {
         addView(holder, Ui.lp(MATCH_PARENT, 0, 1f))

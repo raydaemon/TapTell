@@ -72,35 +72,35 @@ class SettingsScreen(act: MainActivity) : Screen(act) {
         val m = Ui.dp(act, 7)
         addView(topBar(this@SettingsScreen, "设置"), Ui.lp(MATCH_PARENT, WRAP_CONTENT))
 
-        addView(section("音量", "也可以按机身的音量键"))
+        addView(section(R.drawable.ic_volume_2, "音量", "也可以按机身的音量键"))
         val volume = Ui.row(act).apply {
             gravity = Gravity.CENTER
-            addView(Ui.button(act, "－", 28f) { stepVolume(false) }, Ui.lp(WRAP_CONTENT, WRAP_CONTENT, margin = m))
+            addView(Ui.iconButton(act, R.drawable.ic_minus, sp = 28f) { stepVolume(false) }, Ui.lp(WRAP_CONTENT, WRAP_CONTENT, margin = m))
             addView(volumeLevel, Ui.lp(0, WRAP_CONTENT, 1f, m))
-            addView(Ui.button(act, "＋", 28f) { stepVolume(true) }, Ui.lp(WRAP_CONTENT, WRAP_CONTENT, margin = m))
+            addView(Ui.iconButton(act, R.drawable.ic_plus, sp = 28f) { stepVolume(true) }, Ui.lp(WRAP_CONTENT, WRAP_CONTENT, margin = m))
         }
         addView(volume, Ui.lp(MATCH_PARENT, WRAP_CONTENT))
 
-        addView(section("语速", "每按一下会读一遍，听听快慢"))
+        addView(section(R.drawable.ic_gauge, "语速", "每按一下会读一遍，听听快慢"))
         val speeds = Ui.row(act).apply {
             gravity = Gravity.CENTER
-            addView(Ui.button(act, "－", 28f) { stepSpeed(-1) }, Ui.lp(WRAP_CONTENT, WRAP_CONTENT, margin = m))
+            addView(Ui.iconButton(act, R.drawable.ic_minus, sp = 28f) { stepSpeed(-1) }, Ui.lp(WRAP_CONTENT, WRAP_CONTENT, margin = m))
             addView(speedLevel, Ui.lp(0, WRAP_CONTENT, 1f, m))
-            addView(Ui.button(act, "＋", 28f) { stepSpeed(1) }, Ui.lp(WRAP_CONTENT, WRAP_CONTENT, margin = m))
+            addView(Ui.iconButton(act, R.drawable.ic_plus, sp = 28f) { stepSpeed(1) }, Ui.lp(WRAP_CONTENT, WRAP_CONTENT, margin = m))
         }
         addView(speeds, Ui.lp(MATCH_PARENT, WRAP_CONTENT))
 
-        addView(section("图片大小", "每页显示几个方块，越少越大"))
+        addView(section(R.drawable.ic_layout_grid, "图片大小", "每页显示几个方块，越少越大"))
         val sizes = Ui.row(act)
         for (b in sizeBtns.values) sizes.addView(b, Ui.lp(0, WRAP_CONTENT, 1f, m))
         addView(sizes, Ui.lp(MATCH_PARENT, WRAP_CONTENT))
 
-        addView(section("亮度", "只在点读乐园里生效"))
+        addView(section(R.drawable.ic_sun, "亮度", "只在点读乐园里生效"))
         val light = Ui.row(act).apply {
             gravity = Gravity.CENTER
-            addView(Ui.button(act, "－", 28f) { stepLight(-1) }, Ui.lp(WRAP_CONTENT, WRAP_CONTENT, margin = m))
+            addView(Ui.iconButton(act, R.drawable.ic_minus, sp = 28f) { stepLight(-1) }, Ui.lp(WRAP_CONTENT, WRAP_CONTENT, margin = m))
             addView(lightLevel, Ui.lp(0, WRAP_CONTENT, 1f, m))
-            addView(Ui.button(act, "＋", 28f) { stepLight(1) }, Ui.lp(WRAP_CONTENT, WRAP_CONTENT, margin = m))
+            addView(Ui.iconButton(act, R.drawable.ic_plus, sp = 28f) { stepLight(1) }, Ui.lp(WRAP_CONTENT, WRAP_CONTENT, margin = m))
             addView(systemBtn, Ui.lp(WRAP_CONTENT, WRAP_CONTENT, margin = m))
         }
         addView(light, Ui.lp(MATCH_PARENT, WRAP_CONTENT))
@@ -128,10 +128,10 @@ class SettingsScreen(act: MainActivity) : Screen(act) {
         act.speaker.play(listOf(SAMPLE))
     }
 
-    private fun section(title: String, hint: String): LinearLayout = Ui.column(act).apply {
+    private fun section(icon: Int, title: String, hint: String): LinearLayout = Ui.column(act).apply {
         val p = Ui.dp(act, 7)
         setPadding(p, Ui.dp(act, 40), p, Ui.dp(act, 8))
-        addView(Ui.label(act, title, 34f, bold = true).apply { gravity = Gravity.START })
+        addView(Ui.label(act, "", 34f, bold = true).apply { gravity = Gravity.START; Ui.setIconText(this, icon, title) })
         addView(Ui.label(act, hint, 20f).apply { gravity = Gravity.START })
     }
 

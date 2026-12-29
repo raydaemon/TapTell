@@ -43,13 +43,10 @@ class LearnScreen(act: MainActivity, private val cat: Category) : Screen(act) {
     override fun fresh() = LearnScreen(act, cat)
 
     private fun refresh() {
-        langBtn.text = when (lang) {
-            Lang.EN -> "English ⇄ 中文"
-            else -> "中文 ⇄ English"
-        }
-        modeBtn.text = if (quiz) "模式：找一找" else "模式：点读"
+        Ui.setIconText(langBtn, R.drawable.ic_languages, if (lang == Lang.EN) "English" else "中文")
+        if (quiz) Ui.setIconText(modeBtn, R.drawable.ic_search, "找一找") else Ui.setIconText(modeBtn, R.drawable.ic_pointer, "点读")
         Ui.setInverted(modeBtn, quiz)
-        quizBtn.text = "🔊 再听一遍    ⭐ $stars"
+        Ui.setIconText(quizBtn, R.drawable.ic_volume_2, "再听一遍    ★ $stars")
         pager.center.removeAllViews()
         pager.center.addView(if (quiz) quizBtn else pager.indicator)
         selected = null
@@ -93,7 +90,7 @@ class LearnScreen(act: MainActivity, private val cat: Category) : Screen(act) {
             target = null
             found.add(item.id)
             stars++
-            quizBtn.text = "🔊 再听一遍    ⭐ $stars"
+            Ui.setIconText(quizBtn, R.drawable.ic_volume_2, "再听一遍    ★ $stars")
             card.highlight(true)
             showCaption(card, true)
             act.speaker.play(listOf(fx("right${(1..3).random()}")) + nameClips(item)) { nextTarget() }

@@ -161,8 +161,8 @@ class StoryScreen(act: MainActivity, private val story: Story) : Screen(act) {
     private val counter = Ui.label(act, "", 22f)
     private val autoBtn: TextView = Ui.button(act, "") { toggleAuto() }
     private val langBtn: TextView = Ui.button(act, "") { cycleLang() }
-    private val prevBtn: TextView = Ui.button(act, "◀ 上一页", 26f) { go(index - 1) }
-    private val nextBtn: TextView = Ui.button(act, "下一页 ▶", 26f) { go(index + 1) }
+    private val prevBtn: TextView = Ui.iconButton(act, R.drawable.ic_chevron_left, "上一页", 26f) { go(index - 1) }
+    private val nextBtn: TextView = Ui.iconButton(act, R.drawable.ic_chevron_right, "下一页", 26f, atEnd = true) { go(index + 1) }
 
     override val view: View = Ui.column(act).apply {
         val m = Ui.dp(act, 7)
@@ -182,7 +182,7 @@ class StoryScreen(act: MainActivity, private val story: Story) : Screen(act) {
 
         val controls = Ui.row(act).apply {
             addView(prevBtn, Ui.lp(0, WRAP_CONTENT, 1f, m))
-            addView(Ui.button(act, "🔊 再读一遍", 26f) { read() }, Ui.lp(0, WRAP_CONTENT, 1f, m))
+            addView(Ui.iconButton(act, R.drawable.ic_volume_2, "再读一遍", 26f) { read() }, Ui.lp(0, WRAP_CONTENT, 1f, m))
             addView(nextBtn, Ui.lp(0, WRAP_CONTENT, 1f, m))
         }
         addView(controls, Ui.lp(MATCH_PARENT, WRAP_CONTENT))
@@ -246,9 +246,9 @@ class StoryScreen(act: MainActivity, private val story: Story) : Screen(act) {
         counter.text = "${index + 1} / ${story.pages.size}"
         prevBtn.visibility = if (index > 0) View.VISIBLE else View.INVISIBLE
         nextBtn.visibility = if (index < story.pages.lastIndex) View.VISIBLE else View.INVISIBLE
-        autoBtn.text = if (auto) "自动翻页：开" else "自动翻页：关"
+        Ui.setIconText(autoBtn, R.drawable.ic_book_open, if (auto) "自动翻页：开" else "自动翻页：关")
         Ui.setInverted(autoBtn, auto)
-        langBtn.text = if (lang == Lang.EN) "English ⇄ 中文" else "中文 ⇄ English"
+        Ui.setIconText(langBtn, R.drawable.ic_languages, if (lang == Lang.EN) "English" else "中文")
     }
 
     private companion object {

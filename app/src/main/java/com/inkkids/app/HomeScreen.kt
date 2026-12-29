@@ -17,7 +17,7 @@ import android.widget.Toast
  */
 internal fun settingsButton(act: MainActivity, text: String): TextView {
     var lastTap = 0L
-    return Ui.button(act, text) {
+    return Ui.iconButton(act, R.drawable.ic_settings, text) {
         val now = SystemClock.uptimeMillis()
         if (now - lastTap <= 600) {
             lastTap = 0
@@ -34,7 +34,7 @@ internal fun topBar(screen: Screen, title: String, vararg right: View): LinearLa
     val act = screen.act
     val m = Ui.dp(act, 5)
     return Ui.row(act).apply {
-        addView(Ui.button(act, "◀ 返回") { act.pop() }, Ui.lp(WRAP_CONTENT, WRAP_CONTENT, margin = m))
+        addView(Ui.iconButton(act, R.drawable.ic_chevron_left, "返回") { act.pop() }, Ui.lp(WRAP_CONTENT, WRAP_CONTENT, margin = m))
         val heading = Ui.label(act, title, 34f, bold = true).apply {
             maxLines = 1 // shrinks instead of wrapping when the bar is full of buttons
             setAutoSizeTextTypeUniformWithConfiguration(16, 34, 1, TypedValue.COMPLEX_UNIT_SP)
@@ -42,7 +42,7 @@ internal fun topBar(screen: Screen, title: String, vararg right: View): LinearLa
         addView(heading, Ui.lp(0, WRAP_CONTENT, 1f, m))
         for (v in right) addView(v, Ui.lp(WRAP_CONTENT, WRAP_CONTENT, margin = m))
         if (screen !is SettingsScreen) {
-            val gear = settingsButton(act, "⚙")
+            val gear = settingsButton(act, "")
             gear.minWidth = 0
             addView(gear, Ui.lp(WRAP_CONTENT, WRAP_CONTENT, margin = m))
         }
@@ -67,7 +67,7 @@ class HomeScreen(act: MainActivity) : Screen(act) {
         val header = FrameLayout(act).apply {
             addView(Ui.label(act, "点读乐园", 46f, bold = true), FrameLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT, Gravity.CENTER))
             addView(
-                settingsButton(act, "⚙ 设置"),
+                settingsButton(act, "设置"),
                 FrameLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT, Gravity.END or Gravity.CENTER_VERTICAL),
             )
         }

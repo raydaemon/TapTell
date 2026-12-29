@@ -98,9 +98,9 @@ class SongPlayScreen(act: MainActivity, private val song: Song) : Screen(act) {
         addView(frame, Ui.lp(MATCH_PARENT, 0, 1f, m))
 
         val controls = Ui.row(act).apply {
-            addView(Ui.button(act, "◀ 上一张", 26f) { step(-1) }, Ui.lp(0, WRAP_CONTENT, 1f, m))
+            addView(Ui.iconButton(act, R.drawable.ic_chevron_left, "上一张", 26f) { step(-1) }, Ui.lp(0, WRAP_CONTENT, 1f, m))
             addView(playBtn, Ui.lp(0, WRAP_CONTENT, 1f, m))
-            addView(Ui.button(act, "下一张 ▶", 26f) { step(1) }, Ui.lp(0, WRAP_CONTENT, 1f, m))
+            addView(Ui.iconButton(act, R.drawable.ic_chevron_right, "下一张", 26f, atEnd = true) { step(1) }, Ui.lp(0, WRAP_CONTENT, 1f, m))
         }
         addView(controls, Ui.lp(MATCH_PARENT, WRAP_CONTENT))
 
@@ -115,7 +115,7 @@ class SongPlayScreen(act: MainActivity, private val song: Song) : Screen(act) {
         if (seconds !in CHOICES) seconds = 10
         render()
         markSeconds()
-        playBtn.text = "▶ 播放"
+        Ui.setIconText(playBtn, R.drawable.ic_play, "播放")
         // The user's own songs have no lyric lines to read or translate: nothing to choose.
         if (song.scenes.none { it.clips.isNotEmpty() }) for (b in modeBtns.values) b.visibility = View.GONE
     }
@@ -155,7 +155,7 @@ class SongPlayScreen(act: MainActivity, private val song: Song) : Screen(act) {
     private fun play() {
         playing = true
         player?.start()
-        playBtn.text = "⏸ 暂停"
+        Ui.setIconText(playBtn, R.drawable.ic_pause, "暂停")
         act.window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
         speak()
         schedule()
@@ -165,7 +165,7 @@ class SongPlayScreen(act: MainActivity, private val song: Song) : Screen(act) {
         playing = false
         hush()
         player?.let { if (it.isPlaying) it.pause() }
-        playBtn.text = "▶ 播放"
+        Ui.setIconText(playBtn, R.drawable.ic_play, "播放")
         act.window.clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
         handler.removeCallbacks(tick)
     }
