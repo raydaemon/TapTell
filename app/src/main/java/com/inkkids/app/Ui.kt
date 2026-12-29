@@ -168,13 +168,20 @@ class PagedGrid(
     }
 }
 
-/** Draws one picture, scaled to fit: a bitmap, a named geometric shape, or a line of emoji. */
+/**
+ * Draws one picture, scaled to fit: a bitmap, a named geometric shape, or a line of emoji.
+ * With [count] set it draws a number to count: the digits on top and that many [unit]s below.
+ */
 class PictureView(c: Context) : View(c) {
     var emoji: String? = null
         set(v) { field = v; invalidate() }
     var shape: String? = null
         set(v) { field = v; invalidate() }
     var bitmap: Bitmap? = null
+        set(v) { field = v; invalidate() }
+    var count: Int? = null
+        set(v) { field = v; invalidate() }
+    var unit: String? = null
         set(v) { field = v; invalidate() }
 
     private val paint = Paint(Paint.ANTI_ALIAS_FLAG or Paint.FILTER_BITMAP_FLAG).apply { color = Color.BLACK }
@@ -197,14 +204,43 @@ class PictureView(c: Context) : View(c) {
                 canvas.drawBitmap(bmp, null, rect, paint)
             }
             shp != null -> drawShape(canvas, shp, w / 2, h / 2, min(w, h) * 0.42f)
-            !txt.isNullOrEmpty() -> {
-                paint.textSize = 100f
-                val fm = paint.fontMetrics
-                val scale = min(w * 0.92f / paint.measureText(txt), h * 0.92f / (fm.descent - fm.ascent))
-                paint.textSize = 100f * scale
-                val m = paint.fontMetrics
-                canvas.drawText(txt, (w - paint.measureText(txt)) / 2, h / 2 - (m.ascent + m.descent) / 2, paint)
-            }
+            count != null && !txt.isNullOrEmpty() -> drawCount(canvas, txt, count ?: 0, w, h)
+            !txt.isNullOrEmpty() -> drawFitted(canvas, txt, 0f, 0f, w, h)
+        }
+    }
+
+    /** [text] as large as fits the box at ([left], [top]) of size [w] x [h], centred in it. */
+    private fun drawFitted(canvas: Canvas, text: String, left: Float, top: Float, w: Float, h: Float) {
+        paint.textSize = 100f
+        val fm = paint.fontMetrics
+        val scale = min(w * 0.92f / paint.measureText(text), h * 0.92f / (fm.descent - fm.ascent))
+        paint.textSize = 100f * scale
+        val m = paint.fontMetrics
+        canvas.drawText(text, left + (w - paint.measureText(text)) / 2, top + h / 2 - (m.ascent + m.descent) / 2, paint)
+    }
+
+    /**
+     * A number made countable: the digits, and under them [n] things in rows of five (five apples
+     * for 5). Past twenty the things become rows of ten dots, which still show how much it is.
+     */
+    private fun drawCount(canvas: Canvas, digits: String, n: Int, w: Float, h: Float) {
+        if (n <= 0) {
+            drawFitted(canvas, digits, 0f, 0f, w, h)
+            return
+        }
+        val digitsH = h * if (n <= 5) 0.55f else 0.4f
+        drawFitted(canvas, digits, 0f, 0f, w, digitsH)
+        val cols = if (n > 20) 10 else min(n, 5)
+        val rows = (n + cols - 1) / cols
+        val cell = min(w / cols, (h - digitsH) / rows)
+        val left = (w - cell * cols) / 2
+        val top = digitsH + (h - digitsH - cell * rows) / 2
+        val thing = unit
+        for (i in 0 until n) {
+            val x = left + (i % cols) * cell
+            val y = top + (i / cols) * cell
+            if (n > 20 || thing.isNullOrEmpty()) canvas.drawCircle(x + cell / 2, y + cell / 2, cell * 0.32f, paint)
+            else drawFitted(canvas, thing, x, y, cell, cell)
         }
     }
 

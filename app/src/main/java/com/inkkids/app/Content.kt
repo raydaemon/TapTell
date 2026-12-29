@@ -4,8 +4,20 @@ import android.content.Context
 import org.json.JSONObject
 import java.io.File
 
-/** One thing a child can tap: drawn either from an emoji or from a named shape. */
-class Item(val id: String, val emoji: String?, val shape: String?, val zh: String, val py: String, val en: String)
+/**
+ * One thing a child can tap: drawn either from an emoji or from a named shape. A number has a
+ * [count] and is drawn as its digits ([emoji]) over that many [unit]s.
+ */
+class Item(
+    val id: String,
+    val emoji: String?,
+    val shape: String?,
+    val zh: String,
+    val py: String,
+    val en: String,
+    val count: Int? = null,
+    val unit: String? = null,
+)
 
 class Category(
     val id: String,
@@ -93,6 +105,8 @@ object Content {
                         zh = o.getString("zh"),
                         py = o.optString("py"),
                         en = o.getString("en"),
+                        count = if (o.has("n")) o.getInt("n") else null,
+                        unit = o.optString("u").ifEmpty { null },
                     )
                 },
             )
