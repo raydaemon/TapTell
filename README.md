@@ -22,6 +22,8 @@ black on white, no animations, paged grids instead of scrolling.
 Button icons are from [Lucide](https://lucide.dev) (ISC licence); `tools/lucide_icons.py` fetches
 them and converts them to Android vector drawables.
 
+The interface is in Chinese.
+
 ## Build
 
 ```
