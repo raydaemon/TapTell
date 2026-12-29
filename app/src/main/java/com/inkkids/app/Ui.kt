@@ -199,6 +199,26 @@ class PagedGrid(
 }
 
 /**
+ * How pictures are drawn. With [lineArt] on, emoji come from the bundled monochrome Noto Emoji
+ * font and shapes are outlines: pure black line drawings, which an e-ink screen shows crisply
+ * where colour emoji turn into greys.
+ */
+object Pictures {
+    var lineArt = false
+
+    private var font: Typeface? = null
+
+    fun lineFont(c: Context): Typeface =
+        font ?: Typeface.createFromAsset(c.assets, "fonts/NotoEmoji.ttf").also { font = it }
+
+    /**
+     * [emoji] without its "colour presentation" marks. The line font has no entries for them, and
+     * with one present Android would pick the system colour emoji instead.
+     */
+    fun plain(emoji: String) = emoji.replace("\uFE0F", "")
+}
+
+/**
  * Draws one picture, scaled to fit: a bitmap, a named geometric shape, or a line of emoji.
  * With [count] set it draws a number to count: the digits on top and that many [unit]s below.
  */
@@ -240,7 +260,11 @@ class PictureView(c: Context) : View(c) {
     }
 
     /** [text] as large as fits the box at ([left], [top]) of size [w] x [h], centred in it. */
-    private fun drawFitted(canvas: Canvas, text: String, left: Float, top: Float, w: Float, h: Float) {
+    private fun drawFitted(canvas: Canvas, raw: String, left: Float, top: Float, w: Float, h: Float) {
+        // Digits and other plain text keep the system font; only emoji become line drawings.
+        val line = Pictures.lineArt && raw.any { it.code > 0xFF }
+        val text = if (line) Pictures.plain(raw) else raw
+        paint.typeface = if (line) Pictures.lineFont(context) else null
         paint.textSize = 100f
         val fm = paint.fontMetrics
         val scale = min(w * 0.92f / paint.measureText(text), h * 0.92f / (fm.descent - fm.ascent))
@@ -274,7 +298,7 @@ class PictureView(c: Context) : View(c) {
         }
     }
 
-    /** Solid black shape centred on ([cx], [cy]) inside a circle of radius [r]. */
+    /** Black shape centred on ([cx], [cy]) inside a circle of radius [r]: solid, or an outline as line art. */
     private fun drawShape(canvas: Canvas, name: String, cx: Float, cy: Float, r: Float) {
         path.reset()
         when (name) {
@@ -303,7 +327,13 @@ class PictureView(c: Context) : View(c) {
                 path.close()
             }
         }
+        if (Pictures.lineArt) {
+            paint.style = Paint.Style.STROKE
+            paint.strokeWidth = r * 0.09f
+            paint.strokeJoin = Paint.Join.ROUND
+        }
         canvas.drawPath(path, paint)
+        paint.style = Paint.Style.FILL
     }
 
     /** Regular polygon, first corner pointing up; with [inner] > 0 it becomes a star. */

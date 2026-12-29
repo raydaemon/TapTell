@@ -111,6 +111,7 @@ class MainActivity : Activity() {
         prefs = getSharedPreferences("inkkids", MODE_PRIVATE)
         speaker = Speaker(this) { Settings.speed(this) }
         Settings.applyLight(this)
+        Pictures.lineArt = Settings.lineArt(this)
         Content.load(this)
         Content.userSongDir(this) // creates the folder so it is there to copy songs into
 

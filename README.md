@@ -16,11 +16,16 @@ black on white, no animations, paged grids instead of scrolling.
   character, an English version, narration and automatic page turning.
 - **Doodle board** — draw with a finger or the stylus: three pen widths, eraser, undo, clear.
 - **Settings** — volume, speech speed (0.1× to 4×, slowed for toddlers by default), cards per page
-  (2, 4, 8 or 12) and brightness. The settings button is on every page and opens after five quick
+  (2, 4, 8 or 12), line-art pictures and brightness. The settings button is on every page and opens after five quick
   taps, so a child does not wander into it.
 
 Button icons are from [Lucide](https://lucide.dev) (ISC licence); `tools/lucide_icons.py` fetches
 them and converts them to Android vector drawables.
+
+Pictures are emoji. With "线条画" (line art) switched on in the settings they are drawn as pure
+black line drawings from the bundled monochrome [Noto Emoji](https://fonts.google.com/noto/specimen/Noto+Emoji)
+font (SIL Open Font License, `app/src/main/assets/fonts`), and the shapes as outlines; e-ink shows
+these more crisply than colour emoji turned into greys.
 
 The interface is in Chinese.
 

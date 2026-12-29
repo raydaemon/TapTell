@@ -8,7 +8,7 @@ import android.view.WindowManager
 import android.widget.LinearLayout
 import android.widget.TextView
 
-/** What a parent sets once: speech speed, card size and front-light brightness. Volume lives on the same page. */
+/** What a parent sets once: speech speed, card size, picture style and front-light brightness. Volume lives on the same page. */
 object Settings {
     private const val PREF_SPEED = "speech_speed_level"
     private const val PREF_LIGHT = "brightness"
@@ -26,6 +26,16 @@ object Settings {
     fun perPage(act: MainActivity) = act.prefs.getInt(PREF_PER_PAGE, 12).takeIf { n -> PAGE_SIZES.any { it.first == n } } ?: 12
 
     fun setPerPage(act: MainActivity, n: Int) = act.prefs.edit().putInt(PREF_PER_PAGE, n).apply()
+
+    private const val PREF_LINE_ART = "line_art"
+
+    /** Pictures as pure black line drawings instead of colour emoji and solid shapes. */
+    fun lineArt(act: MainActivity) = act.prefs.getBoolean(PREF_LINE_ART, false)
+
+    fun setLineArt(act: MainActivity, on: Boolean) {
+        act.prefs.edit().putBoolean(PREF_LINE_ART, on).apply()
+        Pictures.lineArt = on
+    }
 
     /** How much bigger the captions get on the bigger cards of a smaller grid. */
     fun captionScale(act: MainActivity) = when (perPage(act)) { 2 -> 2.0f; 4 -> 1.6f; 8 -> 1.3f; else -> 1f }
@@ -64,6 +74,10 @@ object Settings {
 class SettingsScreen(act: MainActivity) : Screen(act) {
     private val speedLevel = Ui.label(act, "", 22f)
     private val sizeBtns = Settings.PAGE_SIZES.associate { (n, _) -> n to Ui.button(act, "$n 个", 28f) { Settings.setPerPage(act, n); render() } }
+    /** Picture style: the emoji as they are (greys on e-ink), or pure black line drawings. */
+    private val styleBtns = listOf(false to "灰度画", true to "线条画").map { (line, name) ->
+        line to Ui.button(act, name, 28f) { Settings.setLineArt(act, line); render() }
+    }
     private val lightLevel = Ui.label(act, "", 28f)
     private val volumeLevel = Ui.label(act, "", 28f)
     private val systemBtn: TextView = Ui.button(act, "跟随系统", 24f) { setLight(Settings.FOLLOW_SYSTEM) }
@@ -90,10 +104,13 @@ class SettingsScreen(act: MainActivity) : Screen(act) {
         }
         addView(speeds, Ui.lp(MATCH_PARENT, WRAP_CONTENT))
 
-        addView(section(R.drawable.ic_layout_grid, "图片大小", "每页显示几个方块，越少越大"))
+        addView(section(R.drawable.ic_layout_grid, "图片", "每页显示几个方块，越少越大；画法选灰度画或纯黑的线条画"))
         val sizes = Ui.row(act)
         for (b in sizeBtns.values) sizes.addView(b, Ui.lp(0, WRAP_CONTENT, 1f, m))
         addView(sizes, Ui.lp(MATCH_PARENT, WRAP_CONTENT))
+        val styles = Ui.row(act)
+        for ((_, b) in styleBtns) styles.addView(b, Ui.lp(0, WRAP_CONTENT, 1f, m))
+        addView(styles, Ui.lp(MATCH_PARENT, WRAP_CONTENT))
 
         addView(section(R.drawable.ic_sun, "亮度", "只在点读乐园里生效"))
         val light = Ui.row(act).apply {
@@ -130,7 +147,7 @@ class SettingsScreen(act: MainActivity) : Screen(act) {
 
     private fun section(icon: Int, title: String, hint: String): LinearLayout = Ui.column(act).apply {
         val p = Ui.dp(act, 7)
-        setPadding(p, Ui.dp(act, 40), p, Ui.dp(act, 8))
+        setPadding(p, Ui.dp(act, 30), p, Ui.dp(act, 8))
         addView(Ui.label(act, "", 34f, bold = true).apply { gravity = Gravity.START; Ui.setIconText(this, icon, title) })
         addView(Ui.label(act, hint, 20f).apply { gravity = Gravity.START })
     }
@@ -157,6 +174,7 @@ class SettingsScreen(act: MainActivity) : Screen(act) {
         val step = Settings.speedStep(act)
         speedLevel.text = "■".repeat(step) + "□".repeat(Settings.SPEED_STEPS - step) + "  %.2f 倍".format(Settings.speed(act))
         for ((n, b) in sizeBtns) Ui.setInverted(b, n == Settings.perPage(act))
+        for ((line, b) in styleBtns) Ui.setInverted(b, line == Settings.lineArt(act))
         volumeLevel.text = act.volumeText()
         val level = Settings.light(act)
         lightLevel.text = if (level == Settings.FOLLOW_SYSTEM) "跟随系统" else "■".repeat(level) + "□".repeat(Settings.LIGHT_STEPS - level)
