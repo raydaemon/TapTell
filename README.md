@@ -9,7 +9,7 @@ black on white, no animations, paged grids instead of scrolling.
   to hear its name; a switch chooses Chinese (with pinyin) or English, never both at once. Numbers
   are drawn as something to count: the digit 5 over five apples. A "find it" mode asks for a
   picture by voice and the child taps it.
-- **Nursery rhymes** — 30 public-domain tunes. Pictures matching the lyrics change every 5, 10 or 20
+- **Nursery rhymes** — 37 public-domain tunes. Pictures matching the lyrics change every 5, 10 or 20
   seconds. Three modes: music only, Chinese lyrics read over the music, English lyrics read over
   the music.
 - **Fables, fairy tales and myths** — 30 of each, retold in short sentences, with pinyin above every

@@ -446,6 +446,78 @@
         {"e": "⛰️", "t": "高山和田野也在唱", "py": "gāo shān hé tián yě yě zài chàng", "en": "Fields and hills repeat the joy"},
         {"e": "❤️", "t": "快乐充满每个人的心", "py": "kuài lè chōng mǎn měi gè rén de xīn", "en": "Joy fills every heart"}
       ]
+    },
+    {
+      "id": "ducks", "zh": "五只小鸭子", "en": "Five Little Ducks", "icon": "🦆", "bpm": 110,
+      "notes": "G E:0.5 E:0.5 G E:0.5 E:0.5 | D D E C:2 | G E:0.5 E:0.5 G E:0.5 E:0.5 | D D E C:2 | G G A:0.5 A:0.5 G | E E E E | G E:0.5 E:0.5 G E:0.5 E:0.5 | D D:0.5 D:0.5 D C:2",
+      "scenes": [
+        {"e": "🦆🦆🦆🦆🦆", "t": "五只小鸭出去玩", "py": "wǔ zhī xiǎo yā chū qù wán", "en": "Five little ducks went out one day"},
+        {"e": "⛰️", "t": "翻过小山到远方", "py": "fān guò xiǎo shān dào yuǎn fāng", "en": "Over the hill and far away"},
+        {"e": "🦆💬", "t": "鸭妈妈叫嘎嘎嘎", "py": "yā mā ma jiào gā gā gā", "en": "Mother duck said quack, quack, quack"},
+        {"e": "🦆🦆🦆🦆", "t": "四只小鸭跑回来", "py": "sì zhī xiǎo yā pǎo huí lái", "en": "But only four little ducks came back"}
+      ]
+    },
+    {
+      "id": "bus", "zh": "公共汽车的轮子", "en": "The Wheels on the Bus", "icon": "🚌", "bpm": 112,
+      "notes": "G,:0.5 | C C:0.5 C:0.5 C E | G E C:2 | D B, G,:2 | G E C:1.5 G,:0.5 | C C:0.5 C:0.5 C E | G E C:2 | D:2 G, G, | C:3",
+      "scenes": [
+        {"e": "🚌", "t": "公共汽车的轮子转呀转", "py": "gōng gòng qì chē de lún zi zhuàn ya zhuàn", "en": "The wheels on the bus go round and round"},
+        {"e": "🔄", "t": "转呀转，转呀转", "py": "zhuàn ya zhuàn zhuàn ya zhuàn", "en": "Round and round, round and round"},
+        {"e": "🚪", "t": "公共汽车的门开了又关", "py": "gōng gòng qì chē de mén kāi le yòu guān", "en": "The doors on the bus go open and shut"},
+        {"e": "📯", "t": "公共汽车的喇叭嘀嘀嘀", "py": "gōng gòng qì chē de lǎ ba dī dī dī", "en": "The horn on the bus goes beep, beep, beep"},
+        {"e": "🏙️", "t": "开过大街和小巷", "py": "kāi guò dà jiē hé xiǎo xiàng", "en": "All through the town"}
+      ]
+    },
+    {
+      "id": "headshoulders", "zh": "头儿肩膀膝脚趾", "en": "Head, Shoulders, Knees and Toes", "icon": "🙆", "bpm": 112,
+      "notes": "G:1.5 A:0.5 G F | E F G:2 | D E F:2 | E F G:2 | G:1.5 A:0.5 G F | E F G:2 | D:2 G:2 | E C:2",
+      "scenes": [
+        {"e": "🙆", "t": "头儿、肩膀、膝、脚趾", "py": "tóu er jiān bǎng xī jiǎo zhǐ", "en": "Head, shoulders, knees and toes"},
+        {"e": "🦵🦶", "t": "膝、脚趾，膝、脚趾", "py": "xī jiǎo zhǐ xī jiǎo zhǐ", "en": "Knees and toes, knees and toes"},
+        {"e": "👀👂", "t": "眼睛、耳朵、嘴巴、鼻子", "py": "yǎn jing ěr duo zuǐ ba bí zi", "en": "Eyes and ears and mouth and nose"},
+        {"e": "🙆", "t": "头儿、肩膀、膝、脚趾", "py": "tóu er jiān bǎng xī jiǎo zhǐ", "en": "Head, shoulders, knees and toes"}
+      ]
+    },
+    {
+      "id": "happy", "zh": "幸福拍手歌", "en": "If You're Happy and You Know It", "icon": "👏", "bpm": 104,
+      "notes": "G,:0.5 G,:0.5 | C:0.5 C:0.5 C:0.5 C:0.5 C:0.5 C:0.5 B,:0.5 C:0.5 | D:2 R:1 G,:0.5 G,:0.5 | D:0.5 D:0.5 D:0.5 D:0.5 D:0.5 D:0.5 C:0.5 D:0.5 | E:2 R:1 E:0.5 E:0.5 | F:0.5 F:0.5 F:0.5 F:0.5 A,:0.5 A,:0.5 F:0.5 F:0.5 | E:0.5 E:0.5 E:0.5 E:0.5 G,:0.5 G,:0.5 E:0.5 E:0.5 | D:0.5 D:0.5 D:0.5 C:0.5 B,:0.5 G,:0.5 A,:0.5 B,:0.5 | C:2",
+      "scenes": [
+        {"e": "😊👏", "t": "如果感到幸福你就拍拍手", "py": "rú guǒ gǎn dào xìng fú nǐ jiù pāi pāi shǒu", "en": "If you're happy and you know it, clap your hands"},
+        {"e": "😊🦶", "t": "如果感到幸福你就跺跺脚", "py": "rú guǒ gǎn dào xìng fú nǐ jiù duò duò jiǎo", "en": "If you're happy and you know it, stomp your feet"},
+        {"e": "😄", "t": "如果感到幸福就让大家知道", "py": "rú guǒ gǎn dào xìng fú jiù ràng dà jiā zhī dào", "en": "If you're happy and you know it, then your face will surely show it"},
+        {"e": "😊👏", "t": "如果感到幸福你就拍拍手", "py": "rú guǒ gǎn dào xìng fú nǐ jiù pāi pāi shǒu", "en": "If you're happy and you know it, clap your hands"}
+      ]
+    },
+    {
+      "id": "tenbed", "zh": "十个在床上", "en": "Ten in the Bed", "icon": "🛏️", "bpm": 108,
+      "notes": "G,:0.5 G,:0.5 | C C:0.5 C:0.5 E E:0.5 E:0.5 | G G:0.5 G:0.5 C':2 | A:2 G:2 | A:2 G G:0.5 G:0.5 | C' C':0.5 C':0.5 G G:0.5 G:0.5 | E E:0.5 E:0.5 C:2",
+      "scenes": [
+        {"e": "🛏️", "t": "十个宝宝睡床上", "py": "shí gè bǎo bao shuì chuáng shang", "en": "There were ten in the bed"},
+        {"e": "🧸", "t": "最小的那个说", "py": "zuì xiǎo de nà ge shuō", "en": "And the little one said"},
+        {"e": "🔄", "t": "翻个身，翻个身", "py": "fān gè shēn fān gè shēn", "en": "Roll over, roll over"},
+        {"e": "😮", "t": "大家一翻身，一个掉下床", "py": "dà jiā yì fān shēn yí gè diào xià chuáng", "en": "So they all rolled over and one fell out"}
+      ]
+    },
+    {
+      "id": "together", "zh": "当我们同在一起", "en": "The More We Get Together", "icon": "🤝", "bpm": 126,
+      "notes": "G:1.5 A:0.5 G | F E C | D G, G, | E C C | G:1.5 A:0.5 G | F E C | D G, G, | C:3 | D G, G, | E C C | D G, G, | E C C | G:1.5 A:0.5 G | F E C | D G, G, | C:3",
+      "scenes": [
+        {"e": "👫", "t": "当我们同在一起，在一起，在一起", "py": "dāng wǒ men tóng zài yì qǐ zài yì qǐ zài yì qǐ", "en": "The more we get together, together, together"},
+        {"e": "🎉", "t": "当我们同在一起，多么快乐", "py": "dāng wǒ men tóng zài yì qǐ duō me kuài lè", "en": "The more we get together, the happier we'll be"},
+        {"e": "🤝", "t": "你的朋友是我的朋友", "py": "nǐ de péng you shì wǒ de péng you", "en": "For your friends are my friends"},
+        {"e": "🤗", "t": "我的朋友是你的朋友", "py": "wǒ de péng you shì nǐ de péng you", "en": "And my friends are your friends"},
+        {"e": "🎉", "t": "当我们同在一起，多么快乐", "py": "dāng wǒ men tóng zài yì qǐ duō me kuài lè", "en": "The more we get together, the happier we'll be"}
+      ]
+    },
+    {
+      "id": "minuet", "zh": "小步舞曲", "en": "Minuet", "icon": "🎻", "bpm": 120,
+      "notes": "D G,:0.5 A,:0.5 B,:0.5 C:0.5 | D G, G, | E C:0.5 D:0.5 E:0.5 F#:0.5 | G G, G, | C D:0.5 C:0.5 B,:0.5 A,:0.5 | B, C:0.5 B,:0.5 A,:0.5 G,:0.5 | F#, G,:0.5 A,:0.5 B,:0.5 G,:0.5 | A,:3 | D G,:0.5 A,:0.5 B,:0.5 C:0.5 | D G, G, | E C:0.5 D:0.5 E:0.5 F#:0.5 | G G, G, | C D:0.5 C:0.5 B,:0.5 A,:0.5 | B, C:0.5 B,:0.5 A,:0.5 G,:0.5 | A, B,:0.5 A,:0.5 G,:0.5 F#,:0.5 | G,:3",
+      "scenes": [
+        {"e": "🎻", "t": "小提琴轻轻地唱", "py": "xiǎo tí qín qīng qīng de chàng", "en": "The violin sings softly"},
+        {"e": "💃", "t": "我们来跳小步舞", "py": "wǒ men lái tiào xiǎo bù wǔ", "en": "Let us dance the minuet"},
+        {"e": "👣", "t": "一二三，一二三", "py": "yī èr sān yī èr sān", "en": "One two three, one two three"},
+        {"e": "🙇", "t": "转个圈，鞠个躬", "py": "zhuàn gè quān jū gè gōng", "en": "Turn around and take a bow"}
+      ]
     }
   ]
 }
